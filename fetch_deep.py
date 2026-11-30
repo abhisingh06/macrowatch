@@ -2,12 +2,17 @@
 global institutions) so the debrief can go deep on niche stories."""
 import calendar
 import json
+import socket
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
 import feedparser
 import trafilatura
+
+socket.setdefaulttimeout(20)   # never wait more than 20 seconds on one website
+START = time.time()
+TIME_LIMIT = 240               # stop looking for articles after 4 minutes
 
 AGENT = "MacroWatch/1.0 (student project)"
 
@@ -42,6 +47,9 @@ def age_in_days(entry):
 docs = []
 
 for source, url in SOURCES.items():
+    if time.time() - START > TIME_LIMIT:
+        print("Out of time, using the articles found so far")
+        break
     feed = feedparser.parse(url, agent=AGENT)
     if not feed.entries:
         print(f"{source:30} feed not found (tell Claude)")

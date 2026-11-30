@@ -1,11 +1,14 @@
 import calendar
 import json
 import re
+import socket
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 import feedparser
 import yfinance as yf
+
+socket.setdefaulttimeout(20)   # never wait more than 20 seconds on one website
 
 AGENT = "MacroWatch/1.0 (student project)"
 
