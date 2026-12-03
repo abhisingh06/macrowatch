@@ -1,17 +1,31 @@
 [
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. Euro area inflation reached 4%, the Bank of England hiked to 4%, and the Fed sits at 3.875%, which is barely above US inflation.",
-    "today": "Traders are now leaning toward a 25 basis point Fed hike next month, because the Fed's preferred inflation gauge rose 3.8% in October and third-quarter GDP was revised up to 4.3%, which means the economy is strong while prices are hot. President Trump called the GDP revision a record setting error that should be investigated, which shows how politically sensitive strong data has become when it argues for higher rates. In Europe, the ECB's consumer survey showed people perceive inflation at 4.1%, the highest since July 2024, and Spain's Pablo Hern\u00e1ndez de Cos won the backing needed to succeed Christine Lagarde next year. At home, shoppers are hunting for value, toys are getting pricier, and the average new car hit a record $51,109 in October.",
+    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to judge whether the price jump fades by itself or leaks into wages and services. Euro area inflation reached 4%, the Bank of England hiked to 4%, and the Fed sits at 3.875%, which is barely above US inflation. Traders have since leaned toward a 25 basis point Fed hike because the economy is strong while prices are hot.",
+    "today": "US job openings rose to 7.74 million, the highest since May 2024, and private payrolls added 76,000 jobs in November, close to what economists expected. In Europe, inflation eased from a three-year high but a rate hike still looms, while Australia's growth slowed to 1.9% and missed estimates, which complicates the central bank's plan to keep tightening. A report also said the immigration crackdown will trim US growth by about 0.2 percentage points this year, which shows that supply of workers is shrinking as well.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-02"
   },
   {
     "name": "AI trade jitters",
-    "backstory": "The biggest AI-linked tech firms make up so much of the S&P 500 that doubts about AI hit the whole market. After Nvidia's CEO left on Nov 12, stocks sold off, official papers warned that AI [[valuation]]s look stretched, and the index fell four straight weeks before Nvidia's board approved Jensen Huang's return and the Nasdaq jumped 6.51% on Monday.",
-    "today": "Tech led a broad rebound, with the Nasdaq up 2.31%, and headlines described the best week in over a year for the S&P 500 and Nasdaq, as investors took a break from AI jitters. Even so, Nvidia is still down nearly 28% for November and 21% for 2026, so the week's gains only repaired part of the damage. Huang is also heading to Capitol Hill, which shows how political the company's China and chip story has become. The ECB's latest financial stability review also lists AI adoption and the way AI spending is increasingly paid for with debt as things to watch.",
+    "backstory": "The biggest AI-linked tech firms are such a large part of the S&P 500 that doubts about AI hit the whole market. After Nvidia's CEO left on Nov 12, stocks sold off and official papers warned that AI [[valuation]]s look stretched. Then Nvidia's board approved Jensen Huang's return and the Nasdaq jumped 6.51% in a day.",
+    "today": "The Nasdaq slipped 0.45%, so the rebound paused instead of extending. On the bright side for AI demand, South Korea's exports more than doubled in November and chip shipments surged 265%, which suggests the world is still buying lots of AI-related hardware. The ECB's latest financial stability review also flagged AI adoption, AI-related cybersecurity and large stock offerings as things to watch.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-02"
+  },
+  {
+    "name": "Yen defense",
+    "backstory": "A weak yen pushed Japan to intervene, selling dollars to buy yen, including a record $50 billion in one day. The BOJ's 1.25% rate sits 2.625 percentage points below the Fed's 3.875%, which encourages traders to sell yen and hold dollars. Japan's economy also unexpectedly shrank in the third quarter as energy costs bit.",
+    "today": "USD/JPY rose 0.69% to 160.71, so the yen weakened again, though the headlines don't explain why it slipped today. A BOJ report to parliament describes an economy recovering moderately and says inflation is likely to climb clearly above 2%, with a risk that inflation expectations drift higher. Those words hint that the BOJ may have to raise rates, but the bank has not yet moved beyond 1.25%.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-02"
+  },
+  {
+    "name": "Iran war and oil",
+    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below records because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion. Attacks on tankers have kept supply risk alive.",
+    "today": "WTI rose 0.67% to $86.99, so the supply worry is still being priced in. The euro zone inflation story is explicitly tied to the energy price shock from the Iran war and the Russia-Ukraine war, so energy remains the root of Europe's problem. The Bank of England also posted a statement on Bank Sepah International, but the headline gives no details.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-02"
   },
   {
     "name": "US midterms and the dollar",
@@ -19,19 +33,5 @@
     "today": "The dollar index rose 0.33% to 104.01 as Treasury yields climbed and traders priced in a possible 25 basis point Fed hike next month, and it is on track for its longest monthly winning streak in two years. Washington also planned a fresh round of tariffs on 14 trading partners while offering lower rates to countries that sign trade deals, which keeps pressure on those partners. There is also a newer explanation going around for why the dollar tends to bounce after sharp stock selloffs, tied to how foreign owners of US stocks protect themselves against currency swings.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-27"
-  },
-  {
-    "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below records because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion.",
-    "today": "WTI fell 0.72% to $83.08 as a stronger dollar and the possibility of more OPEC+ output offset worries about supply, with the market waiting for the weekend OPEC+ meeting on 2027 policy. Brent still notched its first weekly gain in November after attacks on tankers, so the supply risk has not gone away. Fuel costs are hurting businesses too, as budget airline Norse Atlantic filed for bankruptcy after failing to secure funding while fuel costs soared.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-27"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to intervene [sell dollars to buy yen] in the currency market, including a record $50 billion in one day. The BOJ's 1.25% rate is 2.625 percentage points below the Fed's 3.875%, which encourages selling yen to hold dollars. Japan's economy unexpectedly shrank in Q3 as energy costs bit.",
-    "today": "USD/JPY was 159.32, down 0.04%, so the yen was little changed. The BOJ chief played down soft consumption data and signaled a near-term rate hike. Japan's inflation accelerated, and the country posted a sixth straight monthly trade deficit. A Reuters-style analysis says BOJ ambiguity on the path of hikes could tempt yen bears. In Friday's Asian session, the Nikkei fell 2.9% on chip and metals stocks.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-19"
   }
 ]

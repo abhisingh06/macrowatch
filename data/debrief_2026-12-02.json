@@ -1,0 +1,826 @@
+{
+  "headline": "Yields creep to 5.08% as yen weakens and gold jumps",
+  "mood": "mixed",
+  "summary": "US stocks barely moved today, with the [[S&P 500]] down 0.04% at 7401.26, the [[Dow]] up 0.63% and the [[Nasdaq]] down 0.45%, so money seemed to tilt away from tech and toward everything else. The bigger action was in rates, where the [[10-year yield]] rose 2 [[basis points]] to 5.08%, because strong job openings and a steady private payrolls report keep traders leaning toward a Fed rate hike. That backdrop helped the dollar edge up 0.11% and pushed the yen to 160.71 per dollar, a 0.69% slide that puts Japan's history of stepping into the currency market back in view. Oil gained 0.67% to $86.99 and gold jumped 1.43% to 3679.5, though it's not obvious why gold rose while yields and the dollar were also climbing. Overseas, Australia's growth slowed to 1.9% and euro zone inflation eased only a little from a three-year high, which shows how hard it is for central banks to choose between cooling prices and protecting growth.",
+  "one_thing": "The economy looks strong while prices stay hot, so a 10-year yield of 5.08% is the market saying central banks will keep rates high for a while, and Friday's jobs report is the next test. Most of today's other moves, from the yen near 160 to Australia's slowdown, hang off that same tension.",
+  "cross_asset": {
+    "stocks": "The S&P 500 was basically flat while the Dow gained 0.63% and the Nasdaq lost 0.45%, so investors seemed to rotate out of tech and into more traditional companies. The headlines don't give a clear reason, but it makes sense after a big tech rebound and with the [[VIX]] easing 4.57% to 18.38, which means traders aren't paying much for protection and aren't panicking. A 10-year yield above 5% also gives stocks real competition, because a safe bond now pays what used to take a lot of risk to earn.",
+    "rates": "The 10-year yield rose 2 basis points to 5.08%, which is a small move, and the 2-year sits near 4.84%, so the 10-year is roughly a quarter of a percentage point higher. Job openings hit 7.74 million, the most since May 2024, and private payrolls added 76,000 jobs, so the labor market is not cooling fast enough to calm a Fed that traders think may hike. For normal people that matters because mortgage rates and car loans follow long-term yields, so a 5% 10-year keeps borrowing expensive.",
+    "fx": "The [[dollar index]] rose 0.11% to 104.84 and USD/JPY rose 0.69% to 160.71, because higher US yields make holding dollars more rewarding than holding yen. The Bank of Japan's rate is 1.25% against the Fed's 3.875%, so there is a big payout for selling yen, which is why the yen keeps sliding. Japan has stepped in before by selling dollars to buy yen, so a move toward 160 is exactly the kind of level where traders start worrying about another intervention.",
+    "commodities": "WTI crude rose 0.67% to $86.99, which means the oil market is still pricing in supply risk from the Iran war, even though stored oil has kept prices below records. Gold jumped 1.43% to 3679.5, and that is surprising because gold usually struggles when yields and the dollar rise, so the cause isn't clear from today's headlines. One possible read is that buyers want protection against hot inflation and geopolitical risk, but that is a guess and not something the news confirms."
+  },
+  "storylines": [
+    {
+      "name": "Central banks vs energy inflation",
+      "status": "developing",
+      "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to judge whether the price jump fades by itself or leaks into wages and services. Euro area inflation reached 4%, the Bank of England hiked to 4%, and the Fed sits at 3.875%, which is barely above US inflation. Traders have since leaned toward a 25 basis point Fed hike because the economy is strong while prices are hot.",
+      "today": "US job openings rose to 7.74 million, the highest since May 2024, and private payrolls added 76,000 jobs in November, close to what economists expected. In Europe, inflation eased from a three-year high but a rate hike still looms, while Australia's growth slowed to 1.9% and missed estimates, which complicates the central bank's plan to keep tightening. A report also said the immigration crackdown will trim US growth by about 0.2 percentage points this year, which shows that supply of workers is shrinking as well.",
+      "market_link": "Job openings stayed high, which means companies still want workers, so wages can keep rising and keep inflation sticky. That makes a Fed hike more likely, so short-term yields rise and the 10-year gets pulled up with them, which is how we got to 5.08%. Higher yields then make the dollar more attractive and make stocks harder to justify, because future profits are worth less when safe bonds pay more.",
+      "next_chapter": "Friday's nonfarm payrolls report from the Bureau of Labor Statistics is the next big push, because a strong number would strengthen the case for a hike and a weak one would cool it. After that, the Fed's next policy meeting and any hike signal from the ECB will matter.",
+      "note": [
+        "The big idea is that the US economy is running strong while inflation is high, so central banks are leaning toward higher rates and not lower ones.",
+        "The cause and effect goes like this: strong jobs data keeps wages and prices firm, which makes a Fed hike more likely, which pushes bond yields up.",
+        "Australia is the counterexample, because growth of 1.9% missed estimates and that makes it harder for the RBA to keep tightening, which shows not every economy can afford high rates.",
+        "A line to say out loud: markets aren't asking whether energy inflation is real, they are asking whether it spreads into wages, and strong job openings say it might."
+      ],
+      "headlines": [
+        {
+          "title": "Private companies added 76,000 jobs in November, close to expectations",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        },
+        {
+          "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+        },
+        {
+          "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+        },
+        {
+          "title": "Job openings rose in October to highest level in more than two years",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        },
+        {
+          "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        },
+        {
+          "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+        }
+      ],
+      "articles": [
+        {
+          "title": "When Is Monetary Policy Transmission Strongest?",
+          "source": "SF Fed Economic Letter",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/11/when-is-monetary-policy-transmission-strongest/"
+        },
+        {
+          "title": "ECB Consumer Expectations Survey results \u2013 October 2026",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "AI trade jitters",
+      "status": "developing",
+      "backstory": "The biggest AI-linked tech firms are such a large part of the S&P 500 that doubts about AI hit the whole market. After Nvidia's CEO left on Nov 12, stocks sold off and official papers warned that AI [[valuation]]s look stretched. Then Nvidia's board approved Jensen Huang's return and the Nasdaq jumped 6.51% in a day.",
+      "today": "The Nasdaq slipped 0.45%, so the rebound paused instead of extending. On the bright side for AI demand, South Korea's exports more than doubled in November and chip shipments surged 265%, which suggests the world is still buying lots of AI-related hardware. The ECB's latest financial stability review also flagged AI adoption, AI-related cybersecurity and large stock offerings as things to watch.",
+      "market_link": "Chip demand is strong, which is good for Asian exporters and for chip company profits. But with the 10-year yield at 5.08%, investors demand more proof that AI profits justify high prices, so tech stocks can wobble even when the business news is good. If tech falls, the S&P 500 falls with it, because a few giant companies make up so much of the index.",
+      "next_chapter": "Watch whether the Nasdaq can hold its rebound while yields stay near 5%, and whether Huang's trip to Capitol Hill brings any news on chips and China.",
+      "note": [
+        "The big idea is that AI demand looks real in the trade data, but AI stock prices depend heavily on interest rates and investor nerves.",
+        "South Korea's 265% jump in chip shipments shows the demand side is strong, which is why the selloff earlier this month looked more like a valuation scare than a collapse in business.",
+        "The catch is that high yields shrink what future profits are worth today, so tech can fall on rates even when the news is good.",
+        "A line to say out loud: the AI trade now has two risks, whether the profits show up and what the 10-year yield does."
+      ],
+      "headlines": [
+        {
+          "title": "South Korea exports more than double in November as chip shipments surge 265%",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Yen defense",
+      "status": "developing",
+      "backstory": "A weak yen pushed Japan to intervene, selling dollars to buy yen, including a record $50 billion in one day. The BOJ's 1.25% rate sits 2.625 percentage points below the Fed's 3.875%, which encourages traders to sell yen and hold dollars. Japan's economy also unexpectedly shrank in the third quarter as energy costs bit.",
+      "today": "USD/JPY rose 0.69% to 160.71, so the yen weakened again, though the headlines don't explain why it slipped today. A BOJ report to parliament describes an economy recovering moderately and says inflation is likely to climb clearly above 2%, with a risk that inflation expectations drift higher. Those words hint that the BOJ may have to raise rates, but the bank has not yet moved beyond 1.25%.",
+      "market_link": "Japan imports lots of energy, so a weak yen makes oil and gas more expensive for Japanese households and firms, which adds to inflation. That pressures the BOJ to hike, and a hike would narrow the rate gap and make the yen stronger. Until then, higher US yields keep widening the gap and push the yen weaker.",
+      "next_chapter": "A clear BOJ signal on its next rate hike would be the main support for the yen, and another round of intervention would be the other. A Fed hike would push the other way by making dollars more attractive.",
+      "note": [
+        "The big idea is that the yen is weak because Japan pays so little interest compared with the US, and that gap rewards traders for selling yen.",
+        "A weak yen makes imported energy more expensive in Japan, which adds to inflation and forces the BOJ to think about hiking even though growth is soft.",
+        "USD/JPY at 160.71 is high enough that traders will be watching for Japanese officials to step in again.",
+        "A line to say out loud: the yen's fate depends on whether the BOJ closes the rate gap before the Fed widens it."
+      ],
+      "headlines": [],
+      "articles": [
+        {
+          "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
+          "source": "BIS central bank speeches",
+          "url": "https://www.bis.org/speeches/20261126-bank-japans-semiannual-report-currency-and-monetary-control"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Iran war and oil",
+      "status": "developing",
+      "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below records because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion. Attacks on tankers have kept supply risk alive.",
+      "today": "WTI rose 0.67% to $86.99, so the supply worry is still being priced in. The euro zone inflation story is explicitly tied to the energy price shock from the Iran war and the Russia-Ukraine war, so energy remains the root of Europe's problem. The Bank of England also posted a statement on Bank Sepah International, but the headline gives no details.",
+      "market_link": "Higher oil raises gasoline and shipping costs, which feeds headline inflation, which keeps central banks from cutting and can even push them to hike. That keeps yields high and weighs on companies with big fuel bills, as the budget airline Norse Atlantic's bankruptcy showed earlier.",
+      "next_chapter": "Watch for new tanker attacks, any OPEC+ decision on 2027 output, and whether WTI pushes well above the high-$80s.",
+      "note": [
+        "The big idea is that the oil shock isn't gone, it has just become a steady background pressure on inflation and on central banks.",
+        "Oil at $86.99 matters because energy flows into gas prices, shipping and airline fares, which means it can push inflation up even when the economy is not overheating.",
+        "Europe feels this more than the US because it imports more of its energy, which is why euro zone inflation has been so high.",
+        "A line to say out loud: the war works like a tax on energy buyers, and central banks have to decide whether to fight the tax or look through it."
+      ],
+      "headlines": [
+        {
+          "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        },
+        {
+          "title": "Bank of England statement: Bank Sepah International Plc",
+          "source": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    }
+  ],
+  "stories": [
+    {
+      "tag": "Jobs -> Fed",
+      "title": "Job openings hit a two-year high and private payrolls come in as expected",
+      "what": "Available US jobs rose by 214,000 to 7.74 million in October, the highest since May 2024. Separately, private companies added 76,000 jobs in November, close to what economists expected.",
+      "why": "Lots of open jobs means companies are still competing for workers, so wages can keep rising and keep inflation firm. That is the exact worry behind the market's lean toward a 25 basis point Fed hike, and it helps explain why the 10-year yield rose to 5.08%.",
+      "watch": "Friday's nonfarm payrolls report, because the private payrolls number is a preview and the official count is what the Fed will really weigh."
+    },
+    {
+      "tag": "Energy -> ECB",
+      "title": "Euro zone inflation eases from a three-year high but a hike still looms",
+      "what": "Inflation in the euro zone slipped back from its three-year high, though Europe is still dealing with the energy shock from the Iran war and the Russia-Ukraine war. The ECB's own survey showed consumers perceive inflation at 4.1%, the highest since July 2024.",
+      "why": "A small easing doesn't solve the problem when households still feel prices rising, because people who expect high inflation ask for higher pay and companies raise prices, which can make inflation stick. That is why the ECB, whose rate is 2.5%, is still being talked about as a hiker.",
+      "watch": "Speeches from ECB officials like Lane and Lagarde for hints on whether a hike is coming, and the next inflation reading."
+    },
+    {
+      "tag": "Growth -> RBA",
+      "title": "Australia's growth slows to 1.9%, a more than one-year low",
+      "what": "Third-quarter growth came in at 1.9%, below estimates and the weakest in over a year.",
+      "why": "The Reserve Bank of Australia has been tightening to fight inflation, with its rate at 2.75%. Weak growth makes that harder, because every extra rate hike risks slowing the economy further, so it's a sign that energy inflation is squeezing growth in some countries more than others.",
+      "watch": "Whether the RBA keeps pushing ahead with tightening or pauses, and whether other central banks with weak growth face the same dilemma."
+    },
+    {
+      "tag": "Immigration -> labor supply",
+      "title": "Immigration crackdown is slowing the US economy and shrinking the population, a report says",
+      "what": "A report estimates US growth will be about 0.2 percentage points lower this year because fewer immigrants are coming and more people are leaving. A New York Fed post notes that growth in the US working-age population has fallen to near zero.",
+      "why": "If there are fewer workers, the economy can't grow as fast without causing inflation, so companies compete harder for the workers who remain. That can keep wages firm even when demand is not especially hot, which fits with job openings staying high.",
+      "watch": "Whether the Fed treats a shrinking labor supply as a reason to worry about wage-driven inflation, and whether payrolls growth looks weaker simply because there are fewer people to hire."
+    },
+    {
+      "tag": "AI -> Asia trade",
+      "title": "South Korea's exports more than double as chip shipments surge 265%",
+      "what": "South Korea's exports more than doubled from a year earlier in November, led by a 265% jump in semiconductor shipments.",
+      "why": "This shows the world is still buying huge amounts of AI-related chips, which supports the idea that the AI boom is real and not just a stock price story. It also helps Asian economies that sell chips, even as energy costs hurt others like Japan.",
+      "watch": "Whether chip demand holds up and whether US tech stocks respond, given that the Nasdaq slipped 0.45% today despite the good news."
+    }
+  ],
+  "under_the_radar": [
+    {
+      "title": "Bank of England statement on Bank Sepah International",
+      "what": "The Bank of England posted a short statement on Bank Sepah International Plc on Nov 30. The headline doesn't give details, so what the statement says isn't clear.",
+      "chain": "Because the Iran war is the main source of the energy shock, any action involving a bank tied to Iran could affect sanctions and payments. If sanctions tighten, Iranian oil flows or trade could be disrupted, which would push oil higher, which would push inflation and yields higher.",
+      "watch": "Follow-up news about sanctions, asset freezes or restrictions on Iran-linked financial firms, especially if oil jumps alongside it.",
+      "note": [
+        "The big idea is that the Iran war can reach markets through banks and sanctions as well as through oil tankers.",
+        "The details of this statement aren't known, so this is a thing to watch and not a market mover yet.",
+        "The chain goes from sanctions to oil supply to oil prices to inflation and then to central banks.",
+        "A line to say out loud: not every shock shows up first in oil, and the plumbing of finance can matter too."
+      ]
+    },
+    {
+      "title": "ECB's Philip Lane on the euro yield curve, 2026 versus 2019",
+      "what": "ECB chief economist Philip Lane gave a speech comparing the euro yield curve now with 2019, and he also gave an interview to Die Zeit. The headlines don't include the text, so what he concluded isn't clear.",
+      "chain": "The yield curve is the line of interest rates from short to long loans, and the ECB watching it closely suggests officials care about how long-term borrowing costs behave when a hike may be coming. If Lane signals that long yields are rising for reasons the ECB doesn't like, that could mean faster rate hikes, which would lift euro yields and the euro.",
+      "watch": "Any clear hint from Lane or Lagarde that a hike is coming, or any comment that long-term yields are tightening conditions on their own.",
+      "note": [
+        "The big idea is that the ECB is comparing today's bond market to 2019, a sign that officials think the rate environment has changed a lot.",
+        "A yield curve shows what lenders charge for short loans versus long loans, so changes in it can tell you what markets expect from central banks.",
+        "The content of the speech isn't available, so the safe takeaway is that ECB officials are talking a lot as a hike looms.",
+        "A line to say out loud: the ECB doesn't just watch the policy rate, it watches how the whole curve reacts."
+      ]
+    },
+    {
+      "title": "ECB flags AI debt and big stock offerings as financial stability risks",
+      "what": "The ECB's November financial stability review has special sections on AI adoption, AI and cybersecurity, and large IPOs and stock issuance as they interact with passive investing.",
+      "chain": "If AI spending is increasingly paid for with debt and AI valuations are stretched, a stock selloff could make it harder for companies to repay, which would push up credit spreads. Wider spreads make borrowing more expensive across the economy, which could weigh on growth and stocks together.",
+      "watch": "Credit spreads on tech and AI-linked borrowers, and another sharp drop in the Nasdaq.",
+      "note": [
+        "The big idea is that regulators are worried the AI boom is being financed more and more with borrowed money.",
+        "The chain is that a stock selloff can hurt borrowers, widen credit spreads, make loans pricier and then slow the economy.",
+        "Passive investing matters because index funds buy the biggest stocks automatically, which can amplify moves up and down.",
+        "A line to say out loud: the AI trade is a stock story today, but it could become a credit story if debt keeps funding it."
+      ]
+    }
+  ],
+  "deep_dive": [
+    {
+      "why_now": "The Fed is weighing a hike while inflation is partly caused by the energy shock from the Iran war, and this paper says that the source of inflation affects how much a Fed surprise moves long-term yields.",
+      "key_points": [
+        "The Fed tends to react more aggressively to inflation caused by strong demand than to inflation caused by supply problems like energy shocks.",
+        "The authors found that unexpected Fed moves pass through mostly to longer-term expected interest rates when inflation is demand-driven.",
+        "Prices and quantities moving in the same direction point to demand, and moving in opposite directions point to supply.",
+        "Because supply-driven inflation has become more common since the pandemic, Fed surprises are likely to have a smaller effect on long-term yields."
+      ],
+      "market_angle": "If the current inflation is mostly supply-driven, a Fed hike could lift short-term yields more than long-term ones, which would flatten the yield curve. If markets instead start to see the inflation as demand-driven, long yields could rise too, pushing the 10-year yield above 5.08%.",
+      "trade_idea": "A desk might consider a 2s10s flattener, which is a bet that the 2-year yield rises more than the 10-year yield, and the curve now sits roughly a quarter of a percentage point steep. The main risk is that inflation expectations break loose and long yields rise faster than short ones, which would make the curve steeper and hurt the trade.",
+      "note": [
+        "The big idea is that where inflation comes from determines how bond markets react to the Fed.",
+        "Supply-driven inflation, like an oil shock, makes the Fed hesitate, so a hike should move short-term rates more than long-term rates.",
+        "The so-what is that a Fed hike now might flatten the curve and not lift the 10-year as much.",
+        "A line to say out loud: if the inflation is energy-driven, the front end of the curve should react more than the back end."
+      ],
+      "title": "When Is Monetary Policy Transmission Strongest?",
+      "source": "SF Fed Economic Letter",
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/11/when-is-monetary-policy-transmission-strongest/"
+    },
+    {
+      "why_now": "The yen is at 160.71 per dollar and the BOJ has been the missing piece of the story, so its report to parliament shows how it is thinking about inflation and its next move.",
+      "key_points": [
+        "The BOJ says Japan's economy has recovered moderately, with exports helped by AI-related demand, though the Middle East situation has caused some weakness.",
+        "Core inflation, which excludes fresh food, is around 2% and is likely to rise clearly above 2%, because higher oil prices, pricier chips and a weak yen all push prices up.",
+        "Companies are increasingly raising wages and prices, so the BOJ sees a risk that inflation expectations drift above its 2% target.",
+        "The bank held its policy rate around 1.25% at its last meeting."
+      ],
+      "market_angle": "If the BOJ sounds more willing to hike, the yen could strengthen and USD/JPY could fall from 160.71. If it keeps sounding patient while the Fed leans toward hiking, the rate gap widens and USD/JPY could push higher, raising the odds of another intervention.",
+      "trade_idea": "A desk might consider selling USD/JPY near 160 as a bet on either BOJ hikes or Japanese intervention. The main risk is that a Fed hike widens the rate gap and pushes the pair higher, so the trade could lose money before any support arrives.",
+      "note": [
+        "The big idea is that the BOJ is warning about rising inflation, which gives it a reason to hike, but it hasn't moved yet.",
+        "Higher oil, pricier chips and a weak yen all push Japanese prices up, so the weak yen is making the BOJ's problem worse.",
+        "The so-what is that a BOJ hike is the most natural support for the yen, while the Fed leaning toward hikes works against it.",
+        "A line to say out loud: the BOJ is more worried about inflation than it was, but the yen needs action and not just words."
+      ],
+      "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
+      "source": "BIS central bank speeches",
+      "url": "https://www.bis.org/speeches/20261126-bank-japans-semiannual-report-currency-and-monetary-control"
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "Friday",
+      "event": "US nonfarm payrolls from the Bureau of Labor Statistics",
+      "why": "The ADP report was a preview, so the official jobs count will show whether the labor market is strong enough to justify a Fed hike."
+    },
+    {
+      "when": "Coming weeks",
+      "event": "Fed decision on a possible 25 basis point hike",
+      "why": "Traders already lean toward a hike, so a surprise either way would move the 10-year yield, the dollar and stocks."
+    },
+    {
+      "when": "Coming weeks",
+      "event": "Bank of Japan signals on its next rate hike",
+      "why": "With USD/JPY at 160.71, a clear BOJ signal is the most natural way to stop the yen's slide, while silence invites more selling."
+    },
+    {
+      "when": "Coming weeks",
+      "event": "ECB comments on whether to hike after euro zone inflation eased",
+      "why": "Officials like Lane and Lagarde have been speaking a lot, and a hike hint would move euro yields and the euro."
+    },
+    {
+      "when": "Coming weeks",
+      "event": "Jensen Huang's visit to Capitol Hill",
+      "why": "Nvidia is still down nearly 28% for November, so any news on chips and China could move the AI trade."
+    }
+  ],
+  "terms": [
+    {
+      "term": "10-year yield",
+      "def": "It is the interest rate the US government pays to borrow for ten years, like the rate on a ten-year loan that sets the tone for mortgages and other long-term borrowing."
+    },
+    {
+      "term": "Basis point",
+      "def": "A basis point is one hundredth of a percentage point, like a single cent on a dollar, so a 2 basis point move is tiny."
+    },
+    {
+      "term": "Yield curve",
+      "def": "It is a line showing what the government pays to borrow for short versus long periods, like a price list for time that shows what markets expect from the Fed."
+    },
+    {
+      "term": "Headline inflation",
+      "def": "It is the overall rise in prices including food and energy, like the full grocery receipt before anyone removes the items that jump around."
+    },
+    {
+      "term": "Intervention",
+      "def": "It means a government steps into the currency market to buy or sell its own money, like a referee stepping in when a game gets too one-sided."
+    },
+    {
+      "term": "Credit spread",
+      "def": "It is the extra interest a company pays above the government to borrow, like the extra fee a riskier borrower pays a bank."
+    }
+  ],
+  "cross_asset_notes": [
+    "The big idea is that today was quiet in stocks but busy in rates, because a strong job market keeps traders expecting a Fed hike and that pulled the 10-year yield up 2 basis points to 5.08%.",
+    "Higher US yields made the dollar a bit more attractive, which is why the dollar index rose 0.11% and USD/JPY climbed 0.69% to 160.71, and the weak yen brings Japanese intervention back into view.",
+    "Stocks were mixed, with the Dow up 0.63% and the Nasdaq down 0.45%, which suggests investors leaned away from tech as bond yields stayed near 5%.",
+    "Oil rose 0.67% to $86.99 and keeps energy inflation alive, while gold's 1.43% jump is unusual because gold normally struggles when yields and the dollar rise, and the cause isn't clear.",
+    "A line to say out loud: strong jobs, hot prices and a 5% 10-year yield mean the market is betting central banks stay tight, and everything from the yen to the Nasdaq is reacting to that."
+  ],
+  "take": "Friday's jobs report could decide whether the Fed hikes, so would you position for the 10-year Treasury yield to stay above 5% or to fall back, and why? Say what you would buy or sell, and what data, such as a weak payrolls number or a sharp drop in job openings, would prove you wrong.",
+  "glossary": {
+    "10-year yield": {
+      "def": "It is the interest rate the US government pays to borrow money for ten years. Mortgages and many business loans take their cue from it.",
+      "analogy": "It's like the interest rate on a ten-year loan to the government, and everyone else's long-term loan rates are priced off it.",
+      "today": "The 10-year yield rose 2 basis points to 5.08% because strong job openings kept traders leaning toward a Fed rate hike."
+    },
+    "Dow": {
+      "def": "The Dow is an index that tracks 30 large, well-known US companies. It leans toward traditional industries more than the tech-heavy Nasdaq does.",
+      "analogy": "It's like a short list of the biggest names on Main Street, and it doesn't capture the whole market.",
+      "today": "The Dow rose 0.63% to 51257.32 while the Nasdaq fell, which suggests money tilted away from tech and toward more traditional companies."
+    },
+    "Nasdaq": {
+      "def": "The Nasdaq is an index packed with technology and growth companies, including many of the big AI-linked firms. Because of that, it tends to swing more than the broader market.",
+      "analogy": "It's like the sports car section of the market: exciting and fast, but it reacts a lot to bumps in the road such as higher interest rates.",
+      "today": "The Nasdaq slipped 0.45% to 24689.01, which paused its big rebound as the 10-year yield stayed above 5%."
+    },
+    "S&P 500": {
+      "def": "The S&P 500 tracks 500 of the biggest US companies and is the most common scorecard for the US stock market. Because it is weighted by company size, a handful of giant tech firms move it a lot.",
+      "analogy": "It's like a class average where the biggest students' grades count for far more than everyone else's.",
+      "today": "The S&P 500 slipped 0.04% to 7401.26, basically flat, because tech losses were cancelled out by gains elsewhere."
+    },
+    "VIX": {
+      "def": "The VIX measures how much traders are paying for protection against big swings in the S&P 500. A higher number means more fear and a lower number means more calm.",
+      "analogy": "It's like the price of insurance in hurricane season: the more people worry about a storm, the more it costs.",
+      "today": "The VIX fell 4.57% to 18.38, which means traders weren't paying up for protection and weren't panicking."
+    },
+    "basis points": {
+      "def": "A basis point is one hundredth of a percentage point. Traders use it to talk about small changes in rates and yields.",
+      "analogy": "It's like a single cent compared with a dollar, so 100 basis points equals one full percentage point.",
+      "today": "The 10-year yield rose 2 basis points, which is a tiny move, but traders also think the Fed could hike by 25 basis points next month."
+    },
+    "dollar index": {
+      "def": "The dollar index tracks the US dollar against a basket of major currencies. When it rises, the dollar is buying more of those other currencies.",
+      "analogy": "It's like a report card for the dollar, averaging how it is doing against its biggest rivals.",
+      "today": "The dollar index rose 0.11% to 104.84 as higher US yields made holding dollars a bit more rewarding."
+    },
+    "headline inflation": {
+      "def": "Headline inflation is the overall rise in consumer prices, including food and energy. It moves around more than other measures because oil and food prices can jump quickly.",
+      "analogy": "It's like the full grocery receipt before anyone removes the items whose prices bounce around.",
+      "today": "Oil rose 0.67% to $86.99, which keeps headline inflation alive, and that is a big reason central banks are leaning toward hikes."
+    },
+    "valuation": {
+      "def": "A valuation is how much investors are willing to pay for a company compared with what it earns or is expected to earn. When valuations are stretched, prices are high relative to profits.",
+      "analogy": "It's like paying $500 for a lemonade stand that earns $10 a month: the price only makes sense if you believe it will grow a lot.",
+      "today": "With the 10-year yield at 5.08%, investors demand more proof that AI profits justify high valuations, so tech can wobble even on good news."
+    }
+  },
+  "market_chains": [
+    {
+      "title": "Rates",
+      "steps": [
+        {
+          "label": "Job openings hit 7.74M",
+          "explain": "US job openings rose to the highest level since May 2024.",
+          "detail": "Companies posting more openings means they are still competing for workers. That keeps pay rising, and rising pay can keep prices climbing too.",
+          "icon": "jobs",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Fed hike odds rise",
+          "explain": "A hot job market makes traders think the Fed may raise rates by 25 basis points.",
+          "detail": "The Fed worries that high pay will keep inflation sticky. Prices are already hot because of energy, so strong jobs data argues for higher rates instead of cuts.",
+          "icon": "bank",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "10-year yield climbs",
+          "explain": "The 10-year yield rose 2 basis points to 5.08%.",
+          "detail": "When traders expect the Fed to hold rates high, lenders demand more to lock money up for ten years. The move was small, but it keeps mortgage and car loan rates expensive.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "10Y yield",
+          "value": 5.08,
+          "change": 2,
+          "unit": "bp",
+          "dir": "up"
+        },
+        {
+          "label": "Tech stocks wobble",
+          "explain": "The Nasdaq fell 0.45% as safe bonds paid more.",
+          "detail": "A safe 5% bond is real competition for stocks. High yields also shrink what future profits are worth today, which hits tech valuations the hardest.",
+          "icon": "chart_down",
+          "direction": "down",
+          "board_label": "Nasdaq",
+          "value": 24689.01,
+          "change": -0.45,
+          "unit": "%",
+          "dir": "down"
+        }
+      ],
+      "links": [
+        "which means",
+        "so",
+        "and then"
+      ]
+    },
+    {
+      "title": "Yen",
+      "steps": [
+        {
+          "label": "Big rate gap",
+          "explain": "Japan's 1.25% rate sits far below the Fed's 3.875%.",
+          "detail": "Holding yen pays much less than holding dollars. That difference is about 2.625 percentage points, and traders notice it.",
+          "icon": "bank",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Traders sell yen",
+          "explain": "Investors swap yen for dollars to earn the higher payout.",
+          "detail": "Higher US yields today made that trade slightly more attractive. It also nudged the dollar index up 0.11%.",
+          "icon": "dollar",
+          "direction": "up",
+          "board_label": "Dollar index",
+          "value": 104.84,
+          "change": 0.11,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "USD/JPY hits 160.71",
+          "explain": "The dollar bought 0.69% more yen than the day before.",
+          "detail": "A bigger USD/JPY number means a weaker yen. It also makes imported energy more costly for Japan, which adds to its inflation.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "USD/JPY",
+          "value": 160.71,
+          "change": 0.69,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "Intervention risk grows",
+          "explain": "Japan has stepped in before, and 160 is the kind of level that gets traders watching.",
+          "detail": "Intervention means selling dollars to buy yen, and Japan once did a record $50 billion in a day. A clear BOJ hint about raising rates would be another way to support the yen.",
+          "icon": "news",
+          "direction": null,
+          "board_label": null
+        }
+      ],
+      "links": [
+        "so",
+        "which pushes",
+        "and that puts"
+      ]
+    },
+    {
+      "title": "Oil",
+      "steps": [
+        {
+          "label": "Iran war supply risk",
+          "explain": "The conflict still threatens oil supply, including tanker traffic.",
+          "detail": "Stored oil has kept prices below records, but attacks on tankers keep the worry alive. Markets keep a risk premium in the price because of that.",
+          "icon": "globe",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "WTI rises 0.67%",
+          "explain": "US crude settled at $86.99 a barrel.",
+          "detail": "The stronger dollar usually weighs on oil, so the gain suggests supply worries still carried more weight today. The cause is not fully clear from the news, though.",
+          "icon": "oil",
+          "direction": "up",
+          "board_label": "WTI crude",
+          "value": 86.99,
+          "change": 0.67,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "Energy inflation sticks",
+          "explain": "Pricier oil feeds gasoline, shipping and airfares.",
+          "detail": "That keeps headline inflation high even if the economy is not overheating. Europe feels it more because it imports more energy, and fuel costs helped push the budget airline Norse Atlantic into bankruptcy.",
+          "icon": "inflation",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Central banks stay tight",
+          "explain": "High inflation makes cuts unlikely and hikes more likely.",
+          "detail": "That is why traders lean toward a Fed hike and Europe is still talking about one. It is also what keeps the 10-year yield above 5%.",
+          "icon": "bank",
+          "direction": null,
+          "board_label": null
+        }
+      ],
+      "links": [
+        "which means",
+        "so",
+        "and then"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "stocks",
+      "q": "The S&P 500 fell only 0.04% while the Dow gained 0.63% and the Nasdaq lost 0.45%. What best explains the nearly flat S&P?",
+      "options": [
+        "Higher yields hurt the Dow much more than they hurt the Nasdaq",
+        "A falling VIX forced the whole index to stay close to unchanged",
+        "Tech weakness was offset by gains in more traditional companies",
+        "Rising oil prices dragged every sector down by about the same amount"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "The Nasdaq's tech-heavy slide was cancelled out by the Dow's gain, so the broad index barely moved. It also suggests money rotated away from tech."
+    },
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "The 10-year yield rose 2 basis points to 5.08% on the day. Which explanation fits today's data best?",
+      "options": [
+        "Easing euro zone inflation pushed investors out of US bonds",
+        "Australia's slowdown made US bonds look less safe than before",
+        "Soft private payrolls convinced traders the Fed would cut soon",
+        "Strong job openings kept traders betting on a Fed rate hike"
+      ],
+      "answer": 3,
+      "items": [],
+      "explain": "Job openings hit 7.74 million, so the labor market is not cooling fast enough to calm the Fed. That keeps hike bets alive and pulls the 10-year yield up."
+    },
+    {
+      "type": "tf",
+      "topic": "rates",
+      "q": "True or false: Private payrolls of 76,000 came in far below forecasts, which is why the 10-year yield rose.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The ADP number was close to expectations, not far below. The yield rose because strong job openings kept Fed hike bets alive."
+    },
+    {
+      "type": "updown",
+      "topic": "central_banks",
+      "q": "Traders expect a 25 basis point Fed hike, and today's debrief says the current inflation is mostly supply-driven. If the Fed hikes, what would the gap between the 10-year and 2-year yield (about 22 basis points) probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Supply-driven inflation like an oil shock makes Fed surprises pass through more to short-term rates than long-term ones. So the 2-year rises more than the 10-year and the gap narrows, which is a flatter curve."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "The Fed signals it will hike next month while the Bank of Japan stays at 1.25%. What would USD/JPY, now at 160.71, probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The rate gap would widen, so holding dollars pays even more than holding yen. That pushes USD/JPY higher and raises the odds of Japanese intervention."
+    },
+    {
+      "type": "updown",
+      "topic": "stocks",
+      "q": "Friday's nonfarm payrolls come in much stronger than expected. With the 10-year yield already at 5.08%, what would the Nasdaq probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The obvious guess is up because the economy is strong. But strong jobs raise Fed hike odds and push yields higher, which shrinks what future tech profits are worth today."
+    },
+    {
+      "type": "order",
+      "topic": "map",
+      "q": "Put today's jobs-to-yields chain in the right order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "Job openings rise to 7.74 million",
+        "Pay stays firm and inflation stays sticky",
+        "Traders raise bets on a Fed hike",
+        "The 10-year yield climbs to 5.08%"
+      ],
+      "explain": "Strong hiring demand keeps wages and prices firm, which makes a hike more likely. Higher expected short-term rates then pull the 10-year yield up."
+    },
+    {
+      "type": "order",
+      "topic": "fx",
+      "q": "Put the yen chain behind today's USD/JPY move in the right order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "Japan's 1.25% rate sits far below the Fed's 3.875%",
+        "Traders sell yen to hold higher-paying dollars",
+        "USD/JPY rises 0.69% to 160.71",
+        "Traders start watching for Japanese intervention"
+      ],
+      "explain": "The rate gap rewards selling yen, which pushes USD/JPY up. Near 160 traders remember Japan has stepped in before."
+    },
+    {
+      "type": "tf",
+      "topic": "commodities",
+      "q": "True or false: Gold's 1.43% jump fit the usual pattern, because gold tends to rise when yields and the dollar climb.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Gold normally struggles when yields and the dollar rise, since it pays no interest. That is why today's jump is surprising and the cause is not clear."
+    },
+    {
+      "type": "tf",
+      "topic": "storylines",
+      "q": "True or false: The ECB's financial stability review listed AI spending increasingly paid for with debt as something to watch.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The review flagged AI adoption and the debt financing behind it. That could turn an AI stock story into a credit story if borrowers struggle."
+    },
+    {
+      "type": "tf",
+      "topic": "rates",
+      "q": "True or false: With the 10-year at 5.08% and the 2-year near 4.84%, the yield curve is inverted.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "An inverted curve means short yields are higher than long ones. Here the 10-year is higher than the 2-year by about 22 basis points, so the curve slopes upward."
+    },
+    {
+      "type": "mc",
+      "topic": "commodities",
+      "q": "WTI rose 0.67% to $86.99 even though the dollar was stronger, which usually weighs on oil. What is the best reading?",
+      "options": [
+        "Strong South Korean chip exports raised demand for crude directly",
+        "Falling Treasury yields made oil cheaper for investors to hold",
+        "Lower VIX readings made traders more eager to buy oil futures",
+        "Supply worries from the Iran war outweighed the dollar's drag"
+      ],
+      "answer": 3,
+      "items": [],
+      "explain": "Tanker attacks and the risk of lost supply keep a premium in oil. Yields actually rose today, so the yield option is wrong."
+    },
+    {
+      "type": "mc",
+      "topic": "central_banks",
+      "q": "Australia's third-quarter growth came in at 1.9%, below estimates. Why does that complicate the RBA's plans?",
+      "options": [
+        "Weak growth pushes up its currency and makes tightening harder",
+        "Slow growth means inflation has already fallen back to its target",
+        "More hikes could slow an economy that is already losing momentum",
+        "Its 2.75% rate is higher than the Fed's, which rules out hikes"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "The RBA has been tightening to fight inflation, and every extra hike risks weakening growth further. The Fed's rate is actually higher at 3.875%."
+    },
+    {
+      "type": "mc",
+      "topic": "terms",
+      "q": "The VIX fell 4.57% to 18.38 on a day when stocks barely moved. What did that tell you?",
+      "options": [
+        "Traders were paying less for protection and were not panicking",
+        "Stocks were guaranteed to rise over the next few sessions",
+        "The S&P 500 had already dropped sharply earlier in the day",
+        "Traders expected the Fed to cut rates within weeks"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "A falling VIX means less demand for protection against big swings. It does not predict direction, and the S&P was nearly flat."
+    },
+    {
+      "type": "mc",
+      "topic": "map",
+      "q": "The 10-year yield rose to 5.08% and the Nasdaq slipped 0.45%. Which link best connects the two?",
+      "options": [
+        "Higher yields weaken the dollar, which hurts tech companies' sales",
+        "Higher yields make future profits worth less, so tech looks pricier",
+        "Higher yields make chip exports fall, which cuts tech profits",
+        "Higher yields lift the VIX, which forces funds to sell tech shares"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Tech is valued on profits far in the future, so a higher yield shrinks what they are worth today. The dollar actually rose today and Korean chip shipments surged 265%."
+    },
+    {
+      "type": "mc",
+      "topic": "fx",
+      "q": "The dollar index rose only 0.11% but USD/JPY jumped 0.69% to 160.71. What best explains the yen's bigger move?",
+      "options": [
+        "Japan intervened by selling dollars, which weakened the yen further",
+        "Japan's own rate far below the Fed's adds extra pressure on the yen",
+        "Japan's growing trade surplus made investors want fewer yen",
+        "The dollar index is made up only of the yen, so they move together"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The yen is hit by the big gap between a 1.25% BOJ rate and a 3.875% Fed rate on top of the general dollar strength. Japan has actually posted trade deficits, not a surplus."
+    }
+  ],
+  "reads": [
+    {
+      "title": "Job openings rose in October to highest level in more than two years",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    },
+    {
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+    },
+    {
+      "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+    }
+  ],
+  "date": "2026-12-02",
+  "board": [
+    {
+      "label": "S&P 500",
+      "value": 7401.26,
+      "change": -0.04,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Dow",
+      "value": 51257.32,
+      "change": 0.63,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Nasdaq",
+      "value": 24689.01,
+      "change": -0.45,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "10Y yield",
+      "value": 5.08,
+      "change": 2,
+      "unit": "bp",
+      "dir": "up"
+    },
+    {
+      "label": "Dollar index",
+      "value": 104.84,
+      "change": 0.11,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "USD/JPY",
+      "value": 160.71,
+      "change": 0.69,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "WTI crude",
+      "value": 86.99,
+      "change": 0.67,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Gold",
+      "value": 3679.5,
+      "change": 1.43,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": 18.38,
+      "change": -4.57,
+      "unit": "%",
+      "dir": "down"
+    }
+  ]
+}
