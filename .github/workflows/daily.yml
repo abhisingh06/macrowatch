@@ -13,6 +13,7 @@ permissions:
 jobs:
   debrief:
     runs-on: ubuntu-latest
+    timeout-minutes: 30           # cancel itself if anything gets stuck
     env:
       TZ: America/New_York        # so dates and times in the scripts are New York time
 
@@ -55,7 +56,7 @@ jobs:
           python fetch_prices.py
           python fetch_rates.py
           python fetch_headlines.py
-          python fetch_deep.py
+          timeout 300 python fetch_deep.py || echo "Deep stories took too long, skipping them today"
           python write_debrief.py
 
       - name: Save the debrief to the repo
