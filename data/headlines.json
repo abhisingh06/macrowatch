@@ -1,5 +1,117 @@
 [
   {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+    "published": "2026-12-04T21:28:07+00:00",
+    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "published": "2026-12-04T22:49:55+00:00",
+    "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "published": "2026-12-04T20:51:32+00:00",
+    "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "published": "2026-12-04T21:11:46+00:00",
+    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "published": "2026-12-04T20:44:17+00:00",
+    "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "How cryptography guards what matters most: Visualization",
+    "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+    "published": "2026-12-04T17:38:35+00:00",
+    "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "published": "2026-12-04T20:52:36+00:00",
+    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
+  },
+  {
+    "source": "CNBC Top News",
+    "category": "news",
+    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+    "published": "2026-12-04T19:08:18+00:00",
+    "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee \u2014 and his answers only raised more questions."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "published": "2026-12-04T13:57:27+00:00",
+    "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "published": "2026-12-04T15:52:20+00:00",
+    "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+    "published": "2026-12-04T06:03:37+00:00",
+    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "The big November jobs report will be released Friday. Here's what to expect",
+    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+    "published": "2026-12-03T21:28:10+00:00",
+    "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+    "published": "2026-12-04T13:25:44+00:00",
+    "summary": "Trump said the pair discussed the economy and the labor market."
+  },
+  {
+    "source": "CNBC Economy",
+    "category": "news",
+    "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "published": "2026-12-04T09:46:44+00:00",
+    "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
+  },
+  {
     "source": "CNBC Economy",
     "category": "news",
     "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -16,44 +128,12 @@
     "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit."
   },
   {
-    "source": "CNBC Economy",
-    "category": "news",
-    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-    "published": "2026-12-02T08:28:24+00:00",
-    "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
-  },
-  {
-    "source": "CNBC Economy",
-    "category": "news",
-    "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-    "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-    "published": "2026-12-01T19:57:38+00:00",
-    "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team."
-  },
-  {
-    "source": "CNBC Economy",
-    "category": "news",
-    "title": "Job openings rose in October to highest level in more than two years",
-    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-    "published": "2026-12-01T17:01:17+00:00",
-    "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
-  },
-  {
-    "source": "CNBC Economy",
-    "category": "news",
-    "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-    "published": "2026-12-01T11:23:18+00:00",
-    "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
-  },
-  {
-    "source": "CNBC Economy",
-    "category": "news",
-    "title": "South Korea exports more than double in November as chip shipments surge 265%",
-    "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-    "published": "2026-12-01T08:27:32+00:00",
-    "summary": "South Korea\u2019s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments."
+    "source": "Federal Reserve",
+    "category": "central bank",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "published": "2026-12-04T21:30:00+00:00",
+    "summary": "Federal Reserve Board announces approval of application by First Bancorp"
   },
   {
     "source": "Federal Reserve",
@@ -62,6 +142,22 @@
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "published": "2026-12-01T21:00:00+00:00",
     "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infrastructure"
+  },
+  {
+    "source": "ECB",
+    "category": "central bank",
+    "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "published": "2026-12-04T13:00:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "ECB",
+    "category": "central bank",
+    "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "published": "2026-12-04T08:15:00+00:00",
+    "summary": ""
   },
   {
     "source": "ECB",
@@ -112,20 +208,12 @@
     "summary": ""
   },
   {
-    "source": "ECB",
+    "source": "Bank of England",
     "category": "central bank",
-    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-    "published": "2026-11-30T14:30:00+00:00",
-    "summary": ""
-  },
-  {
-    "source": "ECB",
-    "category": "central bank",
-    "title": "Piero Cipollone: Interview with The Asian Banker",
-    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-    "published": "2026-11-30T10:00:00+00:00",
-    "summary": ""
+    "title": "Nathana\u00ebl Benjamin reappointed to the Financial Policy Committee",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+    "published": "2026-12-04T12:00:00+00:00",
+    "summary": "Nathana\u00ebl Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor."
   },
   {
     "source": "Bank of England",
@@ -136,12 +224,12 @@
     "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder"
   },
   {
-    "source": "Bank of England",
-    "category": "central bank",
-    "title": "Bank of England statement: Bank Sepah International Plc",
-    "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-    "published": "2026-11-30T09:30:00+00:00",
-    "summary": "Statement from the Bank of England on Bank Sepah International Plc"
+    "source": "Yahoo (stocks)",
+    "category": "news",
+    "title": "Crypto needs a full cryptography overhaul within the next 5 months 'at best'",
+    "link": "https://finance.yahoo.com/video/crypto-needs-a-full-cryptography-overhaul-within-the-next-5-months-at-best-181937878.html",
+    "published": "2026-12-04T18:19:37+00:00",
+    "summary": "Kevin Kelly and his panel of experts weigh in on crypto as encryption concerns sweep the industry.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Y"
   },
   {
     "source": "Yahoo (rates)",
@@ -150,5 +238,189 @@
     "link": "https://www.barchart.com/story/news/9086621/3-reasons-why-bonds-look-better-than-stocks-over-the-long-term",
     "published": "2026-12-01T20:46:31+00:00",
     "summary": "Locking in rates of roughly 5% with potential upside beyond that is a pretty easy call."
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Silver Crashed in 2026. Buy the ETF or Its Biggest Miner for 2027?",
+    "link": "https://www.fool.com/investing/2026/12/04/silver-crashed-in-2026-buy-the-etf-or-its-biggest-miner-for-2027/",
+    "published": "2026-12-04T22:07:10+00:00",
+    "summary": "Has silver's sell-off created an opportunity to buy for 2027?"
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Sphere Labs CEO says AI might be the last invention",
+    "link": "https://www.thestreet.com/crypto/innovation/sphere-labs-ceo-says-ai-might-be-the-last-invention",
+    "published": "2026-12-04T21:54:27+00:00",
+    "summary": "Lee says stablecoins let people with thin credit records transact and AI can help banks trust them enough to lend, a bet that leans on rules still taking effect in January 2027."
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
+    "link": "https://finance.yahoo.com/video/crypto-space-melting-ai-fears-195221563.html",
+    "published": "2026-12-04T19:52:21+00:00",
+    "summary": "Bitcoin extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. The weakness in digital assets was exacerbated by fresh worries over the AI trade, which sent equities l"
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Dollar drops after jobs report but set for weekly gain",
+    "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-heads-sixth-weekly-gain-021529818.html",
+    "published": "2026-12-04T19:49:18+00:00",
+    "summary": "By Chuck Mikolajczak NEW YORK, Dec 4 (Reuters) - The dollar fell on Friday after a surprisingly soft US payrolls report dampened expectations for rate hikes from the Federal Reserve next year,"
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+    "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?siteid=yhoof2&yptr=yahoo",
+    "published": "2026-12-04T19:12:00+00:00",
+    "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls."
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Yen Boost Is Good News for Treasuries",
+    "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/yen-boost-is-good-news-for-treasuries-yx9ClnRsD0bjaEKDKnQA?siteid=yhoof2&yptr=yahoo",
+    "published": "2026-12-04T17:22:25+00:00",
+    "summary": "A weaker-than-expected jobs report has triggered a rally in U.S. government debt, but bond traders must also thank the yen for their good fortune."
+  },
+  {
+    "source": "Yahoo (dollar)",
+    "category": "news",
+    "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-rout-unlikely-fuel-unwind-162638101.html",
+    "published": "2026-12-04T16:26:38+00:00",
+    "summary": "By Gertrude Chavez-Dreyfuss NEW YORK, Dec 4 (Reuters) - A sharp selloff in cryptocurrencies this week has sparked debate over whether a prolonged downturn in digital assets could hit the Treasury"
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
+    "link": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html",
+    "published": "2026-12-04T22:15:04+00:00",
+    "summary": "Investing.com -- Hedge funds increased their bullish bets on Brent crude oil at the fastest pace since August, as renewed violence in the Middle East shifted attention away from concerns about an oversupply of oil."
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "Energy & Utilities Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?siteid=yhoof2&yptr=yahoo",
+    "published": "2026-12-04T21:57:00+00:00",
+    "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities."
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "Auto & Transport Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?siteid=yhoof2&yptr=yahoo",
+    "published": "2026-12-04T21:53:00+00:00",
+    "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector."
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html",
+    "published": "2026-12-04T21:21:17+00:00",
+    "summary": "The S&P/TSX Composite Index edged lower on Friday, snapping a seven-session rally as losses in infor"
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "How major US stock indexes fared Friday 12/4/2026",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+    "published": "2026-12-04T21:18:29+00:00",
+    "summary": "Sharp drops for AI stocks wiped out Wall Street\u2019s gains for the week.5% Friday, even though more stocks rose within the index than fell."
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
+    "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html",
+    "published": "2026-12-04T20:52:25+00:00",
+    "summary": "Energy stocks were mixed late Friday afternoon with the NYSE Energy Sector Index little changed, par"
+  },
+  {
+    "source": "Yahoo (oil)",
+    "category": "news",
+    "title": "Core Laboratories: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.fool.com/earnings/takeaways/2026/12/04/core-laboratories-3-key-takeaways-for-long-term-investors/",
+    "published": "2026-12-04T20:38:36+00:00",
+    "summary": "The company's lean operating structure generates free cash flow even amid geopolitical disruptions, funding shareholder returns without heavy capital needs."
+  },
+  {
+    "source": "Yahoo (gold)",
+    "category": "news",
+    "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-weak-jobs-report-221318132.html",
+    "published": "2026-12-04T22:13:18+00:00",
+    "summary": "Happy Friday, traders. Welcome to our weekly market wrap, where we look back at the last five trading days and the economic data, market news, and headlines that have shaped gold prices and other key correlated assets."
+  },
+  {
+    "source": "Yahoo (gold)",
+    "category": "news",
+    "title": "New CFO Appointment Could Be A Big Moment For Minerals 260 Stock (ASX:MI6)",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cfo-appointment-could-big-moment-201744505.html",
+    "published": "2026-12-04T20:17:44+00:00",
+    "summary": "Minerals 260 appointed experienced mining executive Paul Hegarty as Chief Financial Officer as the business advances its 100% owned 6.2Moz Bullabulling Gold Project near Kalgoorlie, with former CFO Jamie Armes shifting focus to company secretary, governance and risk. The reshuffle concentrates seaso"
+  },
+  {
+    "source": "Yahoo (gold)",
+    "category": "news",
+    "title": "Seabridge Gold (TSX:SEA) Shares Jumped, So What Is Drawing Attention Now?",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-tsx-sea-shares-201112130.html",
+    "published": "2026-12-04T20:11:12+00:00",
+    "summary": "Seabridge Gold (TSX:SEA) is back in focus after the Nisga'a Treaty Nation and Tahltan Nation publicly backed the KSM project's substantially started designation in northwest British Columbia, marking a key regulatory milestone for the miner. That backing arrives as Seabridge Gold\u2019s share price has j"
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "BC-US-Foreign Exchange",
+    "link": "https://finance.yahoo.com/markets/currencies/articles/bc-us-foreign-exchange-150028185.html",
+    "published": "2026-12-04T15:00:28+00:00",
+    "summary": "NEW YORK (AP) \u2014 Foreign Exchange, New York prices.Rates for trades of $1 million minimum."
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+    "link": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-19-month-100809265.html",
+    "published": "2026-12-04T10:08:09+00:00",
+    "summary": "Investing.com -- Sterling traded lower on Friday while the euro also slipped, as a global risk-off wave and a firm dollar ahead of U.S. jobs data weighed on majors."
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+    "link": "https://finance.yahoo.com/news/boj-sees-rising-inflation-risks-055015788.html",
+    "published": "2026-12-04T05:50:15+00:00",
+    "summary": "TOKYO, Dec 4 (Reuters) - The Bank of Japan expects price pressures to intensify next year due to stubbornly high producer costs, renewed food inflation, a weak yen and big government spending, people familiar with its thinking said, risks that may lead to \u200cmore rate hikes than markets project. Follo"
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "BC-Nikkei 225 Futures",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013377.html",
+    "published": "2026-12-03T23:30:13+00:00",
+    "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Thursday, December 03.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "Treasury\u2019s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+    "link": "https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36?siteid=yhoof2&yptr=yahoo",
+    "published": "2026-12-03T16:43:00+00:00",
+    "summary": "The meeting could support market\u2019s expectations of a joint intervention in currency markets to support the yen, which is trading at a weak level of 160.6 a dollar."
+  },
+  {
+    "source": "Yahoo (yen)",
+    "category": "news",
+    "title": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+    "link": "https://finance.yahoo.com/markets/currencies/articles/japan-us-finance-chiefs-hold-014517015.html",
+    "published": "2026-12-03T15:31:50+00:00",
+    "summary": "By Takaya Yamaguchi and Leika Kihara TOKYO, Dec 3 (Reuters) - Japanese Finance Minister Satsuki Katayama said on Thursday she had agreed with US Treasury Secretary Scott Bessent to maintain close"
   }
 ]
