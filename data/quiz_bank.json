@@ -1360,5 +1360,229 @@
     "items": [],
     "explain": "The VIX measures what traders pay for protection against swings in the S&P 500, so a jump means nervousness. It does not predict rising prices or point to the Fed.",
     "date": "2026-12-04"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "The Nasdaq fell 1.49% while the Dow fell 0.67%. What best explains the gap?",
+    "options": [
+      "Rising Treasury yields hurt tech valuations far more than industrials",
+      "A bigger-than-expected Fed hike hit growth stocks harder than others",
+      "Falling oil prices hit energy firms that dominate the Nasdaq index",
+      "The selling was centered on AI and big tech names that weigh more in the Nasdaq"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "The damage came from Nvidia, Tesla and other AI-linked names, which carry more weight in the Nasdaq. Yields actually eased today, and the Fed hike was already expected.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "tf",
+    "topic": "rates",
+    "q": "The 10-year Treasury yield rose about 2 basis points on Monday as traders prepared for the Fed's expected hike.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The 10-year yield fell 2 basis points to about 5.0%. It stayed high because of the coming hike, but it did not rise.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "The Fed hikes on Wednesday as expected but hints it may pause because of the 6,000 drop in payrolls. What would the 2-year yield probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The hike is already priced in, so the new information is the softer path afterward. Short-term yields mostly follow where traders think the Fed goes next.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "The Bank of Japan hints that it could hike again in January after raising rates in December. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A second hike would narrow the gap between Japanese and US rates, which makes holding yen more attractive. That pushes USD/JPY lower from around 160.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "updown",
+    "topic": "commodities",
+    "q": "The dollar climbs after the Fed meeting and keeps climbing. What would gold, at $3,805.7, probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Gold is priced in dollars, so a stronger dollar makes it more expensive for other buyers and tends to weigh on it. Today's 0.59% gain came when the dollar was easing.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "updown",
+    "topic": "terms",
+    "q": "Nvidia's 10-Q arrives on Wednesday and adds several new risk factors. What would the VIX, at 23.26, probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "New risk warnings from the center of the AI trade would raise fear, so traders pay more for protection and the VIX climbs.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "order",
+    "topic": "map",
+    "q": "Put today's AI selloff in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Nvidia delays its 10-Q and testimony contradicts Huang",
+      "Investors doubt the numbers behind the AI boom",
+      "AI and big tech stocks sell off",
+      "S&P 500 falls 1.02% and the VIX rises"
+    ],
+    "explain": "The company-specific news came first, which created doubt, which hit the AI stocks, and then the index and fear gauge reacted.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "order",
+    "topic": "map",
+    "q": "Put the SoftBank credit worry in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "OpenAI's revenue stalls",
+      "SoftBank's $64.6 billion bet looks riskier",
+      "Lenders want more protection against default",
+      "SoftBank's default insurance hits its highest cost since 2009"
+    ],
+    "explain": "A weaker OpenAI makes SoftBank's investment look shakier, so lenders pay more for insurance, and that pushes the cost of default protection up.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "tf",
+    "topic": "terms",
+    "q": "The VIX rising 7.34% to 23.26 means traders were paying more for protection against stock swings.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The VIX is built from the price of that protection, so a higher reading means more fear. It fits a day when the S&P 500 fell 1.02%.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "tf",
+    "topic": "stocks",
+    "q": "Tesla fell more than 10% mainly because merger talks with SpaceX ended after the two sides could not agree on valuation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The special committees failed to agree on terms, including valuation. That removed deal hopes and put the focus back on how richly Tesla is priced.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "tf",
+    "topic": "commodities",
+    "q": "Gold's 0.59% rise to $3,805.7 means it is now higher than where it started the year.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Gold is still down roughly 13% this year. Today's gain is a small bounce inside a larger decline.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "A Fed hike is due Wednesday, yet the 10-year yield only slipped 2 basis points. What best explains the calm?",
+    "options": [
+      "Foreign central banks bought Treasuries all day to defend the yen",
+      "The hike is already priced in and the path after it is unclear",
+      "Oil falling 2.31% erased worries about inflation and rate hikes",
+      "Traders think the Fed will cut rates on Wednesday after the payroll drop"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Because almost everyone expects the hike, it does not move yields. The weak jobs report makes the next step uncertain, so traders stay cautious.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "Why might the Fed's hike move the 10-year yield less than the 2-year this time?",
+    "options": [
+      "Weak payrolls guarantee the Fed will cut, which locks in lower long-term yields",
+      "The inflation is supply-driven, and policy surprises pass through less to long yields",
+      "Inflation from the Iran war is demand-driven, so the Fed ignores it in setting rates",
+      "Long-term yields only respond to ECB decisions and not to the Fed's own moves"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The SF Fed note says policy surprises mostly reach longer-term yields when inflation is demand-driven. The current inflation comes from energy supply, so the effect should be smaller.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "Why might a December Bank of Japan hike fail to lift the yen much?",
+    "options": [
+      "BOJ hikes cannot affect the yen because Japan's government sets the exchange rate directly",
+      "The BOJ is reluctant to hike in January while the Fed stays hawkish, so the gap stays wide",
+      "Japan's inflation is falling below 2%, so traders expect the BOJ to start cutting soon",
+      "The hike would take Japan's rate above the Fed's 3.875%, which already pulled the yen up"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The BOJ's rate is 1.25% against the Fed's 3.875%, so one cautious hike barely closes the gap. The BOJ's own report says inflation is heading above 2%, not below.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "Micron was called 'the canary in the AI coal mine.' Why does its earnings report next week matter?",
+    "options": [
+      "Its results already showed AI spending collapsing across the whole market",
+      "It is the company that delayed its quarterly filing until Wednesday",
+      "It ended merger talks with SpaceX, which hurt AI sentiment across the market",
+      "Its earnings will show whether demand for AI chips is holding up"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "A canary warns of danger early, so Micron's results are seen as an early read on AI demand. The SpaceX talks involved Tesla and the filing delay was Nvidia.",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "WTI fell 2.31% to $81.23 while hedge funds raised bullish Brent bets at the fastest pace since August. How do those fit together?",
+    "options": [
+      "Hedge funds only buy oil when prices fall, so their bets caused the drop today",
+      "The day's drop reflected growth fears, while big investors bet on war supply risk",
+      "The war ended and prices fell, but hedge funds have not noticed the change yet",
+      "Hedge funds were wrong and had to sell, so the price drop shows their bets failed"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Oil fell with the stock market on worries about demand, while the funds are focused on the risk that war disrupts supply. The two views can exist at the same time.",
+    "date": "2026-12-07"
   }
 ]

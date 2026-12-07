@@ -1,31 +1,31 @@
 [
   {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to tell whether the price jump fades on its own or leaks into wages and services. Euro area inflation reached 4%, the Bank of England hiked to 4% and the Fed sits at 3.875%, which led traders to lean toward a 25 basis point hike because the economy looked strong while prices were hot.",
-    "today": "That strong-economy story took a hit on Friday, because [[nonfarm payrolls]] fell by 6,000 in November when economists expected a gain of 86,000, and that followed a 165,000 gain in October. The unemployment rate edged lower, so the picture is mixed, but the headline miss was big enough to cool expectations for Fed hikes next year, which pushed Treasury yields and the dollar lower. It also clashes with the ADP report earlier in the week that showed private companies adding 76,000 jobs, and Trump said he got a phone call from Warsh ahead of the Fed meeting where they discussed the economy and the labor market. Elsewhere, India's central bank raised rates by a bigger-than-expected 50 basis points with retail inflation at 6.09%, which shows the energy price problem is not only a Western story.",
+    "name": "AI trade jitters",
+    "backstory": "The biggest AI-linked tech firms make up so much of the S&P 500 that doubts about AI hit the whole market. After Nvidia's CEO left in November, stocks sold off, and then his return set off a huge Nasdaq rally, so the market has been swinging on every AI headline since.",
+    "today": "Nvidia fell after delaying its 10-Q, the quarterly financial filing, with a new deadline on Wednesday that analysts will read for extra risk warnings. Nvidia's general counsel also gave House committees testimony that contradicted Huang on a Megaspeed sales block, and AMD faced questions over its China revenue. Beyond Nvidia, Micron was called the canary in the AI coal mine ahead of its earnings next week, CoreWeave moved to sell stock and faced a skeptical report on neocloud revenue, and SoftBank's cost of default insurance hit its highest level since 2009 as OpenAI's revenue stalled.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-07"
   },
   {
-    "name": "AI trade jitters",
-    "backstory": "The biggest AI-linked tech firms are such a large part of the S&P 500 that doubts about AI hit the whole market. After Nvidia's CEO left on Nov 12, stocks sold off and official papers warned that AI [[valuation]]s look stretched, and then Nvidia's board approved Jensen Huang's return and the Nasdaq jumped 6.51% in a day.",
-    "today": "AI worries came roaring back, with sharp drops in AI stocks wiping out Wall Street's gains for the week and the Nasdaq falling 2.37%. The OECD warned that an AI sell-off could hamper global growth, and Bitcoin broke below $50,000 on fears that AI could crack its encryption. Nvidia's CEO also got a fresh headache, because Huang will testify at a closed-door House Intelligence hearing on Dec. 10 over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer, and a congressman said Huang had a high-level security clearance until November. On top of that, OpenAI told employees it must 'lean into the pressures' of being a public company as it prepares for a potentially massive IPO next year. The headlines don't pin the day's drop on any single event, so it looks like several worries piling up at once.",
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply and pushed up headline inflation, so central banks have been trying to tell whether the price jump fades on its own or leaks into wages and services. The Fed sits at 3.875% while the Bank of England has hiked to 4%, and traders had leaned toward a Fed hike because the economy looked strong while prices were hot.",
+    "today": "The Fed is widely expected to raise rates on Wednesday, which would be its second hike this year. The weak November jobs report, with payrolls down 6,000, has made the move after the hike much less clear, and commentators say the hike itself is the easy part. Yields stayed high and the dollar eased, while Trump said he got a call from Warsh ahead of the meeting, and India's central bank hiked by a sharper-than-expected 50 basis points with inflation at 6.09%.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-07"
   },
   {
     "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to intervene, selling dollars to buy yen, including a record $50 billion in one day. The BOJ's 1.25% rate sits 2.625 percentage points below the Fed's 3.875%, which encourages traders to sell yen and hold dollars.",
-    "today": "USD/JPY rose 0.22% to 160.93, so the yen stayed weak, and the reasons for today's slip aren't obvious. Reuters reported that the Bank of Japan expects price pressures to intensify next year because of stubbornly high producer costs, renewed food inflation, a weak yen and big government spending, though it sees no wage-price spiral, and this could lead to more rate hikes than markets expect. Japan's finance minister also agreed on Thursday with US Treasury Secretary Bessent to keep close cooperation on currencies, and the market read that as a hint that joint intervention could be on the table. The BOJ's report to parliament says inflation is likely to rise clearly above 2%.",
+    "backstory": "A weak yen pushed Japan to intervene by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's 1.25% rate sits far below the Fed's 3.875%, which encourages traders to sell yen and hold dollars.",
+    "today": "USD/JPY fell 0.38% to 160.32, helped by the softer dollar and falling yields. Japan's prime minister said Tokyo and Washington will coordinate closely and with urgency on yen moves, and Reuters reported that the Bank of Japan is poised to raise rates this month but is reluctant to hike again in January even with a more hawkish Fed. The BOJ's own report says inflation is likely to rise clearly above 2%.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-07"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below records because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion.",
-    "today": "WTI fell 1.53% to $83.07, so the oil price went down with the rest of the market, probably because traders feared slower growth. Even so, hedge funds raised their bullish Brent bets at the fastest pace since August, because renewed violence in the Middle East pulled attention away from concerns that there was too much oil. In other words, big investors are betting on supply risk even on a day when the market price fell.",
+    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below record highs because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion.",
+    "today": "WTI fell 2.31% to $81.23 as the supply outlook looked mixed, and energy stocks slipped as well. Hedge funds have been adding bullish Brent bets at the fastest pace since August, so big investors are betting on supply risk even on a day when the price fell. The OECD also warned that an AI sell-off could hamper global growth, which would cut demand for oil.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-07"
   },
   {
     "name": "US midterms and the dollar",
