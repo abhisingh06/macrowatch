@@ -1812,5 +1812,234 @@
     "items": [],
     "explain": "If dollar stablecoins become the cash side of tokenized trades, dollars spread into foreign markets and demand for them can grow.",
     "date": "2026-12-08"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "The Dow fell 3.13%, a bit more than the Nasdaq's 3.03%, even though AI financing was a main trigger. What best explains that?",
+    "options": [
+      "The Nasdaq had a smaller rate-hike worry than the Dow because tech companies earn more cash",
+      "The Dow holds more Nvidia than the Nasdaq, so Nvidia's drop to a November low hit it harder",
+      "The worry spread past tech, with Caterpillar down 50% from its June high and banks falling too",
+      "Oil stocks in the Dow fell sharply after crude slid more than 5% during the trading day"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Caterpillar and banks fell too, which shows rate and AI worries reached well beyond tech. Crude only slipped 0.73%, and the Nasdaq is the one that is heavy in tech.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "The Fed signaled two or three more hikes, yet the 10-year yield finished down 1 bp at 4.93%. Which explanation fits best?",
+    "options": [
+      "Foreign investors bought heavily at the open because the dollar had fallen against the yen",
+      "Traders expect the Fed to reverse course soon, which pulls long yields down before short ones",
+      "The 10-year yield only reacts to oil prices, and WTI barely moved during the trading day",
+      "Long yields react less to Fed surprises when inflation comes from supply shocks like energy"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "The San Francisco Fed paper says Fed surprises pass through to long-term rates mostly when inflation is demand-driven. With supply-driven pressure, the front end moves and the long end mostly shrugs.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "tf",
+    "topic": "rates",
+    "q": "The 10-year Treasury yield rose about 1 basis point on Thursday, finishing at 4.93%, as the stock selloff deepened.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "It fell 1 basis point, which is a tiny move. The shorter-term yields were the ones that rose after the hot core inflation reading.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "Stocks fell about 3% on Thursday, yet the 2-year yield stayed at 4.78%. If core inflation stays near 2.9% and the Fed sticks to its hike plan, what will the 2-year yield most likely do next?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The obvious guess is that falling stocks pull yields lower. But the 2-year follows the Fed's expected path, and sticky core prices keep more hikes in play, so it stays supported.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "order",
+    "topic": "map",
+    "q": "Put today's AI financing chain in the right order, from cause to effect.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Fed signals more hikes",
+      "Borrowing for data centers gets pricier",
+      "Projects like Nscale's buildout pause",
+      "Neocloud stocks like CoreWeave fall"
+    ],
+    "explain": "Higher expected rates raise the cost of borrowing for data centers, which slows projects, and that shows up in the stock prices of the neocloud companies that depend on that money.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "order",
+    "topic": "fx",
+    "q": "Put the yen chain in the right order, from cause to effect.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Fed hike widens the gap over Japan's 1.25%",
+      "Traders sell yen to hold higher-paying dollars",
+      "USD/JPY climbs to 161.67, above 160",
+      "Tokyo may step in again to defend the yen"
+    ],
+    "answer_note": "",
+    "explain": "The rate gap is the cause, the yen selling is the reaction, the move above 160 is the result, and the possible intervention is the response.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "Headline CPI fell 0.1% in November, yet stocks sold off hard. What is the best reason the report still worried traders?",
+    "options": [
+      "Falling prices signaled a weak economy, so the Fed announced it would cut rates",
+      "The yearly headline rate jumped above forecasts to 3.7%, a surprise that hit stocks",
+      "Core prices rose 0.2% and are up 2.9% on the year, so pressure goes beyond energy",
+      "Gasoline prices rose in November, which showed the Iran war was getting worse again"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "The headline rate of 3.7% matched forecasts and gasoline got cheaper. What worried traders was that core prices, which leave out food and energy, are still stubborn.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "tf",
+    "topic": "terms",
+    "q": "Core CPI, which strips out food and energy, rose 3.7% from a year earlier in November.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Core CPI is up 2.9% from a year ago. The 3.7% figure is the yearly headline rate, which includes food and energy.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Gold fell 2.39% to $3,711 even though stocks were in free fall. What best explains the move?",
+    "options": [
+      "Falling stocks made gold miners unload bullion to raise cash, which flooded the market",
+      "A lower 10-year yield made gold less appealing than Treasuries paying about 4.93%",
+      "Rising rate expectations and a stronger dollar made a no-interest metal less attractive",
+      "Weak payrolls of minus 6,000 cut jewelry demand and lowered the price of gold"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Gold pays no interest, so a Fed signaling more hikes and a 1.04% jump in the dollar index make it less attractive. The 10-year yield barely moved, so it was not the driver.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "tf",
+    "topic": "commodities",
+    "q": "WTI crude slipped less than 1% on Thursday because worries about tanker attacks roughly offset fears of too much oil and weaker demand.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "WTI fell 0.73% to $81.41 while Brent settled slightly higher, so supply fears and demand fears roughly canceled out.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "The BOJ is wary of hiking again in January but is reported to be poised to hike this month. According to its own report, why does a hike make sense?",
+    "options": [
+      "Japan's rate of 1.25% is already higher than the Fed's rate of 3.875%",
+      "Japan's economy is growing faster than ever, so growth needs to be slowed",
+      "The yen is too strong, which is squeezing profits at exporters like Toyota",
+      "A weak yen, pricier oil and chips, and wage pass-through push inflation above 2%"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "The BOJ report expects inflation to rise clearly above 2% because of wages, oil, AI-driven chip prices and the weak yen itself. Japan's rate is far below the Fed's and its growth is expected to be moderate.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "Why can a paused Nscale data center and falling CoreWeave shares end up hurting Nvidia and the broad S&P 500?",
+    "options": [
+      "Neocloud firms own big stakes in Nvidia, so their drops directly cut its share price",
+      "Neocloud firms are regulated like banks, so their losses force banks to lend less",
+      "Neocloud firms borrow to buy chips, so costlier funding means fewer orders for suppliers",
+      "Neocloud firms set the Fed's rate path, so their weakness signals more hikes ahead"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Neoclouds rely on borrowed money to buy chips and equipment. When funding gets pricier, they order less, and the heavyweight suppliers in the index feel it.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "updown",
+    "topic": "commodities",
+    "q": "Suppose more tankers are attacked in the Middle East while US stocks keep falling. What would WTI crude, now $81.41, most likely do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The obvious guess is that falling stocks mean lower oil. But tanker attacks threaten supply, which is what kept oil from falling today even with a 3% stock drop.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "The 10-year minus 2-year gap is about 14 bp. If a hawkish Fed lifts short yields more than long yields, what happens to that gap?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Short yields rising faster than long ones makes the curve flatter, so the gap shrinks. A curve flattener trade bets on exactly that, and the main risk is a growth scare that reverses it.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "The deficit is up 28% from a year ago and above half a trillion dollars. How does that help explain the 10-year yield holding at 4.93% on a day stocks fell 3%?",
+    "options": [
+      "A bigger deficit lowers inflation, so long-term lenders accept the same yield as before",
+      "More Treasury supply means investors may demand higher yields, which props up long-term yields",
+      "A bigger deficit makes the Fed cut rates, which pins down the 10-year yield",
+      "A bigger deficit means the government needs fewer loans, which keeps long yields flat"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The government has to sell more Treasuries to fund the deficit, and buyers may ask for more yield to take them. That pull offsets the downward pressure from weak jobs and falling stocks.",
+    "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "fx",
+    "q": "The dollar index rose 1.04% to 105.74 while the S&P 500 fell 2.91%. Which explanation fits best?",
+    "options": [
+      "Expected Fed hikes make dollar assets pay more, and some investors also ran to the dollar",
+      "A weak US economy made foreign buyers rush into dollars before the Fed starts cutting",
+      "The midterm election results set off a new wave of tariff-driven dollar buying this week",
+      "Higher oil prices lifted dollar demand because crude is priced in dollars all over the world"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Headlines credit the Fed's hike and its path of more hikes, and there is a pattern of the dollar bouncing after sharp stock selloffs. Oil actually slipped, and the election story has faded.",
+    "date": "2026-12-10"
   }
 ]

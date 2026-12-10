@@ -1,24 +1,31 @@
 [
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. The Fed sits at 3.875% and the Bank of England has already hiked to 4%. Traders leaned toward a Fed hike because the economy looked strong while prices ran hot.",
-    "today": "The Fed is widely expected to raise rates on Wednesday, which would be its second hike this year, and the debate has already moved on to what comes next. A Fed survey says most respondents think inflation is broader than just energy, so they expect another hike by spring. The weak November jobs report, with payrolls down 6,000, makes that second step less clear, and commentators call the hike itself the easy part. Pimco made a contrarian call that inflation has peaked, while the ECB's October consumer survey showed euro area households perceiving inflation at 4.1%, the highest since July 2024, so price worries are not just an American story. The new Fed chairman also wants to change how the Fed debates and communicates and faces resistance, which is why one commentator says this could be the last boring meeting.",
+    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. The Fed was at 3.875% going into this week, the Bank of England had already hiked to 4%, and traders leaned toward a Fed hike because the economy looked strong while prices ran hot.",
+    "today": "The Fed raised rates unanimously on Wednesday, and its projections showed officials split between two or three more hikes in 2027, with inflation expected to stay hotter next year than they thought before. Then November CPI showed headline prices down 0.1% on cheaper gasoline, with the yearly rate still 3.7%, while core prices rose 0.2% and are up 2.9% from a year ago, which tells the Fed the pressure is not only about energy. Trump said Chairman Warsh 'doesn't want to take on the board', and commentators note that Warsh went ahead with the hike despite Trump's push for lower rates.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-10"
   },
   {
     "name": "AI trade jitters",
-    "backstory": "A handful of AI-linked tech giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Nvidia's CEO leaving and then returning in November set off big swings, and the market has jumped on every AI headline since.",
-    "today": "Tech rebounded on Tuesday, with Microsoft up about 4%, but Nvidia sat out the rally while it waits on its delayed [[10-Q]], which now has a Wednesday deadline. The Justice Department charged three people with smuggling Nvidia chips into China and none of them work for Nvidia, and a Chinese CEO was charged in what CNBC calls the first known prosecution tied to Nvidia chip diversion. Strip out Nvidia and the struggling tech stocks and the S&P 500 looks fine this quarter, so the pain is concentrated. On the demand side, October's [[trade deficit]] topped $120 billion, a 19-month high, largely because of another surge in AI-related demand. Micron's earnings next week are the next test, and one analyst says the market does not believe its big [[buyback]] plans.",
+    "backstory": "A handful of AI-linked tech giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Nvidia's CEO leaving and then returning in November set off big swings, and the market has reacted to nearly every AI headline since.",
+    "today": "Nvidia sank to a November low after its delayed [[10-Q]] spelled out more governance and regulatory risks, and analysts are split on how manageable those are. Jensen Huang apologized to Congress over his relationship with a suspected Chinese spy and outlined a plan to overhaul chip sales to stop smuggling. At the same time, a Nscale data center buildout paused, CoreWeave and other [[neocloud]] stocks fell with options traders piling in, and Caterpillar is down 50% from its June high, which shows the worry is spreading beyond tech.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-10"
+  },
+  {
+    "name": "US midterms and the dollar",
+    "backstory": "After the midterms produced what headlines called a Democratic rout, investors wondered how divided government might change tariffs, spending and the dollar. The dollar then rallied hard, but headlines credited hawkish Fed bets and not the election.",
+    "today": "The [[dollar index]] rose 1.04% to 105.74, which headlines call a 21-month high, as investors priced in higher US rates after the Fed hike and the core inflation data. The dollar also jumped against the Canadian dollar. Trump aide Natalie Harp has been pushing for lower rates, but fed funds futures traders sided with the hawks.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-10"
   },
   {
     "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% against the Fed's 3.875%, so traders earn more by holding dollars and keep selling yen.",
-    "today": "USD/JPY barely moved and finished at 160.74, right where Tokyo has been defending. A former BOJ official, Shirai, said Japan may step in again if the yen weakens well past 160, and that any such move is likely to be unilateral. The BOJ's own semiannual report says inflation is likely to rise clearly above 2%, helped by wage increases passed into prices, higher oil, pricier chips and the weak yen itself, which supports a rate hike. Reuters has reported that the BOJ is poised to hike this month but is reluctant to do it again in January, and a weak yen is also lifting earnings at Japanese exporters like Toyota.",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while US rates are much higher, so traders earn more by holding dollars and keep selling yen.",
+    "today": "[[USD/JPY]] rose 0.58% to 161.67, which is above the 160 area that Tokyo has been defending, and the Fed's hike just widened the interest rate gap again. Japan's producer prices rose more than expected to a four-month high on energy and AI-related costs, and the Bank of Japan's own report says inflation is likely to rise clearly above 2%. Reuters has reported that the BOJ is poised to hike this month, though it is reluctant to do so again in January.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-10"
   },
   {
     "name": "Iran war and oil",
@@ -26,12 +33,5 @@
     "today": "[[WTI]] rose 0.69% to $82.15 because worries about more supply disruptions from the Middle East outweighed fears about weaker demand. Energy stocks rose about 0.5%, and hedge funds have been adding bullish Brent bets at the fastest pace since August. A BofA note says packaging companies would gain if oil, rates and the dollar all fall, which shows how many businesses feel the same three pressures at once.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-08"
-  },
-  {
-    "name": "US midterms and the dollar",
-    "backstory": "After the midterms produced what headlines call a Democratic rout, investors asked how divided government might change tariffs, spending and the dollar. The dollar then had its biggest rally since 2024 and hit a 20-month high, though headlines credited hawkish Fed bets and not the election.",
-    "today": "The dollar index rose 0.33% to 104.01 as Treasury yields climbed and traders priced in a possible 25 basis point Fed hike next month, and it is on track for its longest monthly winning streak in two years. Washington also planned a fresh round of tariffs on 14 trading partners while offering lower rates to countries that sign trade deals, which keeps pressure on those partners. There is also a newer explanation going around for why the dollar tends to bounce after sharp stock selloffs, tied to how foreign owners of US stocks protect themselves against currency swings.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-27"
   }
 ]
