@@ -1,0 +1,952 @@
+{
+  "headline": "Oil plunges 6% and tech rebounds, but Fed worries linger",
+  "mood": "mixed",
+  "summary": "Stocks mostly steadied on Friday after a heavy tech selloff the day before, because [[WTI]] crude oil dropped 6.02% to $76.98 on hopes that the Iran war could wind down. Cheaper oil helped pull the [[10-year yield]] down 5 [[basis points]] to 4.88%, which is a relief for tech stocks, so the Nasdaq gained 1.09% and the S&P 500 rose 0.28% while the Dow slipped 0.31%. The [[VIX]] fell 11.36% to 23.25 as fear cooled, though the major indexes still finished the week lower. The catch is that the Fed is still leaning hawkish, with Goolsbee saying inflation is getting worse in services and Waller pressing for more hikes, which is why the dollar stayed near a 21-month high and USD/JPY held at 161.38.",
+  "one_thing": "Oil's 6% drop on hopes of Iran de-escalation was the day's main relief valve, because it pulled yields down and gave stocks room to bounce. But the hope is fragile, since a US naval blockade could erase it, and the Fed is still worried about inflation that isn't just about energy.",
+  "cross_asset": {
+    "stocks": "The Nasdaq rose 1.09% and the S&P 500 rose 0.28% as tech tried to recover from Thursday's rout, with chip names like Micron and Broadcom leading the bounce. The Dow fell 0.31%, likely because energy companies dragged on it after the energy sector fund XLE dropped about 4.5%, though the exact cause isn't spelled out. Even with the rebound, the big indexes still posted weekly losses because central bank tightening and AI worries hit hard earlier in the week.",
+    "rates": "The 10-year [[yield]] fell 5 basis points to 4.88%, which is a modest move, because oil got cheaper, which means inflation should cool a bit, so investors were happier to hold government bonds. That is like lenders accepting a lower interest rate when they feel less worried that prices will keep climbing. The Fed's [[federal funds rate]] now sits at 4.125% after Wednesday's unanimous hike, so yields are falling only a little and the Fed's hawkish tone is keeping a floor under them.",
+    "fx": "The [[dollar index]] slipped 0.18% to 105.48, which leaves it just under a 21-month high and on track for another weekly gain, because the Fed hike and sticky core inflation keep US rates attractive. [[USD/JPY]] rose 0.18% to 161.38, which is still above the 160 level Japan has been defending, because the gap between US rates at 4.125% and Japan's 1.25% pays traders to hold dollars. Safe-haven demand also helped the dollar after the AI-led selloff.",
+    "commodities": "WTI crude fell 6.02% to $76.98, its lowest level since August, because traders bet the Iran war could de-escalate and that 2027 oil supply looks ample. Airline stocks jumped on the cheaper fuel, while oil producers and drillers were hit hard. Gold rose 0.1% to $3749.4, basically flat, though it still lost ground over the week as the hawkish Fed and strong dollar weighed on it."
+  },
+  "storylines": [
+    {
+      "name": "Iran war and oil",
+      "status": "developing",
+      "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below record highs because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion. Since then, traders have swung between fear of new supply disruptions and hope that the war ends.",
+      "today": "Hope won on Friday, with WTI sliding 6.02% to $76.98 on bets that the war might de-escalate and that supply will be comfortable in 2027. Airline stocks surged while energy stocks and drillers like Helmerich & Payne fell and Canada's TSX dropped for a second session. At the same time, a CNBC piece warned that a US naval blockade of Iran could trigger escalation as Tehran runs out of oil revenue, and that would erase the supply forecasts behind today's drop.",
+      "market_link": "Oil got cheaper, which means gasoline and fuel costs should ease, so headline inflation can cool and bond yields can drift lower. Lower yields help stocks that are valued on far-off profits, like tech, while energy stocks fall because their revenue shrinks. Cheaper oil also helps airlines and consumers, but it only calms the Fed if the drop lasts.",
+      "next_chapter": "Any sign of the blockade turning into real military escalation would send crude sharply higher again. On the other side, a credible step toward ending the war would extend the oil slide and add more pressure on energy stocks.",
+      "note": [
+        "Big idea: oil fell 6% because traders bet the Iran war is cooling, and that single move pulled down yields and helped stocks bounce.",
+        "Why: cheaper oil means lower fuel costs, which means less inflation pressure, so bonds rally (yields fall) and growth stocks get relief.",
+        "So what: this is a hope-based move, and a blockade escalation could reverse it fast, so oil is the swing factor for rates, airlines and energy stocks.",
+        "Say it out loud: oil dropped to its lowest since August on de-escalation bets, but the supply forecasts behind it would vanish if the blockade turns into real escalation."
+      ],
+      "headlines": [
+        {
+          "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+        },
+        {
+          "title": "Airline stocks surge as oil prices fall to lowest point since August",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html"
+        },
+        {
+          "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+        },
+        {
+          "title": "TSX Closer: The Index Falls for a Second-Straight Session as Plunging Oil Prices Drag Energy Stocks Lower",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-second-212449443.html"
+        },
+        {
+          "title": "Why Helmerich & Payne Plunged Today",
+          "source": "Yahoo (oil)",
+          "url": "https://www.fool.com/investing/2026/12/11/why-helmerich-and-payne-plunged-today/"
+        },
+        {
+          "title": "Energy selloff: tactical bounce setup or continued slide?",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/energy/articles/energy-selloff-tactical-bounce-setup-211111496.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Central banks vs energy inflation",
+      "status": "developing",
+      "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. The Bank of England had already hiked to 4%, and the Fed went into this week at 3.875% with traders leaning toward a hike because the economy looked strong while prices ran hot.",
+      "today": "The Fed's Goolsbee said inflation looks like it is getting worse, pointing to services and items tied to the AI buildout, which are areas where price increases are slow to reverse. Waller kept pushing the case for more hikes and said he voted for the quarter-point move. This follows Wednesday's unanimous 12-0 hike to a 4% to 4.25% range, with a statement that said the economy is growing at a strong pace and that inflation remains elevated, plus Thursday's CPI showing prices down 0.1% on the month but still up 3.7% from a year ago, with [[core inflation]] at 2.9%. A New York Fed model also sees inflation returning to 2% more slowly than it thought in September.",
+      "market_link": "Core inflation is rising even when gasoline falls, so the Fed can't just wait for energy prices to fix things, which means more rate hikes stay on the table. Higher expected rates make the dollar more attractive and keep yields from falling much, and they make expensive tech stocks look less attractive. That is why a big oil drop only trimmed the 10-year yield by 5 basis points.",
+      "next_chapter": "The next step is the January Fed meeting, where Waller's comments suggest more tightening is possible, along with new inflation data that shows whether services prices keep climbing. Pressure from Trump and his aides for lower rates is also a wildcard, but futures traders have so far sided with the hawks.",
+      "note": [
+        "Big idea: the Fed hiked and is signaling more because inflation looks like it is spreading beyond energy.",
+        "Why: headline CPI fell 0.1% on cheaper gasoline, but core prices rose 0.2% and run 2.9% over the year, and Goolsbee singled out services and AI buildout costs as sticky.",
+        "So what: if inflation is sticky, rate cuts are off the table, which supports the dollar and keeps pressure on long-duration stocks.",
+        "Say it out loud: oil is cooling headline inflation, but the Fed cares about core and services, which is why it keeps sounding hawkish."
+      ],
+      "headlines": [
+        {
+          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        },
+        {
+          "title": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/economy/policy/article/feds-waller-fomc-locked-in-hawkish-signal-for-january-hike-matching-a-half-point-move-204128023.html"
+        },
+        {
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+        },
+        {
+          "title": "Here is what changed in the new Fed statement",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        },
+        {
+          "title": "Trump\u2019s \u2018Human Printer\u2019 Tries to Prompt the Fed Money Printer Ahead of Today\u2019s Rate Decision. The Market Says It Won\u2019t Work.",
+          "source": "Yahoo (rates)",
+          "url": "https://www.barchart.com/story/news/9210232/trumps-human-printer-tries-to-prompt-the-fed-money-printer-ahead-of-todays-rate-decision-the-market-says-it-wont-work"
+        },
+        {
+          "title": "Treasury Yields Fall With Oil Prices",
+          "source": "Yahoo (dollar)",
+          "url": "https://www.wsj.com/finance/long-term-jgb-yields-fall-as-chip-stocks-drop-3750470c?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title": "The New York Fed DSGE Model Forecast\u2014 December 2026",
+          "source": "NY Fed Liberty Street",
+          "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "AI trade jitters",
+      "status": "developing",
+      "backstory": "A handful of AI-linked tech giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Nvidia's CEO leaving and then returning in November set off big swings, and the market has reacted to nearly every AI headline since.",
+      "today": "After Thursday's heavy selloff, Wall Street found its footing on Friday, with chip stocks like Micron (up 7%) and Broadcom bouncing. The relief was limited, because Seoul and Taipei fell more than 5% and Tokyo dropped 3.8% on tech losses, and worries about [[neocloud]] companies helped push the major US indexes to weekly losses. Congress is still pressing Nvidia's Jensen Huang, with questions about whether Washington can push him out, and Commerce Secretary Howard Lutnick faces pressure too. OpenAI also launched GPT-6.3 Astra a month after its previous model disappointed users.",
+      "market_link": "AI doubts hit the biggest stocks, which drags the whole index, so investors rush to safer assets like the dollar and Treasuries. Because AI companies also borrow heavily to build data centers, shaky sentiment can raise financing costs for them, and that can spread into credit markets and the broader economy.",
+      "next_chapter": "Watch Lutnick's appearance on Capitol Hill next week and any further news on Nvidia's governance, plus whether neocloud stocks stabilize or keep falling. A second strong day for chips would suggest Thursday was a shakeout rather than the start of something bigger.",
+      "note": [
+        "Big idea: the AI trade is wobbling, and Friday's bounce was a pause rather than a fix.",
+        "Why: a few huge AI companies carry the index, so doubts about Nvidia, data center buildouts and funding hit everything at once.",
+        "So what: Asian markets fell much harder than the US on Friday, which shows how global the AI exposure is.",
+        "Say it out loud: this isn't just a tech story, because AI spending now shows up in inflation, credit and even central bank speeches."
+      ],
+      "headlines": [
+        {
+          "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+        },
+        {
+          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "title": "Why Broadcom Stock Is Jumping Again",
+          "source": "Yahoo (stocks)",
+          "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+        },
+        {
+          "title": "Wall Street stocks find footing after AI-led rout",
+          "source": "Yahoo (dollar)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html"
+        },
+        {
+          "title": "Uncertainties continue after brutal sell-off, Nvidia CEO does little to ease Congress concerns",
+          "source": "Yahoo (dollar)",
+          "url": "https://finance.yahoo.com/video/uncertainties-continue-after-brutal-sell-off-nvidia-ceo-does-little-to-ease-congress-concerns-143905910.html"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
+          "source": "Yahoo (gold)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+        },
+        {
+          "title": "Spencer Jakab | Boring Is Good",
+          "source": "Yahoo (gold)",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/spencer-jakab-boring-is-good-fYADhsYCOeem89pgL4dc?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Yen defense",
+      "status": "developing",
+      "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while US rates are much higher, so traders earn more by holding dollars and keep selling yen.",
+      "today": "USD/JPY rose 0.18% to 161.38, which is above the 160 area Tokyo has been defending, while the dollar index sat just below a 21-month high and was heading for another weekly gain. Japan's producer prices rose more than expected to a four-month high on energy and AI-related costs, which supports the case for a Bank of Japan hike. The dollar is also on track for its eighth straight weekly gain against the euro.",
+      "market_link": "A higher US rate and a lower Japanese rate means traders earn more holding dollars, so they sell yen and push USD/JPY up. Rising inflation in Japan makes a BOJ hike more likely, which would narrow the gap and could suddenly strengthen the yen, especially if Tokyo steps in again.",
+      "next_chapter": "A Bank of Japan hike this month would be the next test, since Reuters has reported the bank is poised to move though it is reluctant to do so again in January. Another run of yen selling beyond current levels would raise the odds of more intervention.",
+      "note": [
+        "Big idea: the yen stays weak because the Fed keeps rates high while Japan's are low.",
+        "Why: US rates are about 2.9 points above Japan's, so holding dollars pays more, and Friday's Fed talk widened the gap again.",
+        "So what: a BOJ hike or Japanese intervention could make the yen jump quickly, which is the main risk for anyone betting on a higher USD/JPY.",
+        "Say it out loud: Tokyo is defending 160, the market is leaning on it at 161, and Japan's rising producer prices give the BOJ a reason to move."
+      ],
+      "headlines": [
+        {
+          "title": "Dollar heads for eighth weekly gain versus euro on rate outlook",
+          "source": "Yahoo (dollar)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/king-dollar-reigns-ai-trade-012753384.html"
+        },
+        {
+          "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-slide-dollar-eyes-042125371.html"
+        },
+        {
+          "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hovers-near-043506131.html"
+        },
+        {
+          "title": "Japan PPI rises more than expected in Nov to 4-mth high",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/economy/articles/japan-ppi-rises-more-expected-003023047.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    }
+  ],
+  "stories": [
+    {
+      "tag": "Oil -> inflation",
+      "title": "Oil drops to its lowest since August",
+      "what": "WTI crude fell 6.02% to $76.98 as investors bet that the Iran war could de-escalate and that oil supply in 2027 looks healthy. Energy stocks fell sharply, with the energy sector fund XLE down about 4.5%, while airlines rallied on cheaper fuel.",
+      "why": "Oil feeds into almost every price, so a big drop helps cool headline inflation and lets bond yields fall. For a normal person that means cheaper gas and flights, and for the Fed it is only a partial help because core inflation is still sticky.",
+      "watch": "Watch for any sign that the US naval blockade of Iran turns into real escalation, because that would quickly send crude back up."
+    },
+    {
+      "tag": "AI rebound",
+      "title": "Tech steadies after a rough Thursday",
+      "what": "The Nasdaq gained 1.09% and the S&P 500 rose 0.28% as chip stocks like Micron and Broadcom bounced, though the major indexes still ended the week lower. Asian markets were hit much harder, with Seoul and Taipei down more than 5% and Tokyo down 3.8%.",
+      "why": "A few AI companies carry so much of the index that their moves set the mood for everything else. Falling oil and yields helped the rebound, but doubts about AI financing and neocloud companies haven't gone away.",
+      "watch": "Watch whether chips can bounce again on Monday and how neocloud stocks like CoreWeave trade."
+    },
+    {
+      "tag": "Fed stays hawkish",
+      "title": "Goolsbee and Waller keep the pressure on",
+      "what": "Chicago Fed President Goolsbee warned that inflation is getting worse in services and AI-buildout items, and Governor Waller pressed the case for more hikes. This comes after the Fed raised rates 12-0 on Wednesday and after Thursday's CPI showed core prices up 2.9% from a year ago.",
+      "why": "If inflation is spreading beyond energy, the Fed can't treat cheaper oil as the end of the story, so rates stay high for longer. That keeps the dollar strong and limits how far yields can fall.",
+      "watch": "Watch January Fed meeting talk and any further comments from Fed officials on whether another hike is likely."
+    },
+    {
+      "tag": "Dollar and yen",
+      "title": "Dollar holds near a 21-month high",
+      "what": "The dollar index slipped 0.18% to 105.48 but is still heading for another weekly gain, and USD/JPY edged up to 161.38, above Japan's 160 line. Japan's producer prices rose more than expected, adding to the case for a Bank of Japan hike.",
+      "why": "High US rates pay investors to hold dollars, and the AI selloff added safe-haven demand. A stronger dollar makes imports cheaper for Americans but squeezes countries and companies that borrow in dollars.",
+      "watch": "Watch for a Bank of Japan decision this month and any sign Tokyo steps in to sell dollars again."
+    },
+    {
+      "tag": "Washington",
+      "title": "Shutdown looks avoidable, but fights loom",
+      "what": "Congress looks poised to avoid a government shutdown, though Sen. Rick Scott says he won't agree to move funding without a vote on a nationwide daylight saving time standard. Separately, Nvidia's Jensen Huang frustrated lawmakers again, and Lutnick is due on Capitol Hill next week.",
+      "why": "A shutdown would disrupt data releases and government payments, and budget fights next year when Democrats take over Congress could affect spending and Treasury borrowing. With the deficit already up 28% from a year ago, bond investors pay attention.",
+      "watch": "Watch the funding vote this week and Lutnick's testimony."
+    }
+  ],
+  "under_the_radar": [
+    {
+      "title": "The budget deficit is growing fast",
+      "what": "The US deficit topped half a trillion dollars just two months into the fiscal year and is up 28% from a year ago because of the cost of financing debt. Congress also faces more budget fights next year when Democrats take over.",
+      "chain": "A bigger deficit means the Treasury has to sell more bonds, and more supply can push yields higher unless buyers step in. Higher yields raise borrowing costs for mortgages and companies, and a stronger interest burden makes the deficit even bigger.",
+      "watch": "A weak Treasury auction or a jump in long-term yields even when oil falls would show that borrowing worries are taking over.",
+      "note": [
+        "Big idea: the government is borrowing more, and a larger share of spending goes to paying interest.",
+        "Why: higher interest rates make the debt more expensive, which pushes the deficit higher, which means more bonds to sell.",
+        "So what: this can keep long-term yields from falling even on good inflation news.",
+        "Say it out loud: the deficit is up 28% and interest costs are a big reason."
+      ]
+    },
+    {
+      "title": "AI could break the locks on bank and crypto security",
+      "what": "ECB supervisor Frank Elderson said advances in AI suggest some encryption safeguards could come under pressure sooner than expected, and that almost half of banks have made insufficient progress on the EU's digital resilience rules. Bitcoin fell below $46K, and CoinShares said quantum fears may have deepened the crypto selloff.",
+      "chain": "If AI makes attacks easier and cryptography weaker, banks face more outages and fraud, which can shake depositor trust. Crypto is directly exposed because its security rests on encryption, so fear shows up there first, and then it can spread to bank stocks and broader risk sentiment.",
+      "watch": "A major cyber incident at a bank or payments firm, or another sharp leg down in bitcoin tied to security fears, would show it is becoming a market story.",
+      "note": [
+        "Big idea: AI isn't just a stock theme, it is also a security risk for banks and crypto.",
+        "Why: Elderson says AI is making attacks easier and faster and may speed up the timeline for breaking some encryption.",
+        "So what: regulators are pushing banks to inventory their cryptography and plan upgrades, and crypto is the most exposed.",
+        "Say it out loud: the ECB is already asking banks for action plans on AI-driven cyber risk."
+      ]
+    },
+    {
+      "title": "Someone is buying 'Armageddon' VIX calls",
+      "what": "On a quiet Friday for stocks, an options trader placed a low-probability bet that the VIX will hit a record high in February, even as the index fell 11.36% to 23.25.",
+      "chain": "Buying VIX calls is like buying insurance, so big demand for far-out calls means some investors are paying up for protection against a crash. If that spreads, dealers hedge by selling stock futures, which can add to market swings.",
+      "watch": "A jump in VIX call buying, or the VIX climbing back above recent highs, would show that protection is in demand.",
+      "note": [
+        "Big idea: a single trader bought cheap insurance against a market crash.",
+        "Why: VIX calls pay off when fear spikes, and far-out calls cost little, so they are a cheap lottery ticket.",
+        "So what: one trade isn't a signal, but it shows some investors think the AI wobble could get worse.",
+        "Say it out loud: the VIX fell today, but someone is paying for crash protection in February."
+      ]
+    }
+  ],
+  "deep_dive": [
+    {
+      "why_now": "On Thursday, US bank regulators finalized rules that change how much capital banks must hold, which matters because banks are the plumbing for lending, mortgages and bond markets.",
+      "key_points": [
+        "The rule streamlines capital requirements for banks of all sizes and ties them more closely to risk, and it finishes the last pieces of the Basel III standards.",
+        "Regulators expect required capital to modestly decrease for large banks and moderately decrease for smaller banks.",
+        "The rule reduces disincentives for mortgage lending by changing capital requirements for originating and servicing mortgages.",
+        "For banks with $100 billion or more in assets, unrealized gains and losses on certain securities will count in regulatory capital, with a transition period for banks newly affected.",
+        "The rules take effect on January 1, 2028."
+      ],
+      "market_angle": "Lower required capital could free up bank money for lending, buybacks and mortgages, which is mildly positive for bank stocks and mortgage lending. Counting unrealized securities losses means higher yields can eat into capital at large banks, so rate swings matter more for them.",
+      "trade_idea": "A desk might consider going long a basket of regional bank stocks against the broad index, on the view that capital relief helps them most. The main risk is that the rule doesn't start until 2028 and the benefit is only 'moderate', so a credit scare or higher yields could easily outweigh it.",
+      "note": [
+        "Big idea: regulators finalized rules that modestly lower capital requirements for banks, mostly benefiting smaller ones.",
+        "Why: lower required capital means banks can lend or return more money without raising more, and the rule encourages mortgage lending.",
+        "So what: large banks now have to count unrealized losses on securities, so rising yields can hurt their capital.",
+        "Say it out loud: the capital rules are a modest easing, but they effectively tie big banks' capital to the bond market."
+      ],
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+      "why_now": "The New York Fed's model update lands right after the Fed hiked and signaled more to come, so it shows how one set of forecasters sees inflation lasting.",
+      "key_points": [
+        "The model now sees 2026 real GDP growth at 2.6%, up from 1.2% in September, and the growth projections for 2027 to 2029 are 1.6% a year.",
+        "Core PCE inflation for 2026 is projected at 3.2%, and it returns toward the Fed's 2% goal more slowly than before, at 2.6% in 2027, 2.3% in 2028 and 2.1% in 2029.",
+        "Much of the change comes from changes to the model rather than new data, and the New York Fed says it is not an official forecast.",
+        "The model blames the current elevated inflation mostly on financial shocks and sees cost-push shocks like tariffs and energy as playing a smaller role.",
+        "Forecasts of the neutral interest rate (r*) are persistently elevated, which suggests rates may need to stay higher for longer."
+      ],
+      "market_angle": "A slower inflation decline and a higher neutral rate support the case for the Fed staying hawkish, which is good for the dollar and puts a floor under Treasury yields. It is bad for long-duration assets like unprofitable tech stocks and for gold, which pays no interest.",
+      "trade_idea": "A desk might consider paying fixed in a 2-year interest rate swap or shorting 2-year Treasury futures, on the view that more hikes are coming. The main risk is that cheaper oil, weak retail sales or an AI-driven market scare force the Fed to sound softer.",
+      "note": [
+        "Big idea: one respected model now expects inflation to cool more slowly and rates to stay higher.",
+        "Why: it sees inflation as driven by financial shocks and not just energy, so falling oil won't fix it quickly.",
+        "So what: that fits the Fed's hawkish tone and helps explain why the dollar is near a 21-month high.",
+        "Say it out loud: the New York Fed's model puts core inflation at 2.6% in 2027, which is still above the 2% goal."
+      ],
+      "title": "The New York Fed DSGE Model Forecast\u2014 December 2026",
+      "source": "NY Fed Liberty Street",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "Next week",
+      "event": "Commerce Secretary Howard Lutnick's appearance on Capitol Hill",
+      "why": "He faces pressure alongside Nvidia's Jensen Huang, and what he says about chip sales and China could move the AI trade."
+    },
+    {
+      "when": "This month",
+      "event": "Bank of Japan rate decision",
+      "why": "Reuters reports the bank is poised to hike, and that would narrow the gap with US rates and could pull USD/JPY down from above 160."
+    },
+    {
+      "when": "Coming days",
+      "event": "Congress vote on government funding",
+      "why": "Congress looks poised to avert a shutdown, but Sen. Rick Scott's daylight saving demand could complicate it."
+    },
+    {
+      "when": "Ongoing",
+      "event": "US naval blockade of Iran",
+      "why": "Escalation would erase the supply forecasts behind today's oil drop and could send crude and inflation fears back up."
+    },
+    {
+      "when": "January",
+      "event": "Next Fed meeting",
+      "why": "Waller's comments point to more hikes, so the tone of Fed speakers before then will move yields and the dollar."
+    }
+  ],
+  "terms": [
+    {
+      "term": "VIX",
+      "def": "A number that measures how much traders expect the S&P 500 to swing over the next month, so it works like a fear gauge or a weather forecast for market storms."
+    },
+    {
+      "term": "Core inflation",
+      "def": "Price growth that leaves out food and energy, which is like checking your health without counting a one-day fever."
+    },
+    {
+      "term": "Neocloud",
+      "def": "A newer company that rents out AI computing power, like a landlord who rents out only very expensive computer rooms and borrows a lot to build them."
+    },
+    {
+      "term": "Basis point",
+      "def": "One hundredth of a percentage point, so a 5 basis point move in yields is a small step, like a quarter of a penny on a dollar of interest."
+    },
+    {
+      "term": "Interest rate gap",
+      "def": "The difference between interest rates in two countries, which works like two banks offering different savings rates, so money flows to the one paying more."
+    },
+    {
+      "term": "Regulatory capital",
+      "def": "The cushion of a bank's own money it must keep against losses, like a down payment that protects the lender if the house loses value."
+    }
+  ],
+  "cross_asset_notes": [
+    "Big idea: Friday was a relief day, not a clean all-clear, because oil's 6.02% drop calmed yields and fear while the Fed stayed hawkish.",
+    "The chain: oil fell on Iran de-escalation bets, which means cheaper fuel and less inflation pressure, so the 10-year yield dropped 5 basis points to 4.88% and tech stocks could bounce, with the Nasdaq up 1.09%.",
+    "The limit: core inflation is 2.9%, Goolsbee says inflation is getting worse in services, and the Fed hiked on Wednesday, so yields and the dollar can't fall much, and the dollar index stayed near a 21-month high at 105.48.",
+    "Weak spots: energy stocks sold off, the Dow lagged, Asia fell sharply on AI worries, and the VIX at 23.25 is still not calm, so the market is steadier but not healed.",
+    "Say it out loud: oil is the swing factor today, because if the blockade turns into escalation the bounce in stocks and the drop in yields could reverse."
+  ],
+  "take": "Oil fell 6% to $76.98 on hopes that the Iran war could de-escalate, but a US naval blockade could erase those hopes. Make a call on WTI crude over the next month: would you buy the dip or sell the rally, and what would prove you wrong?",
+  "glossary": {
+    "10-year yield": {
+      "def": "The interest rate the US government pays to borrow money for ten years. It also sets the tone for mortgage rates and other long-term loans.",
+      "analogy": "It's like the interest rate on a ten-year loan to the government, and it moves opposite to the price of the bond.",
+      "today": "The 10-year yield fell 5 basis points to 4.88% as cheaper oil eased inflation worries."
+    },
+    "S&P 500": {
+      "def": "An index that tracks 500 of the biggest US companies, so it works as the main scoreboard for the US stock market. A few giant tech names make up a large share of it.",
+      "analogy": "It's like a class average where a handful of students with huge weights can swing the whole grade.",
+      "today": "The S&P 500 rose 0.28% to 7066.17 as tech bounced, but it still ended the week lower."
+    },
+    "USD/JPY": {
+      "def": "The exchange rate that shows how many Japanese yen one US dollar buys. A higher number means a weaker yen.",
+      "analogy": "It's the price tag on a dollar, quoted in yen.",
+      "today": "USD/JPY rose 0.18% to 161.38, which stayed above the 160 area that Japan has been defending."
+    },
+    "VIX": {
+      "def": "A number that shows how much traders expect the S&P 500 to swing over the next month. It's often called the market's fear gauge.",
+      "analogy": "It's like a weather forecast for market storms, where a higher reading means rougher weather ahead.",
+      "today": "The VIX fell 11.36% to 23.25 as the panic from Thursday's tech selloff cooled."
+    },
+    "WTI": {
+      "def": "West Texas Intermediate, the main US benchmark price for a barrel of crude oil. Traders watch it as a quick read on energy costs.",
+      "analogy": "It's the sticker price for a barrel of oil, the way a gas station sign shows the price for a gallon.",
+      "today": "WTI fell 6.02% to $76.98, its lowest level since August, on bets that the Iran war could de-escalate."
+    },
+    "basis points": {
+      "def": "A basis point is one hundredth of a percentage point, so 100 basis points equals one full percentage point. Traders use them to describe small changes in rates.",
+      "analogy": "It's like measuring a short walk in inches instead of miles.",
+      "today": "The 10-year yield fell 5 basis points, which is a small move of just 0.05 percentage points."
+    },
+    "core inflation": {
+      "def": "Price growth that leaves out food and energy, because those prices jump around a lot. It gives a cleaner look at underlying pressure in the economy.",
+      "analogy": "It's like checking your health without counting a one-day fever.",
+      "today": "Core prices rose 0.2% in November and are up 2.9% from a year ago, which is why the Fed isn't relaxed about cheaper oil."
+    },
+    "dollar index": {
+      "def": "A measure of how the US dollar is doing against a basket of major currencies like the euro and yen. A higher number means a stronger dollar.",
+      "analogy": "It's like a report card for the dollar, graded against its main classmates.",
+      "today": "The dollar index slipped 0.18% to 105.48, which left it just below a 21-month high."
+    },
+    "federal funds rate": {
+      "def": "The interest rate the Federal Reserve targets for overnight lending between banks. It sets the base for many other rates, from savings accounts to credit cards.",
+      "analogy": "It's like the master thermostat for borrowing costs across the economy.",
+      "today": "The rate sits at 4.125% after Wednesday's unanimous quarter-point hike, and Fed speakers kept hinting at more."
+    },
+    "headline inflation": {
+      "def": "The total rise in consumer prices, including food and energy. It's the number most people see in the news.",
+      "analogy": "It's the full grocery receipt, while core inflation is the receipt without the items whose prices jump around.",
+      "today": "Headline prices fell 0.1% in November on cheaper gasoline, though they are still up 3.7% from a year ago."
+    },
+    "neocloud": {
+      "def": "A newer company that rents out computing power for AI, usually by borrowing a lot to build data centers. Their success depends on steady demand and cheap financing.",
+      "analogy": "It's like a landlord who borrows heavily to build expensive computer rooms and needs tenants to keep paying.",
+      "today": "Worries about neocloud companies were one reason the major US indexes still ended the week with losses."
+    },
+    "yield": {
+      "def": "The return an investor earns for holding a bond, shown as a yearly percentage. When bond prices rise, yields fall.",
+      "analogy": "It's like the interest rate you earn for lending money.",
+      "today": "Yields fell on Friday as cheaper oil made government bonds more attractive."
+    }
+  },
+  "market_chains": [
+    {
+      "title": "Oil",
+      "steps": [
+        {
+          "label": "Iran de-escalation bets",
+          "explain": "Traders bet that the Iran war could wind down and that 2027 oil supply looks comfortable.",
+          "detail": "Hope for an easing of the conflict grew, and forecasts for next year's supply looked healthy. That made traders less worried about shortages, which is what had been holding oil prices up.",
+          "icon": "globe",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Oil prices plunge",
+          "explain": "Crude oil fell sharply as traders sold off their bets on shortages.",
+          "detail": "[[WTI]] dropped 6.02% to $76.98, its lowest level since August. Energy stocks fell with it, and the energy sector fund XLE lost about 4.5%.",
+          "icon": "oil",
+          "direction": "down",
+          "board_label": "WTI crude",
+          "value": 76.98,
+          "change": -6.02,
+          "unit": "%",
+          "dir": "down"
+        },
+        {
+          "label": "Inflation fears ease",
+          "explain": "Cheaper oil means cheaper gasoline and fuel, so price pressure should cool.",
+          "detail": "Oil feeds into almost every price, from gas pumps to airline tickets and shipping. When crude drops, [[headline inflation]] should cool, which lowers the odds that prices keep climbing.",
+          "icon": "inflation",
+          "direction": "down",
+          "board_label": null
+        },
+        {
+          "label": "Bond yields dip",
+          "explain": "With less inflation worry, investors are happier to hold government bonds, so yields slip.",
+          "detail": "The [[10-year yield]] fell 5 [[basis points]] to 4.88%, which is a small move. It was small because core inflation is still sticky, so oil alone can't pull yields down much.",
+          "icon": "chart_down",
+          "direction": "down",
+          "board_label": "10Y yield",
+          "value": 4.88,
+          "change": -5,
+          "unit": "bp",
+          "dir": "down"
+        },
+        {
+          "label": "Tech stocks bounce",
+          "explain": "Lower yields make tech stocks more appealing, because their profits are far in the future.",
+          "detail": "When yields fall, those future profits are worth more in today's money, which helps growth companies. The Nasdaq rose 1.09% as chip stocks like Micron and Broadcom led the bounce.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": "Nasdaq",
+          "value": 23587.96,
+          "change": 1.09,
+          "unit": "%",
+          "dir": "up"
+        }
+      ],
+      "links": [
+        "so",
+        "which means",
+        "so",
+        "and then"
+      ]
+    },
+    {
+      "title": "Fed and dollar",
+      "steps": [
+        {
+          "label": "Core inflation stays sticky",
+          "explain": "Prices outside energy are still rising, so the inflation problem isn't only about oil.",
+          "detail": "[[Core inflation]] rose 0.2% in November and is up 2.9% from a year ago. Goolsbee also said inflation is getting worse in services and items tied to the AI buildout, where price rises are slow to reverse.",
+          "icon": "inflation",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Fed sounds hawkish",
+          "explain": "The Fed raised rates Wednesday and officials like Waller are pushing for more.",
+          "detail": "The [[federal funds rate]] is now 4.125% after a unanimous 12-0 vote. Waller pressed the case for more hikes, so traders don't expect cuts anytime soon.",
+          "icon": "bank",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Yields can't fall far",
+          "explain": "If rates are staying high, bonds have to keep paying more, so yields find a floor.",
+          "detail": "That's why a 6% oil drop only trimmed the [[yield]] on the 10-year note by 5 basis points. Investors won't accept much less when the Fed may keep tightening.",
+          "icon": "chart_up",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Dollar stays strong",
+          "explain": "Higher US rates pay investors to hold dollars, so the currency stays near its peak.",
+          "detail": "The [[dollar index]] slipped 0.18% to 105.48, which keeps it just under a 21-month high. It is on track for another weekly gain, and the AI selloff also added safe-haven demand.",
+          "icon": "dollar",
+          "direction": null,
+          "board_label": "Dollar index",
+          "value": 105.48,
+          "change": -0.18,
+          "unit": "%",
+          "dir": "down"
+        },
+        {
+          "label": "Yen stays weak",
+          "explain": "With US rates far above Japan's 1.25%, traders keep selling yen to hold dollars.",
+          "detail": "[[USD/JPY]] rose 0.18% to 161.38, which is above the 160 area Tokyo has been defending. A Bank of Japan hike would narrow the gap, and that is the main risk for anyone betting on a weaker yen.",
+          "icon": "globe",
+          "direction": "up",
+          "board_label": "USD/JPY",
+          "value": 161.38,
+          "change": 0.18,
+          "unit": "%",
+          "dir": "up"
+        }
+      ],
+      "links": [
+        "which means",
+        "so",
+        "and that keeps",
+        "and then"
+      ]
+    },
+    {
+      "title": "AI fear",
+      "steps": [
+        {
+          "label": "AI doubts build",
+          "explain": "Worries about Nvidia's governance, data center funding and neocloud firms piled up this week.",
+          "detail": "Congress is still pressing Nvidia's Jensen Huang, and a data center buildout paused. Companies called [[neocloud]] borrow heavily to build computing capacity, so shaky confidence raises worries about how they will pay for it.",
+          "icon": "news",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Thursday's tech rout",
+          "explain": "Those doubts hit the biggest stocks, so the whole market and Asia sold off hard.",
+          "detail": "A handful of AI giants carry so much of the [[S&P 500]] that doubts about them drag the whole index. On Friday, Seoul and Taipei fell more than 5% and Tokyo dropped 3.8%, which shows how global the exposure is.",
+          "icon": "globe",
+          "direction": "down",
+          "board_label": null
+        },
+        {
+          "label": "Chips bounce back",
+          "explain": "Cheaper oil and lower yields gave tech a chance to steady after the selling.",
+          "detail": "Micron climbed about 7% and Broadcom jumped again, so the S&P 500 rose 0.28%. The bounce was a pause and not a fix, because the major indexes still ended the week lower.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": "S&P 500",
+          "value": 7066.17,
+          "change": 0.28,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "Fear fades",
+          "explain": "As stocks steadied, traders paid less for protection against more big drops.",
+          "detail": "The [[VIX]] fell 11.36% to 23.25. That is still not calm, and one trader even bought far-out VIX calls betting on a record high in February.",
+          "icon": "chart_down",
+          "direction": "down",
+          "board_label": "VIX",
+          "value": 23.25,
+          "change": -11.36,
+          "unit": "%",
+          "dir": "down"
+        }
+      ],
+      "links": [
+        "so",
+        "then",
+        "which means"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "stocks",
+      "q": "WTI fell 6.02% and the 10-year yield eased, yet the Dow slipped 0.31% while the Nasdaq rose 1.09%. What best explains the split?",
+      "options": [
+        "Gold slid sharply and pulled the Dow down, while tech stocks were left untouched.",
+        "Energy shares sank with crude and weighed on the Dow, while tech gained from lower yields.",
+        "Airline stocks fell on the oil drop and dragged the Dow lower more than tech gained.",
+        "Higher yields hit industrial stocks in the Dow harder than they hit the tech stocks."
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Energy stocks fell hard with crude, with the energy fund XLE down about 4.5%, which weighed on the Dow. Tech got help from lower yields, and gold was basically flat at +0.1%."
+    },
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "Oil fell 6% on Friday, but the 10-year yield dropped only 5 basis points to 4.88%. What best explains the small move?",
+      "options": [
+        "A strong dollar pulled foreign buyers out of Treasuries and cancelled most of the oil effect.",
+        "Oil is too small a part of the economy to change how much bond investors want to buy.",
+        "Core inflation is still sticky and Fed speakers sound hawkish, so oil alone cannot calm inflation fears.",
+        "The Fed hiked on Wednesday, so yields are forced to rise the day after any hike."
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "Core prices are up 2.9% from a year ago and Goolsbee and Waller kept a hawkish tone. That means cheaper oil only trims inflation worries and doesn't remove them."
+    },
+    {
+      "type": "mc",
+      "topic": "fx",
+      "q": "The dollar index slipped 0.18% on Friday, yet USD/JPY rose to 161.38. What best explains the yen staying weak?",
+      "options": [
+        "Japan's four-month high in producer prices means the BOJ has no reason to hike.",
+        "Oil's 6% drop made Japan's energy import bill bigger and pushed the yen lower.",
+        "Tokyo's record $50 billion intervention is still pulling dollars out of the market.",
+        "US rates near 4.125% against 1.25% in Japan still pay traders to hold dollars."
+      ],
+      "answer": 3,
+      "items": [],
+      "explain": "The interest rate gap makes holding dollars more rewarding, so traders keep selling yen. Rising Japanese producer prices actually support a BOJ hike, and cheaper oil shrinks Japan's import bill."
+    },
+    {
+      "type": "mc",
+      "topic": "central_banks",
+      "q": "Goolsbee singled out services and AI buildout items, not gasoline. Why does that matter more to the Fed than headline CPI falling 0.1%?",
+      "options": [
+        "Those prices are slow to reverse, so cheaper gasoline will not fix them on its own.",
+        "Those prices are set by the Fed directly, so they show how well its policy is working.",
+        "Those prices count only in headline inflation, so they will fall once oil does.",
+        "Those prices rise only when wages fall, so they signal the economy is getting weaker."
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Services and AI buildout costs are sticky parts of inflation. That is why a drop in gasoline doesn't settle the Fed's worry and more hikes stay on the table."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Seoul and Taipei fell more than 5% and Tokyo 3.8% on Friday while the Nasdaq rose 1.09%. What does that gap best show?",
+      "options": [
+        "Cheaper oil hurt Asian exporters more than it helped US companies on the day.",
+        "A stronger dollar made Asian stocks worth more when they are priced in dollars.",
+        "The Fed's hike slowed Asian economies faster than it slowed the US economy.",
+        "AI worries are global and tech-heavy Asian markets took the hit harder than the US."
+      ],
+      "answer": 3,
+      "items": [],
+      "explain": "Those Asian markets have big exposure to chip and AI companies, so the tech selloff landed hard there. It shows the AI trade jitters storyline reaches well beyond US stocks."
+    },
+    {
+      "type": "mc",
+      "topic": "map",
+      "q": "Final bank capital rules count unrealized securities losses for banks with $100 billion or more in assets. What does that change about how these banks react to bond yields?",
+      "options": [
+        "Falling yields now shrink their capital, since cheaper bonds lose value for holders.",
+        "Rising yields can now eat into their capital, since bond prices fall when yields climb.",
+        "Their capital is now fixed until 2028, so no market move can change what they hold.",
+        "Yield moves stop mattering for them, since the rule only covers mortgage lending."
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "When yields rise, bond prices fall, and under the rule those paper losses now reduce regulatory capital at large banks. The rules take effect in 2028, but the link between yields and capital is built in."
+    },
+    {
+      "type": "updown",
+      "topic": "commodities",
+      "q": "If the US naval blockade of Iran turns into real military escalation, what would WTI crude probably do from $76.98?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Friday's 6.02% drop rested on hopes that the war would de-escalate and that 2027 supply looks ample. Escalation would erase those supply forecasts and send crude higher."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "If the Bank of Japan hikes this month and narrows the rate gap with the US, what would USD/JPY probably do from 161.38?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "A smaller gap makes holding dollars less rewarding, so traders sell fewer yen and the yen can jump. That would push USD/JPY down, which is the main risk to the weak-yen bet."
+    },
+    {
+      "type": "updown",
+      "topic": "map",
+      "q": "Under the final capital rules, what would a sudden jump in bond yields probably do to the regulatory capital of a bank with $100 billion in assets?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Higher yields cut the value of the securities the bank holds, and the new rule counts those unrealized losses in regulatory capital. So the cushion shrinks."
+    },
+    {
+      "type": "updown",
+      "topic": "rates",
+      "q": "The deficit is up 28% from a year ago, which means more Treasury bond supply. If buyers don't step in, what would long-term yields probably do even as oil falls?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "When the government sells more bonds than buyers want, it has to offer higher yields to attract them. That is why borrowing worries can keep long-term yields from falling on good inflation news."
+    },
+    {
+      "type": "order",
+      "topic": "map",
+      "q": "Put today's oil-to-stocks chain in the right order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "Traders bet the Iran war may de-escalate",
+        "WTI crude falls 6.02% to $76.98",
+        "The 10-year yield slips 5 basis points",
+        "The Nasdaq rises 1.09%"
+      ],
+      "explain": "The de-escalation hope started it, cheaper oil eased inflation worries, bonds rallied so yields dipped, and lower yields helped tech stocks bounce."
+    },
+    {
+      "type": "order",
+      "topic": "fx",
+      "q": "Put the chain behind the yen's weakness in the right order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "The Fed raises rates and signals more",
+        "The US-Japan rate gap widens again",
+        "Traders sell yen to hold dollars",
+        "USD/JPY stays above Tokyo's 160 line"
+      ],
+      "explain": "The Fed's hike and hawkish tone widened the rate gap, which made dollars more rewarding to hold. Selling yen then kept USD/JPY above the level Japan is defending."
+    },
+    {
+      "type": "tf",
+      "topic": "terms",
+      "q": "A 5 basis point drop in the 10-year yield to 4.88% counts as a large move for the bond market.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Five basis points is just 0.05 of a percentage point, which is a small move. It was small because sticky core inflation limited how far yields could fall."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "The Fed's Wednesday hike was unanimous, a 12-0 vote that put the target range at 4% to 4.25%.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The vote was 12-0 and the range rose by a quarter point to 4% to 4.25%, which fits the 4.125% on the board."
+    },
+    {
+      "type": "tf",
+      "topic": "stocks",
+      "q": "Friday's rebound was strong enough to lift the Dow, S&P 500 and Nasdaq to gains for the week.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The three indexes still posted weekly losses because central bank tightening and AI worries hit hard earlier in the week. Friday was a bounce, not a full recovery."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "Chicago Fed President Goolsbee warned on Friday that inflation is getting worse, pointing to services and AI buildout items.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Goolsbee flagged those areas because their price increases are slow to reverse. That is why he tempered the mood even as stocks rebounded."
+    }
+  ],
+  "reads": [
+    {
+      "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
+      "source": "Yahoo (oil)",
+      "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+    },
+    {
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "source": "Yahoo (stocks)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    }
+  ],
+  "date": "2026-12-11",
+  "board": [
+    {
+      "label": "S&P 500",
+      "value": 7066.17,
+      "change": 0.28,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Dow",
+      "value": 48993.88,
+      "change": -0.31,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Nasdaq",
+      "value": 23587.96,
+      "change": 1.09,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "10Y yield",
+      "value": 4.88,
+      "change": -5,
+      "unit": "bp",
+      "dir": "down"
+    },
+    {
+      "label": "Dollar index",
+      "value": 105.48,
+      "change": -0.18,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "USD/JPY",
+      "value": 161.38,
+      "change": 0.18,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "WTI crude",
+      "value": 76.98,
+      "change": -6.02,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Gold",
+      "value": 3749.4,
+      "change": 0.1,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": 23.25,
+      "change": -11.36,
+      "unit": "%",
+      "dir": "down"
+    }
+  ]
+}

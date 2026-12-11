@@ -1,17 +1,31 @@
 [
   {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. The Fed was at 3.875% going into this week, the Bank of England had already hiked to 4%, and traders leaned toward a Fed hike because the economy looked strong while prices ran hot.",
-    "today": "The Fed raised rates unanimously on Wednesday, and its projections showed officials split between two or three more hikes in 2027, with inflation expected to stay hotter next year than they thought before. Then November CPI showed headline prices down 0.1% on cheaper gasoline, with the yearly rate still 3.7%, while core prices rose 0.2% and are up 2.9% from a year ago, which tells the Fed the pressure is not only about energy. Trump said Chairman Warsh 'doesn't want to take on the board', and commentators note that Warsh went ahead with the hike despite Trump's push for lower rates.",
+    "name": "Iran war and oil",
+    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below record highs because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion. Since then, traders have swung between fear of new supply disruptions and hope that the war ends.",
+    "today": "Hope won on Friday, with WTI sliding 6.02% to $76.98 on bets that the war might de-escalate and that supply will be comfortable in 2027. Airline stocks surged while energy stocks and drillers like Helmerich & Payne fell and Canada's TSX dropped for a second session. At the same time, a CNBC piece warned that a US naval blockade of Iran could trigger escalation as Tehran runs out of oil revenue, and that would erase the supply forecasts behind today's drop.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
+  },
+  {
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the price jump fades by itself or leaks into wages and services. The Bank of England had already hiked to 4%, and the Fed went into this week at 3.875% with traders leaning toward a hike because the economy looked strong while prices ran hot.",
+    "today": "The Fed's Goolsbee said inflation looks like it is getting worse, pointing to services and items tied to the AI buildout, which are areas where price increases are slow to reverse. Waller kept pushing the case for more hikes and said he voted for the quarter-point move. This follows Wednesday's unanimous 12-0 hike to a 4% to 4.25% range, with a statement that said the economy is growing at a strong pace and that inflation remains elevated, plus Thursday's CPI showing prices down 0.1% on the month but still up 3.7% from a year ago, with [[core inflation]] at 2.9%. A New York Fed model also sees inflation returning to 2% more slowly than it thought in September.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-11"
   },
   {
     "name": "AI trade jitters",
     "backstory": "A handful of AI-linked tech giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Nvidia's CEO leaving and then returning in November set off big swings, and the market has reacted to nearly every AI headline since.",
-    "today": "Nvidia sank to a November low after its delayed [[10-Q]] spelled out more governance and regulatory risks, and analysts are split on how manageable those are. Jensen Huang apologized to Congress over his relationship with a suspected Chinese spy and outlined a plan to overhaul chip sales to stop smuggling. At the same time, a Nscale data center buildout paused, CoreWeave and other [[neocloud]] stocks fell with options traders piling in, and Caterpillar is down 50% from its June high, which shows the worry is spreading beyond tech.",
+    "today": "After Thursday's heavy selloff, Wall Street found its footing on Friday, with chip stocks like Micron (up 7%) and Broadcom bouncing. The relief was limited, because Seoul and Taipei fell more than 5% and Tokyo dropped 3.8% on tech losses, and worries about [[neocloud]] companies helped push the major US indexes to weekly losses. Congress is still pressing Nvidia's Jensen Huang, with questions about whether Washington can push him out, and Commerce Secretary Howard Lutnick faces pressure too. OpenAI also launched GPT-6.3 Astra a month after its previous model disappointed users.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
+  },
+  {
+    "name": "Yen defense",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while US rates are much higher, so traders earn more by holding dollars and keep selling yen.",
+    "today": "USD/JPY rose 0.18% to 161.38, which is above the 160 area Tokyo has been defending, while the dollar index sat just below a 21-month high and was heading for another weekly gain. Japan's producer prices rose more than expected to a four-month high on energy and AI-related costs, which supports the case for a Bank of Japan hike. The dollar is also on track for its eighth straight weekly gain against the euro.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-11"
   },
   {
     "name": "US midterms and the dollar",
@@ -19,19 +33,5 @@
     "today": "The [[dollar index]] rose 1.04% to 105.74, which headlines call a 21-month high, as investors priced in higher US rates after the Fed hike and the core inflation data. The dollar also jumped against the Canadian dollar. Trump aide Natalie Harp has been pushing for lower rates, but fed funds futures traders sided with the hawks.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-10"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while US rates are much higher, so traders earn more by holding dollars and keep selling yen.",
-    "today": "[[USD/JPY]] rose 0.58% to 161.67, which is above the 160 area that Tokyo has been defending, and the Fed's hike just widened the interest rate gap again. Japan's producer prices rose more than expected to a four-month high on energy and AI-related costs, and the Bank of Japan's own report says inflation is likely to rise clearly above 2%. Reuters has reported that the BOJ is poised to hike this month, though it is reluctant to do so again in January.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-10"
-  },
-  {
-    "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below record highs because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion.",
-    "today": "[[WTI]] rose 0.69% to $82.15 because worries about more supply disruptions from the Middle East outweighed fears about weaker demand. Energy stocks rose about 0.5%, and hedge funds have been adding bullish Brent bets at the fastest pace since August. A BofA note says packaging companies would gain if oil, rates and the dollar all fall, which shows how many businesses feel the same three pressures at once.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-08"
   }
 ]

@@ -2041,5 +2041,229 @@
     "items": [],
     "explain": "Headlines credit the Fed's hike and its path of more hikes, and there is a pattern of the dollar bouncing after sharp stock selloffs. Oil actually slipped, and the election story has faded.",
     "date": "2026-12-10"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "WTI fell 6.02% and the 10-year yield eased, yet the Dow slipped 0.31% while the Nasdaq rose 1.09%. What best explains the split?",
+    "options": [
+      "Gold slid sharply and pulled the Dow down, while tech stocks were left untouched.",
+      "Energy shares sank with crude and weighed on the Dow, while tech gained from lower yields.",
+      "Airline stocks fell on the oil drop and dragged the Dow lower more than tech gained.",
+      "Higher yields hit industrial stocks in the Dow harder than they hit the tech stocks."
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Energy stocks fell hard with crude, with the energy fund XLE down about 4.5%, which weighed on the Dow. Tech got help from lower yields, and gold was basically flat at +0.1%.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "Oil fell 6% on Friday, but the 10-year yield dropped only 5 basis points to 4.88%. What best explains the small move?",
+    "options": [
+      "A strong dollar pulled foreign buyers out of Treasuries and cancelled most of the oil effect.",
+      "Oil is too small a part of the economy to change how much bond investors want to buy.",
+      "Core inflation is still sticky and Fed speakers sound hawkish, so oil alone cannot calm inflation fears.",
+      "The Fed hiked on Wednesday, so yields are forced to rise the day after any hike."
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Core prices are up 2.9% from a year ago and Goolsbee and Waller kept a hawkish tone. That means cheaper oil only trims inflation worries and doesn't remove them.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "mc",
+    "topic": "fx",
+    "q": "The dollar index slipped 0.18% on Friday, yet USD/JPY rose to 161.38. What best explains the yen staying weak?",
+    "options": [
+      "Japan's four-month high in producer prices means the BOJ has no reason to hike.",
+      "Oil's 6% drop made Japan's energy import bill bigger and pushed the yen lower.",
+      "Tokyo's record $50 billion intervention is still pulling dollars out of the market.",
+      "US rates near 4.125% against 1.25% in Japan still pay traders to hold dollars."
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "The interest rate gap makes holding dollars more rewarding, so traders keep selling yen. Rising Japanese producer prices actually support a BOJ hike, and cheaper oil shrinks Japan's import bill.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "Goolsbee singled out services and AI buildout items, not gasoline. Why does that matter more to the Fed than headline CPI falling 0.1%?",
+    "options": [
+      "Those prices are slow to reverse, so cheaper gasoline will not fix them on its own.",
+      "Those prices are set by the Fed directly, so they show how well its policy is working.",
+      "Those prices count only in headline inflation, so they will fall once oil does.",
+      "Those prices rise only when wages fall, so they signal the economy is getting weaker."
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Services and AI buildout costs are sticky parts of inflation. That is why a drop in gasoline doesn't settle the Fed's worry and more hikes stay on the table.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "Seoul and Taipei fell more than 5% and Tokyo 3.8% on Friday while the Nasdaq rose 1.09%. What does that gap best show?",
+    "options": [
+      "Cheaper oil hurt Asian exporters more than it helped US companies on the day.",
+      "A stronger dollar made Asian stocks worth more when they are priced in dollars.",
+      "The Fed's hike slowed Asian economies faster than it slowed the US economy.",
+      "AI worries are global and tech-heavy Asian markets took the hit harder than the US."
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "Those Asian markets have big exposure to chip and AI companies, so the tech selloff landed hard there. It shows the AI trade jitters storyline reaches well beyond US stocks.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "Final bank capital rules count unrealized securities losses for banks with $100 billion or more in assets. What does that change about how these banks react to bond yields?",
+    "options": [
+      "Falling yields now shrink their capital, since cheaper bonds lose value for holders.",
+      "Rising yields can now eat into their capital, since bond prices fall when yields climb.",
+      "Their capital is now fixed until 2028, so no market move can change what they hold.",
+      "Yield moves stop mattering for them, since the rule only covers mortgage lending."
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "When yields rise, bond prices fall, and under the rule those paper losses now reduce regulatory capital at large banks. The rules take effect in 2028, but the link between yields and capital is built in.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "updown",
+    "topic": "commodities",
+    "q": "If the US naval blockade of Iran turns into real military escalation, what would WTI crude probably do from $76.98?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Friday's 6.02% drop rested on hopes that the war would de-escalate and that 2027 supply looks ample. Escalation would erase those supply forecasts and send crude higher.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "If the Bank of Japan hikes this month and narrows the rate gap with the US, what would USD/JPY probably do from 161.38?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A smaller gap makes holding dollars less rewarding, so traders sell fewer yen and the yen can jump. That would push USD/JPY down, which is the main risk to the weak-yen bet.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "updown",
+    "topic": "map",
+    "q": "Under the final capital rules, what would a sudden jump in bond yields probably do to the regulatory capital of a bank with $100 billion in assets?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Higher yields cut the value of the securities the bank holds, and the new rule counts those unrealized losses in regulatory capital. So the cushion shrinks.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "The deficit is up 28% from a year ago, which means more Treasury bond supply. If buyers don't step in, what would long-term yields probably do even as oil falls?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "When the government sells more bonds than buyers want, it has to offer higher yields to attract them. That is why borrowing worries can keep long-term yields from falling on good inflation news.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "order",
+    "topic": "map",
+    "q": "Put today's oil-to-stocks chain in the right order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Traders bet the Iran war may de-escalate",
+      "WTI crude falls 6.02% to $76.98",
+      "The 10-year yield slips 5 basis points",
+      "The Nasdaq rises 1.09%"
+    ],
+    "explain": "The de-escalation hope started it, cheaper oil eased inflation worries, bonds rallied so yields dipped, and lower yields helped tech stocks bounce.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "order",
+    "topic": "fx",
+    "q": "Put the chain behind the yen's weakness in the right order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Fed raises rates and signals more",
+      "The US-Japan rate gap widens again",
+      "Traders sell yen to hold dollars",
+      "USD/JPY stays above Tokyo's 160 line"
+    ],
+    "explain": "The Fed's hike and hawkish tone widened the rate gap, which made dollars more rewarding to hold. Selling yen then kept USD/JPY above the level Japan is defending.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "tf",
+    "topic": "terms",
+    "q": "A 5 basis point drop in the 10-year yield to 4.88% counts as a large move for the bond market.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Five basis points is just 0.05 of a percentage point, which is a small move. It was small because sticky core inflation limited how far yields could fall.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "tf",
+    "topic": "central_banks",
+    "q": "The Fed's Wednesday hike was unanimous, a 12-0 vote that put the target range at 4% to 4.25%.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The vote was 12-0 and the range rose by a quarter point to 4% to 4.25%, which fits the 4.125% on the board.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "tf",
+    "topic": "stocks",
+    "q": "Friday's rebound was strong enough to lift the Dow, S&P 500 and Nasdaq to gains for the week.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The three indexes still posted weekly losses because central bank tightening and AI worries hit hard earlier in the week. Friday was a bounce, not a full recovery.",
+    "date": "2026-12-11"
+  },
+  {
+    "type": "tf",
+    "topic": "central_banks",
+    "q": "Chicago Fed President Goolsbee warned on Friday that inflation is getting worse, pointing to services and AI buildout items.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Goolsbee flagged those areas because their price increases are slow to reverse. That is why he tempered the mood even as stocks rebounded.",
+    "date": "2026-12-11"
   }
 ]
