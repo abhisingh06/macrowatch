@@ -2,234 +2,6 @@
   {
     "type": "mc",
     "topic": "stocks",
-    "q": "The Dow rose 0.85% while the Nasdaq fell 1.48%. Which explanation fits best?",
-    "options": [
-      "Investors left stocks and moved the cash into Treasuries",
-      "Dell's strong report lifted every stock except Nvidia's",
-      "Investors sold expensive AI names and bought other sectors",
-      "Higher oil prices hurt tech companies more than industrials"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "Money rotated away from AI-linked names into other parts of the market, so the Dow rose. Treasuries barely moved, since the 10-year yield changed only 1 basis point.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "rates",
-    "q": "The 10-year yield barely moved even though the Nasdaq fell 1.48%. What best explains the lack of a bond rally?",
-    "options": [
-      "Traders still expect Fed hikes, so inflation worries offset safety buying",
-      "Foreign governments sold Treasuries to support the weak yen",
-      "Gold's drop pulled money out of bonds at the same time",
-      "The Fed's discount rate minutes showed a surprise policy change"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "The 2-year yield at 4.63% sits well above the Fed's 3.875%, which means hikes are expected. That inflation worry cancels the usual rush into bonds when stocks fall.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "tf",
-    "topic": "stocks",
-    "q": "Anthropic closed Tuesday above its $83 IPO price after sliding from its $111.50 open on Nov 19.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Anthropic fell 6.5% to $81.91, which is below the $83 IPO price.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "updown",
-    "topic": "commodities",
-    "q": "Suppose traders become more sure that the Fed will raise rates in December. What would gold probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Many beginners expect gold to rise as a safe haven, but gold pays no interest. Higher expected rates make it less attractive, which is why it fell 2.72% today.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "order",
-    "topic": "storylines",
-    "q": "Put the AI trade story from Monday to Tuesday in the right order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Huang's return as Nvidia CEO is approved",
-      "The Nasdaq jumps 6.51% on Monday",
-      "Regulatory questions and the investigation stay unresolved",
-      "Nvidia and Anthropic fall sharply on Tuesday"
-    ],
-    "explain": "The comeback sparked a big rally, but the unresolved questions and high prices let buyers sell the bounce quickly.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "storylines",
-    "q": "Dell's sales more than doubled and it announced a $25 billion buyback, yet AI stocks still fell. What does that suggest?",
-    "options": [
-      "Good news was already priced in, so it could not lift the group",
-      "Dell's results were weaker than analysts had feared",
-      "Dell is too small to matter to the broader AI group",
-      "Buybacks tell investors that a company's stock will fall"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "When expectations are already high, even strong results may not push prices higher. That fits the worry that AI valuations are stretched.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "updown",
-    "topic": "fx",
-    "q": "The Bank of Japan's chief has signaled a near-term rate hike. If Japan raises rates toward the Fed's level, what would USD/JPY probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "With USD/JPY at 159.23, it might seem due to keep rising. A smaller gap between the BOJ's 1.25% and the Fed's 3.875% gives people less reason to sell yen, so USD/JPY would likely fall.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "tf",
-    "topic": "central_banks",
-    "q": "The Fed will discuss the economic outlook on Dec 9 and make its policy decision on Dec 8.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "It is the other way around: the outlook is discussed on Dec 8 and the policy decision comes on Dec 9.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "The San Francisco Fed says oil-driven inflation is mostly supply-driven. What does that imply for Fed surprises?",
-    "options": [
-      "They make short-term and long-term yields move exactly together",
-      "They move long-term yields more than in demand-driven episodes",
-      "They make the Fed act faster than it would on demand inflation",
-      "They move long-term yields less than in demand-driven episodes"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Policy surprises mostly pass through to longer-term rates when inflation is demand-driven. With supply-driven inflation, the long end should react less, so the 2-year may move more than the 10-year.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "Why did CIBC say the Bank of Canada could hike again in December?",
-    "options": [
-      "Canada's growth is booming after the US midterm result",
-      "Macklem keeps stressing persistent inflation despite signs of easing",
-      "The Fed asked other central banks to hike alongside it",
-      "The Canadian dollar hit a 19-month low and needs support"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "CIBC pointed to Governor Macklem's continued concern about persistent inflation. The Canadian dollar's weakness was a market move, not the stated reason.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "fx",
-    "q": "The dollar index fell 0.47%, yet USD/JPY rose 0.19% to 159.23. What best explains the yen's weakness?",
-    "options": [
-      "Japan's 1.25% rate is far below the Fed's 3.875%",
-      "Japan resumed record intervention, which pushes the yen lower",
-      "The Bank of Japan cut rates at its latest meeting",
-      "Japan's trade surplus grew, so exporters sold yen"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "The big rate gap encourages selling yen to hold higher-paying dollars. Intervention means buying yen, and Japan actually posted a sixth straight trade deficit.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "order",
-    "topic": "map",
-    "q": "Put this oil to Fed chain in the right order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Oil prices fall from their highs",
-      "Pump prices drop to the lowest since March",
-      "Headline inflation cools",
-      "The Fed has more room to wait on hikes"
-    ],
-    "explain": "Cheaper oil lowers gasoline prices, which cools headline inflation and gives the Fed more patience. Cook's warning about low inventories means the relief might not last.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "updown",
-    "topic": "terms",
-    "q": "If AI sentiment keeps falling, what would credit spreads on heavily indebted data center builders probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "Spreads widen when lenders want more extra interest for risk. The St. Louis Fed found that data center builders lean more on debt than the giants do, so they would feel the strain first.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "tf",
-    "topic": "stocks",
-    "q": "The St. Louis Fed found that big tech firms' debt compared with assets rose above the 34% level of other firms as they funded AI.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Hyperscalers' ratio fell from nearly 30% in 2023 to roughly 25% in early 2026, below the other firms' 34%. They are funding the boom mostly with their own profits.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "stocks",
-    "q": "Why does the BNP Paribas memory chip warning feed the wider AI worry?",
-    "options": [
-      "Chipmakers would have to raise prices to cover higher borrowing",
-      "Weak memory demand shows consumers cutting spending on phones",
-      "Falling chip prices would cut profits at a core AI group",
-      "Micron's drop raised the 10-year yield and hit tech valuations"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "If too many chips are built, prices fall and chipmakers earn less. Chip stocks are a core part of the AI trade, and the semiconductor index had already fallen about 36%.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "fx",
-    "q": "Goldman expects the dollar rally to continue in coming months but calls the dollar overbought. How does that fit today's move?",
-    "options": [
-      "Fed hike bets have vanished, so the dollar has lost its support",
-      "The dollar must rise every day until it reaches the next big level",
-      "The rally is over and the dollar will fall all through 2027",
-      "A short pause like the 0.47% dip is normal while the trend stays up"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Overbought means a rally has run fast and may pause, not that it is finished. J.P. Morgan and Goldman both still see dollar strength if the Fed keeps leaning toward hikes.",
-    "date": "2026-11-24"
-  },
-  {
-    "type": "mc",
-    "topic": "stocks",
     "q": "The Dow rose 0.33% while the Nasdaq fell 0.62%. What best explains the gap?",
     "options": [
       "Nvidia gave back much of Monday's rally, and tech weighs more",
@@ -2267,5 +2039,248 @@
     "items": [],
     "explain": "If investors doubt the Fed can fight inflation free of politics, they ask for a bigger term premium, which pushes long-term yields up. The Justice Department also isn't pursuing a case against her.",
     "date": "2026-12-14"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "The Dow fell 1.62% while the Nasdaq fell only 0.87%. Which explanation fits today's news best?",
+    "options": [
+      "Oil prices jumped higher, which raised costs for the old-line companies in the Dow",
+      "Pfizer dropped nearly 5% and energy shares sank, while Oracle's jump cushioned tech",
+      "The Fed hiked again on Tuesday, which hurts value stocks more than tech stocks",
+      "Higher bond yields hurt the Dow more because it holds no technology companies"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Pfizer's weak 2027 outlook and falling energy shares pulled the Dow down, while Oracle's strong report helped the tech-heavy Nasdaq. Oil actually fell 1.96% today.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "Stocks fell 1.3% but the 10-year yield slipped only 2 basis points to 4.84%. What best explains the small move in bonds?",
+    "options": [
+      "Cheaper oil raised inflation expectations, which kept investors from buying bonds",
+      "Japan sold Treasuries to defend the yen, which cancelled out the demand for bonds",
+      "China's weak data made foreign investors avoid US government debt on Tuesday",
+      "Hot core wholesale prices and talk of more Fed hikes cancelled out the usual safe-haven buying"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "Core wholesale prices rose 0.4% and Williams pointed to more hikes, so inflation worries offset the rush into bonds. Cheaper oil lowers inflation expectations, not raises them.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "tf",
+    "topic": "rates",
+    "q": "Wholesale prices rose 0.1% in November while the core reading excluding food and energy fell 0.4%.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "It was the reverse. Headline wholesale prices fell 0.1% and core rose 0.4%, which is why traders focused on the hot core number.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "The Bank of Japan raises rates by more than traders expect this week, which narrows the gap with the Fed's 4.125%. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A smaller rate gap makes holding yen more attractive and can force carry traders to unwind, so one dollar buys fewer yen and USD/JPY falls from 161.75.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "updown",
+    "topic": "commodities",
+    "q": "China's data keeps disappointing and Iran attacks another tanker. Given how oil traded today, what would WTI probably do from $76.0?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Today oil fell 1.96% even with tanker attacks, because demand worries outweighed supply fears. Weak China data would keep that growth worry in charge.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "Oil keeps getting cheaper, but core prices keep rising and the Fed still talks about hikes. What would the dollar index probably do from 105.74?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The obvious guess is down because cheaper oil cools headline inflation. But the Fed cares about core prices, and more hike bets make dollars more attractive, which keeps the dollar firm.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "order",
+    "topic": "storylines",
+    "q": "Put the AI financing worry in the right order, from cause to market effect.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Neocloud companies struggle to get financing",
+      "Some buyers of Nvidia chips may not be able to pay",
+      "An analyst cuts Nvidia's future revenue estimates",
+      "Nvidia hits a new low and the S&P 500 falls"
+    ],
+    "explain": "The financing trouble comes first and weakens customer demand. That leads to lower revenue estimates, and because Nvidia is so large in the index, the broader market drops too.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "order",
+    "topic": "fx",
+    "q": "Put the yen pressure in the right order, from root cause to possible response.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Fed's rate of 4.125% sits far above the Bank of Japan's 1.25%",
+      "Traders borrow yen and buy dollars to earn the gap",
+      "USD/JPY climbs to 161.75 and the yen weakens",
+      "Japan may step in to sell dollars and buy yen"
+    ],
+    "explain": "The rate gap drives the carry trade, which weakens the yen. Intervention comes last and only slows the move, because it does not change the rate gap.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "tf",
+    "topic": "terms",
+    "q": "The Nasdaq-100 formed its first death cross since the April 2025 tariff tantrum, a chart signal that its short-term average dropped below its long-term average.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "That is right. A death cross does not cause selling by itself, but traders watch it, so it can add to nervousness about tech.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "tf",
+    "topic": "central_banks",
+    "q": "Pablo Hern\u00e1ndez de Cos is set to start as ECB President on 4 January 2027.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "He would start on 8 February 2027, right after Christine Lagarde steps down. The 4 January 2027 date is when Laurence Boone joins the Executive Board.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "Williams said more rate hikes are needed while also expecting inflation to drift lower. Why did that hurt AI stocks in particular?",
+    "options": [
+      "Higher rates raise the dollar, which makes AI chips cheaper for buyers abroad",
+      "It meant the Fed will lower rates soon, which pushed money out of technology",
+      "It showed the Fed wants to slow AI spending, which cuts chip sales directly",
+      "Higher rates make far-off AI profits worth less today, so those stocks drop most"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "AI companies are spending now for profits years away, and a higher rate shrinks the present value of those profits. The Fed is not trying to slow AI spending directly and has not signaled cuts.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "WTI fell 1.96% to $76.0 even though Iran keeps attacking tankers. What does that say about the market?",
+    "options": [
+      "Traders are worrying more about slowing growth than about supply running short",
+      "Falling energy stocks forced producers to sell oil futures to raise cash",
+      "Tanker attacks have stopped, so traders think the supply risk is over",
+      "A weaker dollar made oil more expensive to buy for foreign companies"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Oil is following demand fear, with weak China data and growth worries outweighing shipping threats. The attacks are continuing, and the dollar only eased 0.17%.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "terms",
+    "q": "The VIX rose 3.21% to 25.4. What does that level suggest about what options traders expect for the S&P 500?",
+    "options": [
+      "Daily swings of roughly 1.6%, which is bumpy but not panic",
+      "A move of 25.4 index points each day, which is a tiny shift",
+      "About one quarter of S&P 500 companies will drop in price",
+      "A fall of 25.4% over the next year, which would be a crash"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The VIX is an annualized number, and dividing 25.4 by the square root of trading days in a year gives about 1.6% per day. It is not a forecast of a crash.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "Cheaper oil helped gas prices but energy stocks and Canada's TSX fell. What explains the split?",
+    "options": [
+      "Cheaper oil raises headline inflation, which hurts every company that sells fuel",
+      "Falling oil means a weaker dollar, which makes Canadian stocks cheaper to own",
+      "Lower oil prices lift profits for energy firms but make households spend less",
+      "Lower fuel costs help households and cool inflation, but cut revenue for energy companies"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "One price move can help buyers and hurt sellers. Gas hit its lowest since early March, but energy companies earn less per barrel, and they are a big part of Canada's market.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "The St. Louis Fed note says the 2027 consensus for rates is 4.9%. With the 10-year yield at 4.84%, what does that suggest?",
+    "options": [
+      "Yields are likely to fall sharply, which would make mortgage rates drop soon",
+      "The Fed has finished hiking, so bonds should become a safe haven again",
+      "Yields are far above forecasts, so a large rally in bonds is almost certain",
+      "There is little room for a big fall in yields, which keeps pressure on stocks"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "If forecasters expect yields near 4.9%, today's 4.84% is already close to that, so there is not much cushion for a drop. The note also warns forecasters missed badly in 2026, so it is a range and not a promise.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "JPMorgan cut its 2027 S&P 500 target to 7,700 while the index closed at 6893.46. What does that tell you?",
+    "options": [
+      "The target is still above today's level, so it trims hopes without forecasting losses",
+      "JPMorgan cut the target because Oracle's cloud report was weaker than expected",
+      "JPMorgan expects the index to crash to 7,700 because of its Fed warning",
+      "Both banks now expect the index to end 2027 lower than where it is today"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "7,700 is higher than 6893.46, so JPMorgan still sees gains, just smaller ones. The 20% wipeout comment is a risk scenario, and Oracle's report was strong.",
+    "date": "2026-12-15"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "Headlines say the Justice Department has no case against Fed governor Lisa Cook. Why could the wider Cook story still matter for bonds?",
+    "options": [
+      "It would let the Fed cut rates today, which would send long-term yields lower",
+      "The case decides the dollar's value directly, so currencies would move first",
+      "It would change the Fed's inflation target, which would end the rate hikes",
+      "Doubts about Fed independence could push investors to demand higher long-term yields"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "If investors doubt the Fed can act freely, they usually ask for higher yields on long bonds, which raises borrowing costs. The case does not directly change rates, the dollar or the inflation target.",
+    "date": "2026-12-15"
   }
 ]

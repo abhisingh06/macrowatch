@@ -1,31 +1,31 @@
 [
   {
     "name": "AI trade jitters",
-    "backstory": "A handful of AI-linked tech giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Nvidia's CEO leaving and then returning in November set off big swings, and last week's heavy selloff hit chip stocks and sent Seoul and Taipei down more than 5% on Friday. Worries about [[neocloud]] companies, which rent out AI computing power and lean on borrowed money, have been building since.",
-    "today": "An analyst cut his estimates for Nvidia's future revenue because its neocloud partners are struggling with financing, which means some of the customers buying its chips could have trouble paying for them. A bipartisan group of four senators also called for an immediate halt to certain export licenses that let Nvidia sell AI chips and server systems to China and Southeast Asia. Oracle's report offered a counterpoint, with cloud revenue up 80% and a stock that popped, though the coverage notes that capital costs are rising. OpenAI and Google both rolled out new AI agent features, which shows the race is still on even as the money side gets harder.",
+    "backstory": "A handful of AI-linked giants make up so much of the S&P 500 that doubts about AI hit the whole market. Since Nvidia's CEO left and returned in November, worries have built about [[neocloud]] companies that rent out AI computing power with borrowed money, and last week's selloff hit chip stocks hard.",
+    "today": "Nvidia hit a new low and the Nasdaq-100 formed its first death cross since April 2025, a signal that its short-term average price has dropped below its long-term average. Micron's coming earnings are putting a memory-chip downturn debate on display, and Wall Street's mood on the stock has soured even though Morgan Stanley is staying upbeat. Oracle jumped on stronger cloud growth, but US stocks still closed lower. JPMorgan and Jefferies both cut their 2027 S&P 500 targets, with JPMorgan citing tighter financial conditions and risks around the AI investment cycle.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply and pushed up [[headline inflation]], so central banks have been trying to work out whether the jump fades on its own or leaks into wages and services. The Bank of England had already hiked to 4%, and the Fed raised rates 12-0 on Wednesday to a range of 4% to 4.25%, saying inflation remains elevated. Thursday's CPI showed prices down 0.1% on the month but still up 3.7% from a year ago, with [[core inflation]] at 2.9%.",
-    "today": "Goolsbee's message from Friday, that inflation is getting worse in services and items tied to the AI buildout, which are slow to reverse, kept the mood cautious on Monday. Markets read it as [[hawkish]], so the dollar stayed near its 21-month high and gold fell for a third session since the hike. A New York Fed model now sees inflation returning to 2% more slowly than it did in September, although that is mostly because of changes to the model and not new data. A Goldman strategist also warned that investors may be underestimating slowdown risk, and India's 6.17% inflation shows the pressure is not only an American problem.",
+    "backstory": "The Iran war cut oil supply and pushed up headline inflation, so central banks have been trying to judge whether the jump fades by itself or leaks into wages and services. The Bank of England hiked to 4% and the Fed raised rates 12-0 last week to a range of 4% to 4.25%.",
+    "today": "Wholesale prices fell 0.1% in November, but the core reading excluding food and energy rose 0.4%, which lifted bets on more Fed hikes. New York Fed President Williams said he is confident inflation will keep drifting lower but still sees the central bank needing to hike more, and he cited AI's impact. India's retail inflation hit 6.17% and could lead to two more hikes there, and a St. Louis Fed note says forecasters badly missed 2026 inflation, which came in near 3.5% against a 2.9% forecast. The Swiss National Bank also kept its rate at 0% but said inflation has risen further and that it will not hesitate to adjust policy.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-14"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while the Fed's is 4.125%, so traders earn more by holding dollars and keep selling yen. That gap is why the pressure keeps coming back.",
-    "today": "[[USD/JPY]] rose 0.14% to 161.79, well above the 160 area, and some analysts now say 160 is no longer the line in the sand for [[intervention]]. About seventy economists expect the Bank of Japan to raise rates this week, and Japan's producer prices hit a four-month high on energy and AI-related costs, which supports the case for a hike. The crypto world is watching too, because the last hike like this sent bitcoin tumbling within days, even though bitcoin just ended a nine-week losing streak.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output by 12 million barrels a day in March, but prices stayed below record highs because stored oil filled the gap. The IEA says the Hormuz shock lifted the world's oil and gas import bill 25% to $1.6 trillion. Since then traders have swung between fear of new supply disruptions and hope that the war ends.",
-    "today": "Oil bounced from four-month lows on renewed attacks in the Middle East, with [[WTI]] up 0.47% to $77.56, but the gain was small even with sharp production cuts from Saudi Arabia, because forecasts point to a surplus. Trump is also considering vetoing a defense spending bill, though the headlines don't make clear how that connects to oil. Energy stocks slipped about 0.2%, and Canada's TSX fell a third straight session with base metals and financials leading the losses.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends.",
+    "today": "WTI fell about 2% to a four-month low because worries about slower growth and weaker energy demand outweighed threats to shipping, even as Iran keeps attacking tankers. Gas prices dropped to their lowest since early March but are still stubbornly high for mid-December. Energy stocks fell, and Canada's TSX dropped for a fourth straight session as lower oil weighed on its energy companies.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
+  },
+  {
+    "name": "Yen defense",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while the Fed's is 4.125%, so traders earn more by holding dollars and keep selling yen.",
+    "today": "USD/JPY rose 0.21% to 161.75, and Asian currencies were pushed to new lows against a strong dollar. About seventy economists expect the Bank of Japan to raise rates this week, and some analysts say 160 is no longer the line that triggers [[intervention]].",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-15"
   },
   {
     "name": "US midterms and the dollar",
