@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "board": [
     {
       "label": "S&P 500",
-      "value": 6974.08,
-      "change": 1.17,
+      "value": 7196.6,
+      "change": 3.19,
       "unit": "%",
       "dir": "up"
     },
     {
       "label": "Dow",
-      "value": 47916.42,
-      "change": 0.43,
+      "value": 48973.79,
+      "change": 2.21,
       "unit": "%",
       "dir": "up"
     },
     {
       "label": "Nasdaq",
-      "value": 23448.5,
-      "change": 1.48,
+      "value": 24420.18,
+      "change": 4.14,
       "unit": "%",
       "dir": "up"
     },
     {
       "label": "10Y yield",
-      "value": 4.89,
-      "change": 6,
+      "value": 4.97,
+      "change": 8,
       "unit": "bp",
       "dir": "up"
     },
     {
       "label": "Dollar index",
-      "value": 106.58,
-      "change": 0.82,
+      "value": 106.06,
+      "change": -0.53,
       "unit": "%",
-      "dir": "up"
+      "dir": "down"
     },
     {
       "label": "USD/JPY",
-      "value": 162.2,
-      "change": 0.27,
+      "value": 161.52,
+      "change": -0.17,
       "unit": "%",
-      "dir": "up"
+      "dir": "down"
     },
     {
       "label": "WTI crude",
-      "value": 78.8,
-      "change": 3.58,
+      "value": 80.63,
+      "change": 2.92,
       "unit": "%",
       "dir": "up"
     },
     {
       "label": "Gold",
-      "value": 3677.6,
-      "change": -1.62,
+      "value": 3720.8,
+      "change": 2.25,
       "unit": "%",
-      "dir": "down"
+      "dir": "up"
     },
     {
       "label": "VIX",
-      "value": 23.77,
-      "change": -6.42,
+      "value": 20.38,
+      "change": -14.26,
       "unit": "%",
       "dir": "down"
     }

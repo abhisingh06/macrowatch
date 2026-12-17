@@ -1,17 +1,31 @@
 [
   {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline [[inflation]], so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Bank of England hiked to 4% and the Fed raised its rate 12-0 last week to a range of 4% to 4.25%, which shows how united the Fed was.",
-    "today": "Michelle Bowman said inflation is higher and stickier than she expected and has shown signs of broadening, though she also noted wage growth is modest, so labor costs are not what is driving prices. She named two things that could change the path of rates next year: a lasting pullback in energy prices and a slowdown in AI-related investment spending. Tuesday's wholesale report set the stage, since prices fell 0.1% but the [[core]] reading rose 0.4%, and a St. Louis Fed note pointed out that forecasters expected 2.9% inflation for 2026 and are now looking at about 3.5%.",
+    "name": "AI trade jitters",
+    "backstory": "A handful of AI-linked giants make up so much of the S&P 500 that doubts about AI hit the whole market. Worries about neocloud firms that rent out AI computing power with borrowed money pushed chip stocks lower, and one headline says Nvidia's stock had been cut in half. By December the Dow and Nasdaq had erased their 2026 gains and headlines put the December wipeout at about $4 trillion.",
+    "today": "Nvidia jumped nearly 12% after a report on its cloud business model, and the move came right as Lutnick defended his handling of Nvidia's advanced chips at a Senate hearing, where he also said an indictment is coming very soon for a former Megaspeed executive, Alice Huang. Micron said its revenue more than quadrupled on AI demand and memory price hikes, while a separate headline pointed out that Nvidia options traders reacted very differently to Lutnick's testimony than to the Nvidia CEO's testimony two weeks ago. A Morgan Stanley note also picked Microsoft as a possible standout in a gloomy software group.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-17"
   },
   {
-    "name": "AI trade jitters",
-    "backstory": "A handful of AI-linked giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Since worries built about neocloud firms that rent out AI computing power with borrowed money, chip stocks have been selling off, and Nvidia recently hit a new low.",
-    "today": "Chip leaders led the rebound, with Nvidia higher and Micron up almost 8% on a memory deal with Apple, ahead of Micron's coming earnings. The bounce came after the Dow and Nasdaq erased their 2026 gains, and headlines say the December wipeout reached about $4 trillion for markets. Wall Street forecasts for 2027 are all over the place, and Bernstein even argued that Apple and Seagate could hold up best in an extreme AI downturn.",
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, and the Bank of England had already hiked to 4%. Forecasters expected 2.9% inflation for 2026 and are now looking at about 3.5%.",
+    "today": "The ECB raised its three key rates by 25 basis points, taking its deposit rate to 2.75% from December 23, and said the energy shock has proven more persistent than expected. Its staff now see inflation averaging 3.1% in both 2026 and 2027 and not getting back to 2% until 2029. The Bank of England surprised markets by holding at 4% when a hike to 4.25% was widely expected, and Bowman said inflation is higher and stickier than she expected and has shown signs of broadening, even though wage growth is modest.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-17"
+  },
+  {
+    "name": "Iran war and oil",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope that the war ends. Tuesday saw oil fall to a four-month low before it rebounded.",
+    "today": "WTI rose 2.92% to $80.63 as attacks on tankers in the Middle East revived supply worries and extended Wednesday's gains. The NYSE Energy Sector Index gained about 2.5% to 2.7% late in the day, and Goldman Sachs said the market may be approaching a turning point in supply linked to the Hormuz crisis, though the details were not given. Japan also reported that its crude import cost in yen hit a record, since cargoes cleared in November were mostly loaded in October.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-17"
+  },
+  {
+    "name": "Yen defense",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while the Fed's is 4.125%, so traders earn more by holding dollars and keep selling yen. That gap is the engine behind the weak currency.",
+    "today": "USD/JPY slipped 0.17% to 161.52 as the dollar eased, but a Reuters explainer said Japan faces renewed pressure to defend the yen as it approaches levels that triggered coordinated action with the US in July. Japan's November exports grew 11.5%, the slowest since February and below forecasts, while imports overshot, and the weak yen also pushed the cost of imported crude to a record in yen terms. About seventy economists expect the Bank of Japan to raise rates this week.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-17"
   },
   {
     "name": "US midterms and the dollar",
@@ -19,19 +33,5 @@
     "today": "The dollar index rose 0.82% to 106.58, with Reuters calling it a 21-month high after hawkish Fed projections and fresh US data. The Canadian dollar hovered near its lowest since March 2025, the euro and sterling slipped, bitcoin fell back toward its 2026 lows, and gold dropped. Treasury Secretary Bessent said he expects the dollar to still be the world's reserve currency in 25 years, and an analyst flagged 106 on the dollar index as the key level, which has now been passed.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-16"
-  },
-  {
-    "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends.",
-    "today": "[[WTI]] jumped 3.58% to $78.80 after a surprise draw in US crude stockpiles and more tanker attacks in the Gulf, rebounding from Tuesday's drop to a four-month low. Energy stocks barely moved, with the NYSE Energy Sector Index up only 0.2%, and one headline said the sector is near a bear market even though analysts see some upside in 2027. Japan's crude import prices in yen jumped 82.1% from a year ago to a record, because the weak yen and the Middle East disruptions stacked on top of each other.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-16"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. The Bank of Japan's rate is 1.25% while the Fed's is 4.125%, so traders earn more by holding dollars and keep selling yen.",
-    "today": "USD/JPY rose 0.21% to 161.75, and Asian currencies were pushed to new lows against a strong dollar. About seventy economists expect the Bank of Japan to raise rates this week, and some analysts say 160 is no longer the line that triggers [[intervention]].",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-15"
   }
 ]
