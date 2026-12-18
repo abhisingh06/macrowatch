@@ -1,1 +1,356 @@
-{"glossary":{"10-year yield":{"def":"It is the interest rate the US government pays to borrow money for ten years. It acts as a benchmark for many other rates, including mortgages.","analogy":"It's like the interest rate on a ten-year loan to the government, and everyone else's loan rates are priced off it.","today":"It rose 8 basis points to 4.97%, just shy of 5%, because investors sold bonds to buy stocks."},"Nasdaq":{"def":"The Nasdaq is a stock index that is packed with technology and growth companies, including the big chip makers. Because those companies carry so much weight, the index swings more when tech does.","analogy":"It's like a sports team's scoreboard where a few star players account for most of the points.","today":"It jumped 4.14% to 24420.18, the biggest move among the main indexes, because Nvidia and Micron led the rebound."},"S&P 500":{"def":"The S&P 500 tracks the 500 largest US companies and is the most common way to measure how the US stock market is doing. Bigger companies count for more, so a handful of giants can move it.","analogy":"It's like a class average where the biggest students' grades count for far more than everyone else's.","today":"It rose 3.19% to 7196.6 as AI-linked giants rebounded, which shows how much one theme now drives the whole index."},"VIX":{"def":"The VIX measures how much investors expect stocks to swing over the next month, based on the price of options. A higher number means more fear and a lower number means more calm.","analogy":"It's like the price of insurance, which goes up when people expect a storm.","today":"It fell 14.26% to 20.38, which tells you traders felt safer taking risk after the chip rally."},"basis points":{"def":"A basis point is one hundredth of one percentage point, and traders use it to talk about small changes in interest rates. So 25 basis points equals a quarter of a percentage point.","analogy":"It's like measuring a thermostat change in tiny notches instead of whole degrees.","today":"The 10-year yield rose 8 basis points, and the ECB raised its key rates by 25 basis points."},"dollar index":{"def":"The dollar index compares the US dollar with a basket of major currencies, mainly the euro, yen and pound. When it rises, the dollar is getting stronger against those currencies.","analogy":"It's like a report card for the dollar that averages its grades against several classmates.","today":"It fell 0.53% to 106.06, backing away from a 21-month high after the ECB hiked and the Bank of England surprised with a hold."},"risk-on":{"def":"Risk-on describes a mood where investors feel confident and move money into riskier assets like stocks. They usually sell safer assets like government bonds to do it.","analogy":"It's like a crowd that stops carrying umbrellas because the sky looks clear.","today":"Stocks surged, the VIX fell and bond yields rose as investors sold Treasuries, which is the classic risk-on pattern."}},"market_chains":[{"title":"Stocks","steps":[{"label":"Nvidia jumps nearly 12%","explain":"Nvidia soared after a report on its cloud business model and Lutnick's defense of the company at a Senate hearing.","detail":"Nvidia is the symbol of the whole AI buildout, so good news for it spreads to every company tied to AI spending. Micron also reported revenue that more than quadrupled, which gave buyers a second reason to jump back into chips after a rough December.","icon":"chip","direction":"up","board_label":null},{"label":"Nasdaq surges 4.14%","explain":"Because chip and AI giants are such a big part of the Nasdaq, the whole index jumped when they did.","detail":"The S&P 500 rose 3.19% and the Dow rose 2.21%, so the more AI-heavy the index, the bigger the move. That pattern shows how concentrated the market has become in a few names.","icon":"chart_up","direction":"up","board_label":"Nasdaq"},{"label":"Fear gauge falls","explain":"With stocks rising fast, investors felt safer, so the market's fear gauge dropped.","detail":"The [[VIX]] fell 14.26% to 20.38, which means traders were paying less for protection against big swings. A calmer mood makes it easier for people to take more risk.","icon":"chart_down","direction":"down","board_label":"VIX"},{"label":"Money leaves bonds","explain":"Investors sold safe Treasuries to buy stocks, which pushed bond yields up.","detail":"When bond prices fall, [[yield]] rises, so the 10-year climbed 8 basis points to 4.97%. That is a [[risk-on]] move, and it matters to normal people because higher yields keep mortgage rates high.","icon":"chart_up","direction":"up","board_label":"10Y yield"}],"links":["which lifted","so","and then"]},{"title":"Dollar","steps":[{"label":"ECB hikes, BoE holds","explain":"The European Central Bank raised rates a quarter point while the Bank of England surprised markets by holding at 4%.","detail":"The ECB said the energy shock has been more persistent than expected and raised its deposit rate to 2.75%. The Bank of England had been expected to hike to 4.25%, so its hold was a surprise, and it's not obvious why sterling still rose.","icon":"bank","direction":null,"board_label":null},{"label":"Dollar backs off","explain":"The dollar slipped from a 21-month high as its rate advantage looked a little smaller.","detail":"The [[dollar index]] fell 0.53% to 106.06, right around the 106 level analysts had flagged. The big stock rally also gave investors another place to put money, so they leaned less on the dollar.","icon":"dollar","direction":"down","board_label":"Dollar index"},{"label":"Gold gets a lift","explain":"A cheaper dollar makes gold less expensive for people who buy with other currencies, so demand picks up.","detail":"Gold priced in dollars rose 2.25% to 3720.8 even though Treasury yields rose. That shows the dollar's move mattered more to gold than yields did today.","icon":"gold","direction":"up","board_label":"Gold"}],"links":["which helped","and so"]},{"title":"Oil","steps":[{"label":"Tankers attacked","explain":"More attacks on tankers in the Middle East revived fears about oil supply.","detail":"The Iran war has kept traders swinging between fear of new disruptions and hope for peace. Attacks on ships make the fear feel more real, which is also why a Goldman note about a turning point in supply caught attention.","icon":"news","direction":null,"board_label":null},{"label":"WTI rises 2.92%","explain":"Traders bid up crude futures because they worried less oil would reach the market.","detail":"[[WTI]] closed at $80.63 and extended the previous day's gains. Energy stocks also rose roughly 2.5% to 2.7% in late trading, which is much bigger than earlier in the week.","icon":"oil","direction":"up","board_label":"WTI crude"},{"label":"Inflation worry stays","explain":"More expensive oil raises gasoline and shipping costs, which keeps inflation higher.","detail":"Higher energy costs can leak into wages and services, and that is exactly what central banks fear. Bowman said a lasting pullback in energy prices is one of the things that could change the Fed's path next year.","icon":"inflation","direction":"up","board_label":null},{"label":"Rates stay high","explain":"Because inflation stays stubborn, central banks have little reason to ease up.","detail":"The Fed and the ECB both hiked this month, and ECB staff now see inflation averaging 3.1% in 2026 and 2027. That keeps borrowing costs high for households and companies.","icon":"bank","direction":null,"board_label":null}],"links":["so","which means","and that is why"]}],"quiz":[{"type":"mc","topic":"stocks","q":"The Nasdaq rose 4.14% while the Dow rose 2.21%. What best explains the gap?","options":["Higher yields let tech firms borrow more cheaply than Dow firms","The ECB hike made European buyers favor US tech over industrials","Investors bought chip and AI names that carry more weight in the Nasdaq","Oil's rise lifted energy firms that make up much of the Nasdaq"],"answer":2,"items":[],"explain":"Nvidia jumped nearly 12% and Micron's results added fuel, and chip and AI names weigh more in the Nasdaq than in the Dow. The Dow is also less tech-heavy, so it moved less."},{"type":"mc","topic":"rates","q":"The 10-year yield rose 8 basis points to 4.97% on a day when the VIX fell 14.26%. What best explains it?","options":["Investors bought Treasuries as a hiding place, so prices climbed","Investors sold safe Treasuries to buy stocks as fear faded","The Fed announced another hike that pushed yields and stocks up","Weak Singapore and Japan trade data scared buyers away from bonds"],"answer":1,"items":[],"explain":"A falling VIX and rising stocks mean investors felt calm, so they moved money out of bonds and into stocks. The Fed did not announce anything today, and the Asian data does not explain a stock rally."},{"type":"tf","topic":"central_banks","q":"The Bank of England raised its rate to 4.25% on Thursday, joining the ECB in hiking.","options":["True","False"],"answer":1,"items":[],"explain":"The Bank of England surprised markets by holding at 4%, even though a hike to 4.25% was widely expected. Only the ECB hiked, by 25 basis points."},{"type":"tf","topic":"central_banks","q":"Bowman said modest wage growth means labor costs are not what is driving inflation today, and that the 4.0% unemployment rate overstates the labor market's health.","options":["True","False"],"answer":0,"items":[],"explain":"Both points are in her speech. She pointed to weak hiring for new workers and a rising share of long-term unemployed, and she said wage growth has slowed."},{"type":"updown","topic":"stocks","q":"Suppose Nvidia's bounce fades after Friday's options expiry and chip stocks drop hard. What would the VIX probably do?","options":["Up","Down"],"answer":0,"items":[],"explain":"The VIX fell 14.26% today because chips rallied and fear faded. If the rally reverses, investors would pay more for protection, so the VIX would likely climb."},{"type":"order","topic":"map","q":"Put today's stock and bond chain in the right cause-and-effect order.","options":[],"answer":0,"items":["Nvidia jumps on the cloud report and Lutnick's hearing","Stocks surge and the VIX falls 14.26%","Investors sell Treasuries to buy stocks","The 10-year yield rises to 4.97%"],"explain":"The chip news came first and set off the stock rally. Calmer investors then sold bonds, and falling bond prices pushed the yield up."},{"type":"order","topic":"storylines","q":"Order the Iran war and oil storyline as it played out today.","options":[],"answer":0,"items":["Tankers are attacked in the Middle East","Traders fear less oil will reach the market","WTI rises 2.92% to $80.63","Energy inflation worries keep central banks tight"],"explain":"The attacks come first, then the supply fear, then the price jump. The higher oil price then feeds the inflation concern that keeps rates high."},{"type":"mc","topic":"central_banks","q":"The ECB said risks to the inflation outlook are still to the upside but have become more balanced. What does that hint?","options":["It plans to start cutting rates once the new year begins","It will raise rates at every meeting until inflation hits 2%","It expects inflation to return to 2% by the end of 2027","It may be closer to the end of its hikes than the start"],"answer":3,"items":[],"explain":"More balanced risks suggest less urgency to keep hiking. The ECB also said it is not pre-committing, and its staff don't see inflation back at 2% until 2029."},{"type":"mc","topic":"central_banks","q":"Which two developments did Bowman say could change the path of rates next year?","options":["A lasting pullback in energy prices and slower AI investment spending","Faster wage growth and a lasting rally in the dollar index","A jump in the unemployment rate and falling mortgage rates","Tariff cuts from Washington and a slowdown in bank hiring"],"answer":0,"items":[],"explain":"She said she will watch whether recent energy price declines continue and whether the strong pace of AI-related investment spending can be sustained."},{"type":"mc","topic":"fx","q":"The Bank of Japan's rate is 1.25% and the Fed's is 4.125%. Why does that keep USD/JPY near 161.5?","options":["Japan's exports surged 11.5%, which forced companies to sell yen","Japan's oil import bill fell, which left it with spare dollars","Holding dollars pays far more than holding yen, so traders sell yen","Japan's record $50 billion intervention flooded markets with yen"],"answer":2,"items":[],"explain":"The rate gap makes holding dollars more rewarding, so traders keep selling yen. Intervention means selling dollars to buy yen, so it works the other way, and Japan's exports actually missed forecasts."},{"type":"tf","topic":"commodities","q":"Japan's record crude import cost in yen reflects cargoes loaded in October, when Brent averaged about $125 a barrel, on top of a weak yen.","options":["True","False"],"answer":0,"items":[],"explain":"Cargoes cleared in November were mostly loaded in October at very high prices. The weak yen then made those dollar-priced barrels even more expensive in yen."},{"type":"tf","topic":"rates","q":"Tuesday's wholesale report showed headline prices up 0.4% in November while core prices fell 0.1%.","options":["True","False"],"answer":1,"items":[],"explain":"It was the reverse. Headline wholesale prices fell 0.1% while core, which leaves out food and energy, rose 0.4%, and that hints at underlying pressure."},{"type":"mc","topic":"commodities","q":"Gold rose 2.25% even though the 10-year yield rose 8 basis points. What best explains it?","options":["Rising yields make gold pay more interest than bonds do","A weaker dollar made gold cheaper for buyers in other currencies","Fear jumped as the VIX climbed, so buyers rushed to safety","Oil fell sharply, cutting costs for miners and lifting gold"],"answer":1,"items":[],"explain":"The dollar index fell 0.53%, which makes dollar-priced gold cheaper for foreign buyers. The VIX actually fell and oil rose, so the other explanations are backwards."},{"type":"updown","topic":"rates","q":"Imagine Nvidia's bounce fails and investors rush back into Treasuries as a hiding place. What would the 10-year yield probably do?","options":["Up","Down"],"answer":1,"items":[],"explain":"Today's yield rise came from selling bonds to buy stocks. If money flows back into bonds, their prices rise and the yield falls."},{"type":"mc","topic":"terms","q":"Friday's record $9 trillion triple witching could cause big swings late in the day. Why?","options":["Dealers on the other side of expiring trades must buy or sell shares","Companies must report earnings on the same day as the expiry","The Fed adjusts rates automatically when contracts expire together","Foreign investors are barred from trading until contracts settle"],"answer":0,"items":[],"explain":"Dealers who sit on the other side of expiring options and futures have to buy or sell stock to stay balanced. The Nasdaq-100 rebalance after the close adds to the flows."},{"type":"updown","topic":"fx","q":"About seventy economists expect the Bank of Japan to hike this week. If it does, what would USD/JPY probably do?","options":["Up","Down"],"answer":1,"items":[],"explain":"A hike narrows the gap between Japan's 1.25% rate and the Fed's 4.125%, so holding yen becomes a bit more attractive. That would likely push USD/JPY below today's 161.52."}]}
+```json
+{
+  "glossary": {
+    "10-year yield": {
+      "def": "The interest rate the US government pays to borrow money for ten years. It acts as a benchmark for many other loans, including mortgages.",
+      "analogy": "It's like the interest rate on a ten-year loan you give to the government.",
+      "today": "The 10-year yield edged up 1 basis point to 4.98%, so borrowing costs stayed close to 5% even while stocks rallied."
+    },
+    "S&P 500": {
+      "def": "An index that tracks the stock prices of 500 of the biggest US companies, weighted by size. It's the most common scoreboard for how the US stock market is doing.",
+      "analogy": "It's like a class average grade, except the biggest students count the most.",
+      "today": "The S&P 500 rose 1.46% to 7301.33, helped by AI-linked giants bouncing back for a third straight day."
+    },
+    "VIX": {
+      "def": "A gauge of how much investors expect the stock market to swing over the next month. It rises when people rush to buy protection against drops and falls when they feel calmer.",
+      "analogy": "It's like the price of home insurance going up when a storm is on the way.",
+      "today": "The VIX fell 14.67% to 17.39, which shows investors were paying a lot less for protection after three up days."
+    },
+    "basis point": {
+      "def": "One hundredth of one percentage point, used to describe small changes in interest rates. So 25 basis points equals 0.25%.",
+      "analogy": "It's like measuring a short walk in single steps instead of miles.",
+      "today": "The 10-year yield rose 1 basis point, a tiny move, while the ECB raised its three key rates by 25 basis points."
+    },
+    "dollar index": {
+      "def": "A score of how the US dollar is doing against a basket of other major currencies, such as the euro, yen and pound. A higher number means the dollar is stronger.",
+      "analogy": "It's like a team's ranking against its main rivals.",
+      "today": "The dollar index rose 0.35% to 106.42 and is set for an eighth straight weekly gain, even though other central banks raised rates."
+    },
+    "neocloud": {
+      "def": "A newer company that rents out AI computing power to others, often by borrowing a lot of money to buy the chips. If its customers slow down, it can struggle to pay back the debt.",
+      "analogy": "It's like someone who takes out a big loan to buy many taxis, and then needs the passengers to keep showing up.",
+      "today": "Worries about neocloud firms started the AI selloff, and today's rebound after Micron's reassurance eased some of that fear."
+    },
+    "policy rates": {
+      "def": "The main interest rates that central banks set to guide borrowing costs across the whole economy. The Fed's target range and the ECB's deposit rate are examples.",
+      "analogy": "They work like the thermostat for the economy, where turning it up cools spending and turning it down warms it.",
+      "today": "The Fed, ECB and Bank of Japan have all raised their policy rates, while the Bank of England held at 4%."
+    }
+  },
+  "market_chains": [
+    {
+      "title": "AI relief",
+      "steps": [
+        {
+          "label": "Micron says demand holds",
+          "explain": "The chipmaker told investors that AI demand is not slowing down.",
+          "detail": "Micron predicted that its revenue would almost triple from a year earlier in the current quarter. Memory chips go into AI computers, so a strong forecast from Micron suggests the AI buildout is still going. Some skepticism remains about how long that can last.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Chip and software stocks bounce",
+          "explain": "Investors who had sold AI-linked stocks came back and bought them.",
+          "detail": "Chip, software and cybersecurity names led the rebound. The Lutnick hearing on chip exports also did not turn into a disaster, which removed another worry. Together that helped these stocks recover part of the December selloff.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "S&P 500 climbs",
+          "explain": "A few AI giants are so large that when they rise, the whole index rises.",
+          "detail": "The [[S&P 500]] gained 1.46% and the Nasdaq gained 1.92%, which made it the best three-day run in more than a year. Because the biggest AI companies carry so much weight, good news for them lifts almost everyone's stock holdings and retirement accounts.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "S&P 500"
+        },
+        {
+          "label": "VIX drops",
+          "explain": "As stocks calm down, investors pay less for protection against a crash.",
+          "detail": "The [[VIX]] fell 14.67% to 17.39. That tells you investors felt safer, so they didn't need as much insurance. Some commentators still warn that a rally this sharp can fade quickly.",
+          "icon": "chart_down",
+          "direction": "down",
+          "board_label": "VIX"
+        }
+      ],
+      "links": ["so", "which means", "and then"]
+    },
+    {
+      "title": "Rates",
+      "steps": [
+        {
+          "label": "Central banks keep hiking",
+          "explain": "The Fed, ECB and Bank of Japan all raised rates because inflation is stubborn.",
+          "detail": "The Fed's range is now 4% to 4.25%, the ECB's deposit rate goes to 2.75% on December 23, and the Bank of Japan went to a 31-year high. Energy costs from the Iran war have kept inflation higher than forecasters expected, which is why [[policy rates]] keep rising.",
+          "icon": "bank",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "10-year yield stays near 5%",
+          "explain": "When central banks stay tough, the interest rate on government loans stays high.",
+          "detail": "The [[10-year yield]] edged up 1 [[basis point]] to 4.98%, a tiny move. Even so, it's a high level that keeps mortgage rates and business loan costs elevated. It also means safe bonds pay a lot, which makes other assets work harder to compete.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "10Y yield"
+        },
+        {
+          "label": "Dollar keeps climbing",
+          "explain": "The US still pays more than most countries, so investors want dollars.",
+          "detail": "The [[dollar index]] rose 0.35% to 106.42 and is on track for an eighth straight weekly gain. The Fed's range still beats what Japan and the euro area pay, so holding dollars earns more. That's also why the Bank of Japan's hike barely helped the yen.",
+          "icon": "dollar",
+          "direction": "up",
+          "board_label": "Dollar index"
+        },
+        {
+          "label": "Gold slides",
+          "explain": "Gold pays no interest, so it looks worse when rates and the dollar are high.",
+          "detail": "Gold fell 1.77% to 3668.5 and is set for a second weekly decline. Holding a bar means giving up the income you could earn from a bond yielding nearly 5%. The metal is on track for its worst year since 2013, though demand for physical bars stays strong.",
+          "icon": "gold",
+          "direction": "down",
+          "board_label": "Gold"
+        }
+      ],
+      "links": ["which keeps", "and that lifts", "so"]
+    },
+    {
+      "title": "Oil",
+      "steps": [
+        {
+          "label": "Tanker attacks escalate",
+          "explain": "Iran's attacks on tankers in the Middle East threaten oil deliveries.",
+          "detail": "The Iran war began early in 2026 and cut global supply sharply in March. Prices stayed below record highs because stored oil filled the gap, but new tanker attacks remind traders that supply could be cut again. Iran's own economy also shrank 10.8% in the first half of its year because of the war and a US naval blockade.",
+          "icon": "globe",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Oil holds near $81",
+          "explain": "Fear of lost supply keeps oil firm even though it dipped today.",
+          "detail": "WTI slipped 0.66% to $80.97 on the day but is set for a weekly gain. Energy stocks rose about 2%, which suggests investors still expect oil to stay firm. More US drilling rigs can add supply over time, which would cap prices.",
+          "icon": "oil",
+          "direction": null,
+          "board_label": "WTI crude"
+        },
+        {
+          "label": "Inflation worries linger",
+          "explain": "Pricey oil raises gasoline and shipping costs, which feed into everyday prices.",
+          "detail": "Forecasters expected 2.9% US inflation for 2026 and are now looking at about 3.5%. Higher energy costs are a big reason. Central bankers like Bowman say inflation is more persistent than expected and has shown signs of broadening.",
+          "icon": "inflation",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Central banks stay hawkish",
+          "explain": "Officials keep raising or holding rates high so inflation does not spread into wages.",
+          "detail": "The ECB said the energy shock has proven more persistent than expected, and its staff don't see inflation back at 2% until 2029. At the Bank of England, Catherine Mann wanted an overall 50 basis point increase. If oil fell for a while, these officials would have an easier time justifying a pause.",
+          "icon": "bank",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Yields stay high",
+          "explain": "Higher expected rates keep the cost of government borrowing elevated.",
+          "detail": "The 10-year yield stayed at 4.98%. That keeps mortgage rates high, which Bowman said is dragging down home construction and sales. It's why oil is called the first domino in the inflation chain.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "10Y yield"
+        }
+      ],
+      "links": ["so", "which feeds", "and that makes", "so"]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "stocks",
+      "q": "The Nasdaq rose 1.92% while the Dow rose 1.23%. What best explains the gap?",
+      "options": [
+        "Lower oil prices cut costs for tech firms more than for industrial firms",
+        "AI-linked chip and software stocks led the rebound after Micron's reassurance",
+        "Falling Treasury yields made growth stocks cheaper to value than other stocks",
+        "The Bank of Japan's hike pulled yen-funded money into US tech shares"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The AI-heavy parts of the market did the most work after Micron said demand isn't slowing. The 10-year yield actually rose 1 basis point, so falling yields can't be the reason."
+    },
+    {
+      "type": "mc",
+      "topic": "terms",
+      "q": "The VIX fell 14.67% to 17.39 on the third straight up day. What does that drop most directly show?",
+      "options": [
+        "Investors are paying less for protection against big market swings",
+        "Investors expect the 10-year yield to drop back below 4.5% soon",
+        "Investors are buying more downside insurance on AI-linked stocks",
+        "Investors think the Fed will stop raising rates at its next meeting"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The VIX is the price of protection against swings, so a falling VIX means fear is fading. It says nothing directly about where yields or the Fed are headed."
+    },
+    {
+      "type": "tf",
+      "topic": "fx",
+      "q": "The Bank of Japan's hike to a 31-year high lifted the yen strongly, with USD/JPY falling more than 1% to 161.81.",
+      "options": ["True", "False"],
+      "answer": 1,
+      "items": [],
+      "explain": "USD/JPY slipped only 0.21%. Japan's rate is still far below the Fed's range, so one quarter-point hike did not change the math for traders."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "Evercore's Krishna Guha said back-to-back Bank of Japan hikes are unlikely. If traders take that to heart, what would USD/JPY most probably do?",
+      "options": ["Up", "Down"],
+      "answer": 0,
+      "items": [],
+      "explain": "If fewer Japanese hikes are expected, the rate gap to the Fed stays wide, so traders keep selling yen. That pushes USD/JPY higher, which means a weaker yen."
+    },
+    {
+      "type": "updown",
+      "topic": "rates",
+      "q": "Suppose the Fed scraps its dot plot and traders lose a guide to future rates. How would day-to-day swings in Treasury yields probably change?",
+      "options": ["Up", "Down"],
+      "answer": 0,
+      "items": [],
+      "explain": "With fewer clear signals, traders lean more on each speech and data release, so rate expectations can jump around more after each one. That means bigger yield swings."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "The ECB's deposit rate rises to 2.75% on December 23, and Danske Bank expects a weak euro in 2027. Most probably, what happens to the euro against the dollar?",
+      "options": ["Up", "Down"],
+      "answer": 1,
+      "items": [],
+      "explain": "The obvious guess is up because a hike usually helps a currency. But the Fed's 4% to 4.25% range still pays far more than the ECB, so the dollar keeps its edge."
+    },
+    {
+      "type": "order",
+      "topic": "map",
+      "q": "Put today's AI rally in cause-to-effect order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "Micron says AI demand is not slowing",
+        "Chip and software stocks rebound",
+        "The S&P 500 rises 1.46%",
+        "The VIX falls 14.67% as protection gets cheaper"
+      ],
+      "explain": "Reassuring news lifted the AI names first, and because they are so large, the index rose. Calmer stocks then meant investors paid less for protection."
+    },
+    {
+      "type": "order",
+      "topic": "central_banks",
+      "q": "Put the energy inflation storyline in cause-to-effect order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "The Iran war cuts oil supply",
+        "Energy costs push headline inflation up",
+        "Central banks worry it leaks into wages and services",
+        "The Fed, ECB and Bank of Japan raise rates"
+      ],
+      "explain": "Oil is the first domino. Higher energy costs lift inflation, and central banks hike because they fear a one-time shock could become lasting."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "The ECB wage tracker's rise from 2.3% in 2026 to 2.7% in 2027 mostly reflects workers winning much bigger new raises.",
+      "options": ["True", "False"],
+      "answer": 1,
+      "items": [],
+      "explain": "The jump is mostly a base effect, because one-off payments in 2024 made 2026's growth look low and that fades in 2027. Only 30.6% of 2027 pay deals are known so far."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "Catherine Mann dissented at the Bank of England's December meeting because she wanted an overall 50 basis point increase while the majority held at 4%.",
+      "options": ["True", "False"],
+      "answer": 0,
+      "items": [],
+      "explain": "The Bank of England surprised markets by holding at 4%, and Mann voted for a larger hike to lean against second-round effects from the energy shock."
+    },
+    {
+      "type": "tf",
+      "topic": "commodities",
+      "q": "WTI crude slipped 0.66% to $80.97 on the day but is still set for a weekly gain because of tanker attacks in the Middle East.",
+      "options": ["True", "False"],
+      "answer": 0,
+      "items": [],
+      "explain": "Oil dipped today but rose over the week as attacks on tankers revived fears that supply could be cut."
+    },
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "The 10-year yield edged up 1 basis point to 4.98% even as stocks jumped. What best explains why bonds didn't rally?",
+      "options": [
+        "Investors sold bonds to pay for oil, which rose sharply on the day",
+        "The Bank of England's hold convinced traders the Fed would stop hiking",
+        "Hikes from the Fed, ECB and Bank of Japan kept borrowing costs elevated",
+        "Weak Japanese exports made foreign investors dump their US Treasuries"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "Tightening by major central banks keeps yields high. Oil actually fell 0.66% today, and the Bank of England's hold did not change the Fed's path."
+    },
+    {
+      "type": "mc",
+      "topic": "fx",
+      "q": "The dollar index rose 0.35% to 106.42, heading for an eighth straight weekly gain even as the ECB and Bank of Japan hiked. What is the best explanation?",
+      "options": [
+        "Investors bought dollars after the midterm results shifted tariff expectations",
+        "Treasury Secretary Bessent's reserve currency remarks drew buyers into dollars",
+        "A falling gold price pushed safe-haven money out of metals into dollars",
+        "The Fed's 4% to 4.25% range still pays more than most rivals offer"
+      ],
+      "answer": 3,
+      "items": [],
+      "explain": "Currencies tend to rise when they offer better returns, and the US rate is still above those of Japan and the euro area. Headlines credited hawkish Fed bets for the dollar's rally, not the election."
+    },
+    {
+      "type": "mc",
+      "topic": "commodities",
+      "q": "Gold fell 1.77% to 3668.5 even though buyers of physical bars stay active. What best explains today's drop?",
+      "options": [
+        "Gold pays no interest, so yields near 5% and a firm dollar weigh on it",
+        "Cheaper oil cooled inflation worries, so fewer buyers wanted it as a hedge",
+        "The stock rally led central banks to sell gold out of their reserves",
+        "Lutnick's hearing raised export-ban fears that spilled over into metals"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Gold earns nothing, so when safe bonds yield nearly 5% and the dollar is rising, it costs more to hold. Oil's 0.66% dip was too small to explain a 1.77% drop in gold."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Commerce blacklisted Megaspeed Indonesia and dozens of other entities. Why does a chip export rule matter for the whole S&P 500?",
+      "options": [
+        "Export rules set interest rates on loans that AI firms use to buy chips",
+        "Blacklists lower oil prices, which cuts costs across every listed company",
+        "Rules decide who can buy Nvidia's top chips, so they shape AI revenue",
+        "Rules force Nvidia to move production, which weakens the dollar index"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "A few AI companies carry so much weight in the index that anything affecting their sales moves the whole market. Export rules decide which customers can buy the most advanced chips."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Perella Weinberg's stock plunge was tied to a \"run on the rainmaker.\" What does that phrase describe?",
+      "options": [
+        "Depositors pulling cash from the firm's bank during a panic",
+        "Clients and revenue following a star banker who leaves or loses trust",
+        "Investors dumping advisory stocks after a sharp drop in oil prices",
+        "Regulators ordering senior bankers to step back from deal work"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Advisory firms depend on a few people who win deals, so if a star leaves or investors fear they might, future revenue is at risk and the stock can fall quickly."
+    }
+  ]
+}
+```

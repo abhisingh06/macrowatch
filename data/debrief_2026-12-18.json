@@ -1,0 +1,1000 @@
+{
+  "headline": "Tech rally extends as rates and dollar stay stubbornly high",
+  "mood": "risk-on",
+  "summary": "Stocks rose for a third straight day, with the [[S&P 500]] up 1.46% to 7301.33 and the Nasdaq up 1.92%, which made it the best three-day run in more than a year. The spark was relief about the AI trade, because chip and software stocks kept bouncing after Micron said demand isn't slowing and Commerce Secretary Lutnick's Senate hearing on chip exports didn't turn into a disaster, so the [[VIX]] fell 14.67% to 17.39. Under the surface, though, the cost of money kept climbing, with the [[10-year yield]] at 4.98% and the [[dollar index]] up 0.35% to 106.42, because the Fed, the ECB and now the Bank of Japan have all raised rates. Gold fell 1.77% as those higher rates made it less attractive to hold, and oil slipped 0.66% to $80.97 even though it is up on the week after attacks on tankers in the Middle East. In other words, investors are cheering AI while borrowing around the world keeps getting more expensive.",
+  "one_thing": "Stocks are rallying on AI relief even though the [[10-year yield]] sits near 5% and global central banks keep hiking, so the rally depends on AI earnings staying strong enough to outrun higher borrowing costs. If AI optimism cracks again, rates offer very little cushion.",
+  "cross_asset": {
+    "stocks": "The Nasdaq led with a 1.92% gain, the S&P 500 rose 1.46% and the Dow rose 1.23%, so the AI-heavy parts of the market did the most work. The Dow and Nasdaq are back in positive territory for 2026, which matters because earlier this month the December selloff had erased their gains. The [[VIX]], which measures how much investors pay for protection against swings, dropped 14.67% to 17.39, a sign that fear is fading, though some commentators warn not to trust a rally this sharp.",
+    "rates": "The [[10-year yield]] edged up 1 [[basis point]] to 4.98%, which is a tiny move, and the 2-year sits near 4.81%, so the gap between them is under 20 basis points. A yield is like the interest rate on a loan to the government, and when it sits near 5% it pulls up mortgage rates and the cost of business loans. Yields are high because the Fed, the ECB and the Bank of Japan have all tightened, and traders have been moving money out of bonds and into stocks.",
+    "fx": "The [[dollar index]] rose 0.35% to 106.42 and is on track for an eighth straight weekly gain, because the Fed's higher rate range of 4% to 4.25% still beats what most other currencies pay. USD/JPY slipped 0.21% to 161.81, so the yen gained a little, but the Bank of Japan's rate hike did not give it a real lift. The euro looks vulnerable to more weakness against the dollar next year according to Danske Bank, and the Canadian dollar rose on better retail sales but is still headed for a weekly loss.",
+    "commodities": "WTI crude fell 0.66% to $80.97 on the day but is set for a weekly gain, because attacks on tankers in the Middle East keep reminding traders that supply could be cut. Energy stocks rose about 2%, which shows investors still expect oil to stay firm. Gold dropped 1.77% to 3668.5 and is heading for a second weekly slide, because gold pays no interest and higher rates make it costlier to hold."
+  },
+  "storylines": [
+    {
+      "name": "AI trade jitters",
+      "status": "developing",
+      "backstory": "A few AI-linked giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market. Worries about [[neocloud]] firms that rent out computing power with borrowed money pushed chip stocks lower, and headlines put the December wipeout at about $4 trillion. This week Nvidia jumped nearly 12% after a report on its cloud business model, which started the bounce.",
+      "today": "Commerce blacklisted Megaspeed Indonesia and dozens more entities after Lutnick's Senate hearing, which answers criticism that Nvidia's advanced chips were diverted to China, and prediction market odds of Lutnick leaving fell after President Trump said he defended himself well. Micron then reassured investors by predicting that its revenue will almost triple from a year earlier in the current quarter, though skepticism remains about how long the buildout can last. The Fed is watching too, because Bowman said she is looking at whether the strong pace of investment in what she calls super intelligence can be sustained, and one headline says the Fed's warnings about AI inflation are getting louder. The result was a third day of gains, with the Dow and Nasdaq back above where they started 2026.",
+      "market_link": "Because a handful of AI names carry so much weight in the index, good news from Micron or a calmer Washington lifts the whole [[S&P 500]], which then pushes the [[VIX]] lower because investors need less insurance. The catch is that AI spending also raises demand for chips, power and workers, which can feed inflation, so strong AI news can keep the Fed hawkish, which pushes yields up and eventually puts pressure on those same stocks.",
+      "next_chapter": "The promised indictment of former Megaspeed executive Alice Huang, any new export-control actions, and whether the year-end Santa rally holds as yields stay near 5%.",
+      "note": [
+        "The big idea is that stocks bounced hard on AI relief, but the bounce comes after a roughly $4 trillion December hit, so it is a recovery and not yet proof the worry is gone.",
+        "The why is that a few AI giants carry so much of the index that one good Micron report or one calmer Senate hearing can move the whole market.",
+        "The so-what is that AI is both the engine of the rally and a possible source of inflation, so the Fed's growing attention to it is a risk to watch.",
+        "Interview line: the market is trading AI as a single bet, so any news about demand, borrowing or export controls moves everything at once."
+      ],
+      "headlines": [
+        {
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        },
+        {
+          "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        },
+        {
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+        },
+        {
+          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+        },
+        {
+          "title": "The stock market just staged a monster rally. Don't believe the hype.",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+        },
+        {
+          "title": "Markets close out a roller-coaster week as chip stocks rebound",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html"
+        },
+        {
+          "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html"
+        },
+        {
+          "title": "The Market Keeps Rebounding Led by the Cybersecurity Sector. Stocks Climbed For a Third Straight Session.",
+          "source": "Yahoo (stocks)",
+          "url": "https://www.ibtimes.com/stocks-rise-cybersecurity-nike-disney-micron-3811092"
+        },
+        {
+          "title": "Best 3-Day Stretch in a Year Sets Up Market for Santa Rally",
+          "source": "Yahoo (stocks)",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/best-3-day-stretch-in-a-year-sets-up-market-for-santa-rally-94BdFlmNDfmkJnDA9osv?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html"
+        },
+        {
+          "title": "The Fed's warnings about AI inflation are getting louder",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/economy/article/the-feds-warnings-about-ai-inflation-are-getting-louder-110000813.html"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+          "source": "Fed speeches",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+        },
+        {
+          "title": "Monetary policy in the age of AI and supply shocks",
+          "source": "BIS central bank speeches",
+          "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Central banks vs energy inflation",
+      "status": "developing",
+      "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, and the Bank of England had already hiked to 4%. Forecasters expected 2.9% inflation for 2026 and are now looking at about 3.5%.",
+      "today": "The ECB raised its three key rates by 25 basis points, taking its deposit rate to 2.75% from December 23, and its staff now see inflation averaging 3.1% in both 2026 and 2027 and not returning to 2% until 2029. The Bank of England surprised markets by holding at 4%, and Catherine Mann said she dissented because she wanted an overall 50 basis point increase. The ECB's wage tracker pointed to negotiated pay growth of 2.7% in 2027, up from 2.3% in 2026, which tells you wages are not cooling much. Bowman said inflation is more persistent than she expected and shows signs of broadening, even though wage growth is modest, and a headline says the Fed is rethinking its dot plot.",
+      "market_link": "Higher energy costs raise inflation, which pushes central banks to lift [[policy rates]], so government bond yields rise and borrowing costs go up for homebuyers and companies. Higher rates in the US also make the dollar more attractive, which is why the dollar is heading for an eighth weekly gain, and they make gold less appealing because it pays nothing. The wage numbers matter because wages are the link between a one-time energy shock and lasting inflation.",
+      "next_chapter": "The ECB's new rate taking effect on December 23, whether the Bank of England's hold proves to be a pause or a mistake, and whether energy prices fall enough to ease the pressure Bowman is watching.",
+      "note": [
+        "The big idea is that the world's major central banks are tightening almost everywhere because energy inflation is proving stickier than they hoped.",
+        "The why is that the longer prices stay high, the more likely workers ask for raises and companies raise prices, which turns a one-time shock into a lasting one.",
+        "The Bank of England is the outlier, since it held at 4% while the Fed and ECB hiked, and one of its own members argued for a double-size increase.",
+        "Interview line: the question for every central bank right now is whether energy inflation fades by itself or spreads into wages, and so far the data say it is spreading."
+      ],
+      "headlines": [
+        {
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+        },
+        {
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        },
+        {
+          "title": "Bowman, Opening Remarks",
+          "source": "Fed speeches",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
+        },
+        {
+          "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+          "source": "Fed speeches",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+        },
+        {
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+        },
+        {
+          "title": "ECB wage tracker at 2.7% in 2027",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        },
+        {
+          "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement (with Q&A)",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+        },
+        {
+          "title": "Monetary policy decisions",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        },
+        {
+          "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+          "source": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
+        },
+        {
+          "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+          "source": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        },
+        {
+          "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+          "source": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
+        },
+        {
+          "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
+          "source": "Yahoo (dollar)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-ecb-boe-boj-decisions-212009271.html"
+        },
+        {
+          "title": "The Fed's warnings about AI inflation are getting louder",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/economy/article/the-feds-warnings-about-ai-inflation-are-getting-louder-110000813.html"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+          "source": "Fed speeches",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+        },
+        {
+          "title": "Professional Forecasters\u2019 Past Performance and the Outlook for 2027",
+          "source": "St. Louis Fed On the Economy",
+          "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/professional-forecasters-past-performance-outlook-2027"
+        },
+        {
+          "title": "ECB wage tracker at 2.7% in 2027",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        },
+        {
+          "title": "Five reasons for 50 \u2212 speech by Catherine L. Mann",
+          "source": "Bank of England speeches",
+          "url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Yen defense",
+      "status": "developing",
+      "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen, and that gap is the engine behind the weak currency. Japan's import bill for crude oil in yen terms has also hit a record.",
+      "today": "The Bank of Japan raised rates to a 31-year high and signaled more hikes could come, but the yen barely benefited, with USD/JPY slipping only 0.21% to 161.81. Headline inflation rose to 2.5% from 2.3% while the core-core measure that strips out fresh food and energy held at 2.2%, which suggests the underlying pressure is not extreme. One analyst said Governor Ueda failed to out-hawk the Fed, and Evercore's Krishna Guha said it will be very challenging for the BOJ to spark a yen rally and that back-to-back hikes are unlikely. Japan's November exports also grew only 11.5%, the slowest since February.",
+      "market_link": "The yen is weak because the rate gap to the Fed is still huge, so a small Japanese hike does not change the math for traders who borrow in yen to buy dollars. A weak yen makes imported oil and food cost more in Japan, which keeps inflation up and pushes Tokyo toward more hikes or more currency intervention. If Japan steps in again, a sudden yen jump can force traders to close those yen-funded positions, which can shake other markets.",
+      "next_chapter": "Whether Japan signals a second hike soon, whether USD/JPY approaches the levels that triggered joint action with the US in July, and whether the Fed's path changes the rate gap.",
+      "note": [
+        "The big idea is that Japan raised rates to its highest in 31 years and the yen still barely moved.",
+        "The why is that the Fed's 4% to 4.25% range is far above Japan's rate, and a small hike does not close a gap that big.",
+        "The so-what is that pressure on Japan to intervene in the currency market grows as USD/JPY drifts near 162.",
+        "Interview line: the yen won't turn until the rate gap narrows, and today showed that one quarter-point hike from Tokyo is not enough."
+      ],
+      "headlines": [
+        {
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        },
+        {
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+        },
+        {
+          "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/yen-holds-ground-boj-delivers-034403392.html"
+        },
+        {
+          "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html"
+        },
+        {
+          "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore's Guha Says",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/video/boj-unlikely-deliver-back-back-134352174.html"
+        },
+        {
+          "title": "Bank of Japan Rate Hike and a Hawkish Outlook Fail to Give Yen a Big Boost",
+          "source": "Yahoo (yen)",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/bank-of-japan-rate-hike-and-a-hawkish-outlook-fail-to-give-yen-a-big-boost-f9UJq6kMwlyw16JnOenU?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Yen Stuck as Ueda Fails to Out-Hawk Fed: Analysis",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/video/yen-stuck-ueda-fails-hawk-091744999.html"
+        },
+        {
+          "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Iran war and oil",
+      "status": "developing",
+      "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope that the war ends. Oil hit a four-month low earlier this week before it rebounded.",
+      "today": "Oil was steady, with WTI down 0.66% to $80.97, but it is set for a weekly gain after escalating attacks by Iran on tankers in the Middle East. Energy stocks rose about 2% late in the day, and US drilling rigs increased in the latest count, which adds some supply response. Iran's own economy shrank 10.8% in the first half of its year as the war and a US naval blockade choked off oil production and exports.",
+      "market_link": "Attacks on tankers raise the risk that oil won't reach buyers, so traders pay more for crude, which lifts gasoline and shipping costs. Higher energy costs push up inflation, which keeps central banks hawkish and bond yields high. More US drilling works the other way, since extra supply can cap prices over time.",
+      "next_chapter": "More tanker attacks or a ceasefire, whether the turning point in supply that Goldman Sachs mentioned arrives, and the next weekly rig count.",
+      "note": [
+        "The big idea is that oil is range-bound around $80 because fear of lost supply and hope for peace keep canceling each other out.",
+        "The why is that tanker attacks threaten delivery even when production is intact, so every incident adds a risk premium to the price.",
+        "The so-what is that oil is the starting point of the inflation chain that is pushing the Fed, ECB and Bank of Japan to hike.",
+        "Interview line: oil is the first domino, because if it falls, inflation cools and rate hikes get harder to justify."
+      ],
+      "headlines": [
+        {
+          "title": "Iran's economy shrinks 10.8% in first half as war and blockade cut oil exports",
+          "source": "Yahoo (oil)",
+          "url": "http://www.intellinews.com/irans-economy-shrinks-10-8-in-first-half-as-war-and-blockade-cut-oil-exports/"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Higher Late Afternoon",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-210154951.html"
+        },
+        {
+          "title": "Oil set for weekly gain on Middle East tanker attacks",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+        },
+        {
+          "title": "BC-OILS",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200018139.html"
+        },
+        {
+          "title": "U.S. Oil Drilling Continues to Increase",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/energy/articles/u-oil-drilling-continues-increase-190000289.html"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Higher Friday Afternoon",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-friday-185235342.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    }
+  ],
+  "stories": [
+    {
+      "tag": "AI trade -> stocks",
+      "title": "Tech leads a three-day rally that not everyone trusts",
+      "what": "The [[S&P 500]] rose 1.46% and the Nasdaq rose 1.92%, finishing the best three-day stretch for both in more than a year. Software heavyweights, chip stocks and cybersecurity led, and the Dow and Nasdaq are back in the green for 2026.",
+      "why": "These indexes lean heavily on AI-linked giants, so renewed confidence in AI spending lifts everyone's retirement accounts at once. Some commentators warn that a sharp rally right after a big drop can fade quickly, especially with yields near 5%.",
+      "watch": "Whether Micron-style reassurance continues and whether the Santa rally into year end survives high yields."
+    },
+    {
+      "tag": "Rate hikes -> dollar",
+      "title": "Central banks tighten almost everywhere and the dollar still wins",
+      "what": "The Fed, ECB and Bank of Japan all tightened, yet the [[dollar index]] rose 0.35% to 106.42 and is set for an eighth straight weekly gain. The Bank of England was the one that held, at 4%.",
+      "why": "A currency rises when it offers a better return than others, and the Fed's rate is still far above those of Japan and Europe. A strong dollar makes imports cheaper for Americans but squeezes countries that borrow in dollars and raises the cost of oil for importers.",
+      "watch": "Whether the dollar can keep climbing now that it has passed the 106 level an analyst flagged earlier."
+    },
+    {
+      "tag": "BOJ -> yen",
+      "title": "Japan hikes to a 31-year high and the yen barely reacts",
+      "what": "The Bank of Japan raised rates and hinted at more, but USD/JPY only fell 0.21% to 161.81. Evercore's Krishna Guha said back-to-back hikes are unlikely.",
+      "why": "Japan's rate is still far below the Fed's range, so holding dollars still pays more and the yen stays weak. That keeps Japan's import costs high and the pressure to intervene alive.",
+      "watch": "Whether USD/JPY pushes toward levels that previously triggered coordinated action with the US."
+    },
+    {
+      "tag": "Rates -> gold",
+      "title": "Gold slides as higher rates bite",
+      "what": "Gold fell 1.77% to 3668.5 and is set for a second weekly decline, while the metal is on track for its worst year since 2013.",
+      "why": "Gold pays no interest, so when safe bonds yield near 5% and the dollar is rising, holding gold costs more in missed income. Even so, physical demand for bars stays strong from buyers in Texas, China and wealthy private clients, which shows people still use it as a long-term hedge.",
+      "watch": "Whether the dollar's streak ends, since a weaker dollar would give gold room to recover."
+    },
+    {
+      "tag": "Chips -> policy",
+      "title": "Commerce blacklists Megaspeed Indonesia after the Lutnick hearing",
+      "what": "The Commerce Department added Megaspeed Indonesia and dozens more entities to its blacklist after Lutnick's Senate hearing, following criticism over advanced Nvidia chips reaching China. Odds of Lutnick leaving his job fell, and Trump said he defended himself well.",
+      "why": "Chip export rules decide which customers can buy Nvidia's most advanced products, so they affect AI company revenue and the whole index. A tougher crackdown hurts sales but also removes uncertainty.",
+      "watch": "The indictment Lutnick said is coming very soon for former Megaspeed executive Alice Huang."
+    }
+  ],
+  "under_the_radar": [
+    {
+      "title": "A run on the rainmaker",
+      "what": "MarketWatch says one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker, after Perella Weinberg's stock plunged. A rainmaker is the star banker who brings in clients and deals, and the headline suggests firms can suffer quickly when these people leave or lose confidence. The details behind the plunge are not given.",
+      "chain": "Advisory firms depend on a few people to win deals, so if a star leaves or investors fear they might, the firm's stock can fall fast because its future revenue is tied to that person. If clients follow the banker, deal fees shift to rivals, and if several firms suffer this at once it can tell us something about how healthy the market for mergers and stock offerings really is.",
+      "watch": "More stock drops at advisory firms or news of senior bankers moving between firms.",
+      "note": [
+        "The big idea is that on Wall Street, a firm's value often walks out the door at night, since clients follow people more than brands.",
+        "The why is that advisory firms have few assets besides relationships, so a rainmaker's exit can cut future revenue immediately.",
+        "The so-what is that for anyone heading into sales and trading, the same logic applies, since your clients are your career.",
+        "Interview line: in advisory businesses the people are the balance sheet, which is why a rainmaker leaving can hit the stock like a bank run."
+      ]
+    },
+    {
+      "title": "The Fed is rethinking the dot plot",
+      "what": "CNBC reports that the Fed is considering how it signals future interest rates, and that its famous dot plot faces an uncertain future. The dot plot is a chart where each official marks where they think rates will be, and the Fed has just raised rates while forecasters missed badly this year.",
+      "chain": "Traders use the dot plot to guess the path of rates, so if it is changed or dropped, they lose a major guide and must rely more on speeches and data. With less guidance, rate expectations can swing more after each data release, which would make Treasury yields and the dollar more volatile.",
+      "watch": "Any Fed official saying what could replace the dot plot, or any change announced for the next meeting.",
+      "note": [
+        "The big idea is that the Fed is questioning one of its main tools for telling markets where rates are headed.",
+        "The why is that forecasters including the Fed missed in 2026, with inflation near 3.5% against 2.9% expected, so the dots looked less reliable.",
+        "The so-what is that fewer clear signals means more reaction to each speech and report, which can raise volatility in bonds.",
+        "Interview line: if the dot plot goes away, the market has to guess more, and guessing is what drives volatility."
+      ]
+    },
+    {
+      "title": "Fed wants to index its bank rules to the economy",
+      "what": "The Fed proposed updating more than 20 fixed-dollar thresholds in its bank rules and adjusting them automatically every five years. Vice Chair Bowman said small and regional banks have become subject to requirements designed for larger banks, and in Little Rock she talked up lighter, risk-based rules for community banks.",
+      "chain": "When thresholds stay fixed while the economy grows, more banks get pulled into stricter rules over time, which costs them money and can limit lending. If the thresholds are raised, smaller banks face less red tape, which could free up lending to local businesses and mortgages. More lending can support growth, though it also adds fuel when the Fed is trying to cool inflation.",
+      "watch": "The public comment period, which lasts 60 days after the proposal is published in the Federal Register, and any pushback.",
+      "note": [
+        "The big idea is that the Fed wants its bank rules to scale with the size of the economy instead of staying frozen at old dollar amounts.",
+        "The why is that a rule written for big banks years ago now catches smaller banks as the economy and assets have grown.",
+        "The so-what is that lighter rules for regional banks could ease credit, which is a small tailwind for growth at a time the Fed is trying to slow inflation.",
+        "Interview line: regulation is quietly becoming looser at the same time monetary policy is tightening, and those two forces can work against each other."
+      ]
+    }
+  ],
+  "deep_dive": [
+    {
+      "why_now": "Bowman spoke days after the Fed's 12-0 hike, and she is one of the voices explaining why inflation worries are spreading even as the Fed has already raised rates.",
+      "key_points": [
+        "Bowman supported last week's quarter-point hike to 4% to 4.25% and said inflation is more persistent than she expected and has recently shown signs of broadening.",
+        "She said labor costs are not what is driving inflation, because wage growth has slowed to a modest pace, at or even below what strong productivity would justify.",
+        "She thinks the 4.0% unemployment rate overstates the health of the job market, since the job-finding rate is very low and long-term unemployment has risen.",
+        "She is watching two things, whether recent energy price declines continue and whether the strong pace of investment tied to super intelligence can last.",
+        "She noted that the recent rise in mortgage rates is dragging down home construction and sales even further."
+      ],
+      "market_angle": "Her message supports higher short-term yields and a firmer dollar if inflation keeps broadening, but it is mildly bearish for housing and rate-sensitive stocks. If energy prices keep falling and she sees inflation easing, front-end yields could drift down.",
+      "trade_idea": "A desk might consider paying fixed in short-dated rates or selling 2-year Treasuries, betting the Fed has to keep hiking while inflation is broadening. The main risk is that energy prices fall further and inflation cools, which would take the next hike off the table and send those yields lower.",
+      "note": [
+        "The big idea is that a Fed official says inflation is spreading, but not through wages, which is unusual.",
+        "The why is that she points to energy and AI-linked investment as the drivers, so those are the things to watch.",
+        "The so-what is that if wages are not the problem, the Fed might hike less than if workers were demanding big raises.",
+        "Interview line: Bowman's view is that this inflation is coming from energy and investment, not from wages, so the path of oil matters as much as the jobs report."
+      ],
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "source": "Fed speeches",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
+      "why_now": "The ECB hiked a day earlier and cited the persistence of the energy shock, so this wage data tells us whether pay growth could keep inflation up.",
+      "key_points": [
+        "The ECB's headline wage tracker shows negotiated wage growth of 2.7% in 2027, up from 2.3% in 2026.",
+        "The jump is mostly a base effect, because one-off payments in 2024 made 2026's growth look lower and that effect fades in 2027.",
+        "The tracker with unsmoothed one-off payments is 2.7% in 2027, unchanged from 2026, which suggests a broadly stable pay outlook.",
+        "Only 30.6% of employees are covered for 2027, so the picture will change as more agreements are signed.",
+        "The ECB's staff projections put growth in compensation per employee at 3.4% in 2026 and 3.7% in 2027."
+      ],
+      "market_angle": "Steady wage growth around 2.7% to 3.7% keeps the ECB cautious about cutting, which supports higher euro-area yields. It also gives the euro some support, though Danske Bank still expects it to stay weak against the dollar in 2027.",
+      "trade_idea": "A desk might consider selling short-dated euro government bonds, betting the ECB stays firm because inflation isn't back to 2% until 2029. The main risk is that energy prices drop, which would let the ECB pause and send those yields lower.",
+      "note": [
+        "The big idea is that euro-area pay growth is not cooling much, which gives the ECB a reason to stay tight.",
+        "The why is that part of the rise from 2.3% to 2.7% is a statistical base effect, not a new wage push, so it should be read with care.",
+        "The so-what is that only 30.6% of 2027 pay deals are known, so the number can still change as more agreements arrive.",
+        "Interview line: the ECB wage tracker looks forward at signed pay deals, so it is an early read on whether inflation will spread through wages."
+      ],
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "Coming days",
+      "event": "Indictment of former Megaspeed executive Alice Huang, which Lutnick said is coming very soon",
+      "why": "It would show how aggressively the US is going after chip diversion to China, which affects Nvidia and the broader AI trade."
+    },
+    {
+      "when": "December 21",
+      "event": "Binance's first USDC-settled contracts for gold, silver, SanDisk and a chip-stock ETF go live",
+      "why": "It shows how quickly trading in traditional assets is moving onto crypto platforms that run around the clock."
+    },
+    {
+      "when": "December 23",
+      "event": "The ECB's higher deposit rate of 2.75% takes effect",
+      "why": "It marks the start of tighter euro borrowing costs and tests whether the euro can stop falling against the dollar."
+    },
+    {
+      "when": "Next week",
+      "event": "Whether the year-end Santa rally continues after the best three-day run in over a year",
+      "why": "Strong gains with yields near 5% only last if AI optimism holds, so any slip would show how fragile the rally is."
+    },
+    {
+      "when": "Ongoing",
+      "event": "Attacks on tankers in the Middle East and any further comment from Goldman Sachs on a turning point in supply",
+      "why": "Oil is the starting point for the inflation story that is driving every central bank."
+    }
+  ],
+  "terms": [
+    {
+      "term": "VIX",
+      "def": "A gauge of how much investors expect the stock market to swing, a bit like the price of insurance on your house going up when a storm approaches."
+    },
+    {
+      "term": "Dot plot",
+      "def": "A chart where each Fed official marks where they think interest rates will be, like a group of weather forecasters each pinning their guess on a map."
+    },
+    {
+      "term": "Yield curve",
+      "def": "A line showing what the government pays to borrow for different lengths of time, so a flat curve means short and long loans cost nearly the same."
+    },
+    {
+      "term": "Carry trade",
+      "def": "Borrowing in a currency with low interest like the yen to invest in one that pays more like the dollar, which is like borrowing at a cheap rate to put money in a higher-paying savings account."
+    },
+    {
+      "term": "Base effect",
+      "def": "When a number looks different only because of what happened a year earlier, like a runner seeming slow after an unusually fast lap the lap before."
+    },
+    {
+      "term": "Dollar index",
+      "def": "A score of how the US dollar is doing against a basket of other major currencies, like a team's ranking against its rivals."
+    }
+  ],
+  "cross_asset_notes": [
+    "The big idea of the day is that stocks rallied on AI relief while rates, the dollar and the cost of money stayed high, so the market is betting growth in AI can outrun tighter policy.",
+    "The S&P 500 gained 1.46% and the VIX fell 14.67% to 17.39, which shows investors are paying much less for protection, but the 10-year yield at 4.98% means the rally has little room for error.",
+    "The Fed, ECB and Bank of Japan all raised rates and the Bank of England held, yet the dollar index still rose 0.35% to 106.42 and is on track for an eighth straight weekly gain, because the US still pays more than most.",
+    "Gold fell 1.77% and the yen barely moved after the Bank of Japan's hike, which both show that rate gaps and high yields are the dominant force across markets right now.",
+    "Interview line: today was risk-on in stocks and risk-off in everything that competes with the dollar, and the common thread is that interest rates around 5% are setting the price of everything else."
+  ],
+  "take": "Stocks bounced on AI relief while the 10-year Treasury yield sits at 4.98% and central banks around the world keep hiking. If you had to call the direction of the 10-year yield over the next month, would you bet it moves higher or lower, and what would prove you wrong?",
+  "glossary": {
+    "10-year yield": {
+      "def": "The interest rate the US government pays to borrow money for ten years. It acts as a benchmark for many other loans, including mortgages.",
+      "analogy": "It's like the interest rate on a ten-year loan you give to the government.",
+      "today": "The 10-year yield edged up 1 basis point to 4.98%, so borrowing costs stayed close to 5% even while stocks rallied."
+    },
+    "S&P 500": {
+      "def": "An index that tracks the stock prices of 500 of the biggest US companies, weighted by size. It's the most common scoreboard for how the US stock market is doing.",
+      "analogy": "It's like a class average grade, except the biggest students count the most.",
+      "today": "The S&P 500 rose 1.46% to 7301.33, helped by AI-linked giants bouncing back for a third straight day."
+    },
+    "VIX": {
+      "def": "A gauge of how much investors expect the stock market to swing over the next month. It rises when people rush to buy protection against drops and falls when they feel calmer.",
+      "analogy": "It's like the price of home insurance going up when a storm is on the way.",
+      "today": "The VIX fell 14.67% to 17.39, which shows investors were paying a lot less for protection after three up days."
+    },
+    "basis point": {
+      "def": "One hundredth of one percentage point, used to describe small changes in interest rates. So 25 basis points equals 0.25%.",
+      "analogy": "It's like measuring a short walk in single steps instead of miles.",
+      "today": "The 10-year yield rose 1 basis point, a tiny move, while the ECB raised its three key rates by 25 basis points."
+    },
+    "dollar index": {
+      "def": "A score of how the US dollar is doing against a basket of other major currencies, such as the euro, yen and pound. A higher number means the dollar is stronger.",
+      "analogy": "It's like a team's ranking against its main rivals.",
+      "today": "The dollar index rose 0.35% to 106.42 and is set for an eighth straight weekly gain, even though other central banks raised rates."
+    },
+    "neocloud": {
+      "def": "A newer company that rents out AI computing power to others, often by borrowing a lot of money to buy the chips. If its customers slow down, it can struggle to pay back the debt.",
+      "analogy": "It's like someone who takes out a big loan to buy many taxis, and then needs the passengers to keep showing up.",
+      "today": "Worries about neocloud firms started the AI selloff, and today's rebound after Micron's reassurance eased some of that fear."
+    },
+    "policy rates": {
+      "def": "The main interest rates that central banks set to guide borrowing costs across the whole economy. The Fed's target range and the ECB's deposit rate are examples.",
+      "analogy": "They work like the thermostat for the economy, where turning it up cools spending and turning it down warms it.",
+      "today": "The Fed, ECB and Bank of Japan have all raised their policy rates, while the Bank of England held at 4%."
+    }
+  },
+  "market_chains": [
+    {
+      "title": "AI relief",
+      "steps": [
+        {
+          "label": "Micron says demand holds",
+          "explain": "The chipmaker told investors that AI demand is not slowing down.",
+          "detail": "Micron predicted that its revenue would almost triple from a year earlier in the current quarter. Memory chips go into AI computers, so a strong forecast from Micron suggests the AI buildout is still going. Some skepticism remains about how long that can last.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Chip and software stocks bounce",
+          "explain": "Investors who had sold AI-linked stocks came back and bought them.",
+          "detail": "Chip, software and cybersecurity names led the rebound. The Lutnick hearing on chip exports also did not turn into a disaster, which removed another worry. Together that helped these stocks recover part of the December selloff.",
+          "icon": "chip",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "S&P 500 climbs",
+          "explain": "A few AI giants are so large that when they rise, the whole index rises.",
+          "detail": "The [[S&P 500]] gained 1.46% and the Nasdaq gained 1.92%, which made it the best three-day run in more than a year. Because the biggest AI companies carry so much weight, good news for them lifts almost everyone's stock holdings and retirement accounts.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "S&P 500",
+          "value": 7301.33,
+          "change": 1.46,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "VIX drops",
+          "explain": "As stocks calm down, investors pay less for protection against a crash.",
+          "detail": "The [[VIX]] fell 14.67% to 17.39. That tells you investors felt safer, so they didn't need as much insurance. Some commentators still warn that a rally this sharp can fade quickly.",
+          "icon": "chart_down",
+          "direction": "down",
+          "board_label": "VIX",
+          "value": 17.39,
+          "change": -14.67,
+          "unit": "%",
+          "dir": "down"
+        }
+      ],
+      "links": [
+        "so",
+        "which means",
+        "and then"
+      ]
+    },
+    {
+      "title": "Rates",
+      "steps": [
+        {
+          "label": "Central banks keep hiking",
+          "explain": "The Fed, ECB and Bank of Japan all raised rates because inflation is stubborn.",
+          "detail": "The Fed's range is now 4% to 4.25%, the ECB's deposit rate goes to 2.75% on December 23, and the Bank of Japan went to a 31-year high. Energy costs from the Iran war have kept inflation higher than forecasters expected, which is why [[policy rates]] keep rising.",
+          "icon": "bank",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "10-year yield stays near 5%",
+          "explain": "When central banks stay tough, the interest rate on government loans stays high.",
+          "detail": "The [[10-year yield]] edged up 1 [[basis point]] to 4.98%, a tiny move. Even so, it's a high level that keeps mortgage rates and business loan costs elevated. It also means safe bonds pay a lot, which makes other assets work harder to compete.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "10Y yield",
+          "value": 4.98,
+          "change": 1,
+          "unit": "bp",
+          "dir": "up"
+        },
+        {
+          "label": "Dollar keeps climbing",
+          "explain": "The US still pays more than most countries, so investors want dollars.",
+          "detail": "The [[dollar index]] rose 0.35% to 106.42 and is on track for an eighth straight weekly gain. The Fed's range still beats what Japan and the euro area pay, so holding dollars earns more. That's also why the Bank of Japan's hike barely helped the yen.",
+          "icon": "dollar",
+          "direction": "up",
+          "board_label": "Dollar index",
+          "value": 106.42,
+          "change": 0.35,
+          "unit": "%",
+          "dir": "up"
+        },
+        {
+          "label": "Gold slides",
+          "explain": "Gold pays no interest, so it looks worse when rates and the dollar are high.",
+          "detail": "Gold fell 1.77% to 3668.5 and is set for a second weekly decline. Holding a bar means giving up the income you could earn from a bond yielding nearly 5%. The metal is on track for its worst year since 2013, though demand for physical bars stays strong.",
+          "icon": "gold",
+          "direction": "down",
+          "board_label": "Gold",
+          "value": 3668.5,
+          "change": -1.77,
+          "unit": "%",
+          "dir": "down"
+        }
+      ],
+      "links": [
+        "which keeps",
+        "and that lifts",
+        "so"
+      ]
+    },
+    {
+      "title": "Oil",
+      "steps": [
+        {
+          "label": "Tanker attacks escalate",
+          "explain": "Iran's attacks on tankers in the Middle East threaten oil deliveries.",
+          "detail": "The Iran war began early in 2026 and cut global supply sharply in March. Prices stayed below record highs because stored oil filled the gap, but new tanker attacks remind traders that supply could be cut again. Iran's own economy also shrank 10.8% in the first half of its year because of the war and a US naval blockade.",
+          "icon": "globe",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Oil holds near $81",
+          "explain": "Fear of lost supply keeps oil firm even though it dipped today.",
+          "detail": "WTI slipped 0.66% to $80.97 on the day but is set for a weekly gain. Energy stocks rose about 2%, which suggests investors still expect oil to stay firm. More US drilling rigs can add supply over time, which would cap prices.",
+          "icon": "oil",
+          "direction": null,
+          "board_label": "WTI crude",
+          "value": 80.97,
+          "change": -0.66,
+          "unit": "%",
+          "dir": "down"
+        },
+        {
+          "label": "Inflation worries linger",
+          "explain": "Pricey oil raises gasoline and shipping costs, which feed into everyday prices.",
+          "detail": "Forecasters expected 2.9% US inflation for 2026 and are now looking at about 3.5%. Higher energy costs are a big reason. Central bankers like Bowman say inflation is more persistent than expected and has shown signs of broadening.",
+          "icon": "inflation",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Central banks stay hawkish",
+          "explain": "Officials keep raising or holding rates high so inflation does not spread into wages.",
+          "detail": "The ECB said the energy shock has proven more persistent than expected, and its staff don't see inflation back at 2% until 2029. At the Bank of England, Catherine Mann wanted an overall 50 basis point increase. If oil fell for a while, these officials would have an easier time justifying a pause.",
+          "icon": "bank",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Yields stay high",
+          "explain": "Higher expected rates keep the cost of government borrowing elevated.",
+          "detail": "The 10-year yield stayed at 4.98%. That keeps mortgage rates high, which Bowman said is dragging down home construction and sales. It's why oil is called the first domino in the inflation chain.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "10Y yield",
+          "value": 4.98,
+          "change": 1,
+          "unit": "bp",
+          "dir": "up"
+        }
+      ],
+      "links": [
+        "so",
+        "which feeds",
+        "and that makes",
+        "so"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "stocks",
+      "q": "The Nasdaq rose 1.92% while the Dow rose 1.23%. What best explains the gap?",
+      "options": [
+        "AI-linked chip and software stocks led the rebound after Micron's reassurance",
+        "Falling Treasury yields made growth stocks cheaper to value than other stocks",
+        "The Bank of Japan's hike pulled yen-funded money into US tech shares",
+        "Lower oil prices cut costs for tech firms more than for industrial firms"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The AI-heavy parts of the market did the most work after Micron said demand isn't slowing. The 10-year yield actually rose 1 basis point, so falling yields can't be the reason."
+    },
+    {
+      "type": "mc",
+      "topic": "terms",
+      "q": "The VIX fell 14.67% to 17.39 on the third straight up day. What does that drop most directly show?",
+      "options": [
+        "Investors are paying less for protection against big market swings",
+        "Investors expect the 10-year yield to drop back below 4.5% soon",
+        "Investors think the Fed will stop raising rates at its next meeting",
+        "Investors are buying more downside insurance on AI-linked stocks"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The VIX is the price of protection against swings, so a falling VIX means fear is fading. It says nothing directly about where yields or the Fed are headed."
+    },
+    {
+      "type": "tf",
+      "topic": "fx",
+      "q": "The Bank of Japan's hike to a 31-year high lifted the yen strongly, with USD/JPY falling more than 1% to 161.81.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "USD/JPY slipped only 0.21%. Japan's rate is still far below the Fed's range, so one quarter-point hike did not change the math for traders."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "Evercore's Krishna Guha said back-to-back Bank of Japan hikes are unlikely. If traders take that to heart, what would USD/JPY most probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "If fewer Japanese hikes are expected, the rate gap to the Fed stays wide, so traders keep selling yen. That pushes USD/JPY higher, which means a weaker yen."
+    },
+    {
+      "type": "updown",
+      "topic": "rates",
+      "q": "Suppose the Fed scraps its dot plot and traders lose a guide to future rates. How would day-to-day swings in Treasury yields probably change?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "With fewer clear signals, traders lean more on each speech and data release, so rate expectations can jump around more after each one. That means bigger yield swings."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "The ECB's deposit rate rises to 2.75% on December 23, and Danske Bank expects a weak euro in 2027. Most probably, what happens to the euro against the dollar?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The obvious guess is up because a hike usually helps a currency. But the Fed's 4% to 4.25% range still pays far more than the ECB, so the dollar keeps its edge."
+    },
+    {
+      "type": "order",
+      "topic": "map",
+      "q": "Put today's AI rally in cause-to-effect order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "Micron says AI demand is not slowing",
+        "Chip and software stocks rebound",
+        "The S&P 500 rises 1.46%",
+        "The VIX falls 14.67% as protection gets cheaper"
+      ],
+      "explain": "Reassuring news lifted the AI names first, and because they are so large, the index rose. Calmer stocks then meant investors paid less for protection."
+    },
+    {
+      "type": "order",
+      "topic": "central_banks",
+      "q": "Put the energy inflation storyline in cause-to-effect order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "The Iran war cuts oil supply",
+        "Energy costs push headline inflation up",
+        "Central banks worry it leaks into wages and services",
+        "The Fed, ECB and Bank of Japan raise rates"
+      ],
+      "explain": "Oil is the first domino. Higher energy costs lift inflation, and central banks hike because they fear a one-time shock could become lasting."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "The ECB wage tracker's rise from 2.3% in 2026 to 2.7% in 2027 mostly reflects workers winning much bigger new raises.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The jump is mostly a base effect, because one-off payments in 2024 made 2026's growth look low and that fades in 2027. Only 30.6% of 2027 pay deals are known so far."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "Catherine Mann dissented at the Bank of England's December meeting because she wanted an overall 50 basis point increase while the majority held at 4%.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "The Bank of England surprised markets by holding at 4%, and Mann voted for a larger hike to lean against second-round effects from the energy shock."
+    },
+    {
+      "type": "tf",
+      "topic": "commodities",
+      "q": "WTI crude slipped 0.66% to $80.97 on the day but is still set for a weekly gain because of tanker attacks in the Middle East.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Oil dipped today but rose over the week as attacks on tankers revived fears that supply could be cut."
+    },
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "The 10-year yield edged up 1 basis point to 4.98% even as stocks jumped. What best explains why bonds didn't rally?",
+      "options": [
+        "The Bank of England's hold convinced traders the Fed would stop hiking",
+        "Hikes from the Fed, ECB and Bank of Japan kept borrowing costs elevated",
+        "Weak Japanese exports made foreign investors dump their US Treasuries",
+        "Investors sold bonds to pay for oil, which rose sharply on the day"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Tightening by major central banks keeps yields high. Oil actually fell 0.66% today, and the Bank of England's hold did not change the Fed's path."
+    },
+    {
+      "type": "mc",
+      "topic": "fx",
+      "q": "The dollar index rose 0.35% to 106.42, heading for an eighth straight weekly gain even as the ECB and Bank of Japan hiked. What is the best explanation?",
+      "options": [
+        "Investors bought dollars after the midterm results shifted tariff expectations",
+        "The Fed's 4% to 4.25% range still pays more than most rivals offer",
+        "Treasury Secretary Bessent's reserve currency remarks drew buyers into dollars",
+        "A falling gold price pushed safe-haven money out of metals into dollars"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Currencies tend to rise when they offer better returns, and the US rate is still above those of Japan and the euro area. Headlines credited hawkish Fed bets for the dollar's rally, not the election."
+    },
+    {
+      "type": "mc",
+      "topic": "commodities",
+      "q": "Gold fell 1.77% to 3668.5 even though buyers of physical bars stay active. What best explains today's drop?",
+      "options": [
+        "Gold pays no interest, so yields near 5% and a firm dollar weigh on it",
+        "Cheaper oil cooled inflation worries, so fewer buyers wanted it as a hedge",
+        "The stock rally led central banks to sell gold out of their reserves",
+        "Lutnick's hearing raised export-ban fears that spilled over into metals"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Gold earns nothing, so when safe bonds yield nearly 5% and the dollar is rising, it costs more to hold. Oil's 0.66% dip was too small to explain a 1.77% drop in gold."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Commerce blacklisted Megaspeed Indonesia and dozens of other entities. Why does a chip export rule matter for the whole S&P 500?",
+      "options": [
+        "Export rules set interest rates on loans that AI firms use to buy chips",
+        "Rules decide who can buy Nvidia's top chips, so they shape AI revenue",
+        "Rules force Nvidia to move production, which weakens the dollar index",
+        "Blacklists lower oil prices, which cuts costs across every listed company"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "A few AI companies carry so much weight in the index that anything affecting their sales moves the whole market. Export rules decide which customers can buy the most advanced chips."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Perella Weinberg's stock plunge was tied to a \"run on the rainmaker.\" What does that phrase describe?",
+      "options": [
+        "Investors dumping advisory stocks after a sharp drop in oil prices",
+        "Depositors pulling cash from the firm's bank during a panic",
+        "Clients and revenue following a star banker who leaves or loses trust",
+        "Regulators ordering senior bankers to step back from deal work"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "Advisory firms depend on a few people who win deals, so if a star leaves or investors fear they might, future revenue is at risk and the stock can fall quickly."
+    }
+  ],
+  "reads": [
+    {
+      "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+      "source": "Yahoo (yen)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    },
+    {
+      "title": "The stock market just staged a monster rally. Don't believe the hype.",
+      "source": "Yahoo (stocks)",
+      "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+    }
+  ],
+  "date": "2026-12-18",
+  "board": [
+    {
+      "label": "S&P 500",
+      "value": 7301.33,
+      "change": 1.46,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Dow",
+      "value": 49574.63,
+      "change": 1.23,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Nasdaq",
+      "value": 24888.18,
+      "change": 1.92,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "10Y yield",
+      "value": 4.98,
+      "change": 1,
+      "unit": "bp",
+      "dir": "up"
+    },
+    {
+      "label": "Dollar index",
+      "value": 106.42,
+      "change": 0.35,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "USD/JPY",
+      "value": 161.81,
+      "change": -0.21,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "WTI crude",
+      "value": 80.97,
+      "change": -0.66,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Gold",
+      "value": 3668.5,
+      "change": -1.77,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "VIX",
+      "value": 17.39,
+      "change": -14.67,
+      "unit": "%",
+      "dir": "down"
+    }
+  ]
+}
