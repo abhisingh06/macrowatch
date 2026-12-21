@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import Svg, { Circle, Line, Path, Rect, Text as SvgText } from "react-native-svg";
-import { C, DATA_URL, s } from "./theme";
+import { C, getData, s } from "./theme";
 
 const MARKETS = ["S&P 500", "Nasdaq", "Dow", "10Y yield", "Dollar index", "USD/JPY", "WTI crude", "Gold", "VIX"];
 
@@ -102,9 +102,8 @@ export default function ChartsPanel({ date, focus, onFocus }) {
 
   // Download chart data whenever a new debrief arrives
   useEffect(() => {
-    const t = Date.now();
-    fetch(`${DATA_URL}history.json?t=${t}`).then((r) => (r.ok ? r.json() : null)).then(setHistory).catch(() => setHistory(null));
-    fetch(`${DATA_URL}rates.json?t=${t}`).then((r) => (r.ok ? r.json() : null)).then(setRates).catch(() => setRates(null));
+    getData("history.json").then(setHistory).catch(() => setHistory(null));
+    getData("rates.json").then(setRates).catch(() => setRates(null));
   }, [date]);
 
   const series = history?.series || {};

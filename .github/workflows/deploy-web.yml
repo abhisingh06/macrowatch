@@ -3,7 +3,7 @@ name: Deploy desktop app
 on:
   push:
     branches: [main]
-    paths: ["app/**"]        # rebuild only when the app code changes
+    paths: ["app/**"]        # rebuild when the app code changes (the daily debrief also starts it)
   workflow_dispatch:          # adds a "Run workflow" button
 
 permissions:
@@ -40,6 +40,9 @@ jobs:
 
       - name: Add app icon and install support
         run: node scripts/add-pwa.js
+
+      - name: Add the daily data and the list of past debriefs
+        run: node scripts/copy-data.js
 
       - name: Package it for GitHub Pages
         uses: actions/upload-pages-artifact@v4

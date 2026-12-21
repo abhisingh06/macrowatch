@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write                 # lets the job save the new debrief back to your repo
+  actions: write                  # lets the job republish the website with the new data
 
 jobs:
   debrief:
@@ -67,3 +68,9 @@ jobs:
           git add data
           git commit -m "Debrief for $(date +%F)" || echo "Nothing new to save"
           git push
+
+      - name: Publish the new debrief to the website
+        if: steps.gate.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-web.yml --ref main

@@ -1,17 +1,24 @@
 {
   "expo": {
     "name": "MacroWatch",
-    "slug": "app",
+    "slug": "macrowatch",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0c0e",
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.abhisingh.macrowatch",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "config": { "usesNonExemptEncryption": false },
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
     },
     "android": {
+      "package": "com.abhisingh.macrowatch",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#ffffff",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -24,6 +31,16 @@
       "themeColor": "#0a0c0e",
       "backgroundColor": "#0a0c0e"
     },
+    "plugins": [
+      ["expo-splash-screen", {
+        "image": "./assets/splash-icon.png",
+        "imageWidth": 160,
+        "resizeMode": "contain",
+        "backgroundColor": "#0a0c0e"
+      }],
+      "expo-notifications",
+      "expo-system-ui"
+    ],
     "experiments": {
       "baseUrl": "/macrowatch"
     }

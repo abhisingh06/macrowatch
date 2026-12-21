@@ -3,8 +3,27 @@ import { createContext, useContext } from "react";
 import { Linking, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-// Where the app downloads data from (your public GitHub repo)
-export const DATA_URL = "https://raw.githubusercontent.com/abhisingh06/macrowatch/main/data/";
+// Where the app downloads data from: your own site first (fast, cached worldwide),
+// then the GitHub repo as a backup
+export const SITE_URL = "https://abhisingh06.github.io/macrowatch/";
+export const DATA_URL = `${SITE_URL}data/`;
+const BACKUP_URL = "https://raw.githubusercontent.com/abhisingh06/macrowatch/main/data/";
+
+// Download one data file, trying the site first and the repo second
+export async function getData(name, { backup = true } = {}) {
+  const urls = backup ? [DATA_URL, BACKUP_URL] : [DATA_URL];
+  let lastError;
+  for (const base of urls) {
+    try {
+      const res = await fetch(`${base}${name}?t=${Date.now()}`);
+      if (res.ok) return await res.json();
+      lastError = new Error(`Server answered ${res.status}`);
+    } catch (e) {
+      lastError = e;
+    }
+  }
+  throw lastError;
+}
 
 // Lets any screen open the "key term" sheet
 export const TermContext = createContext({ open: () => {} });

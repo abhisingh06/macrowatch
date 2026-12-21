@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import { C, DATA_URL, Rich, Section, niceDate, plain, s } from "./theme";
+import { recordQuiz } from "./store";
+import { C, getData, Rich, Section, niceDate, plain, s } from "./theme";
 
 const TOPICS = [
   ["stocks", "Stocks"], ["rates", "Rates & bonds"], ["fx", "Currencies"], ["commodities", "Oil & gold"],
@@ -255,6 +256,19 @@ function Results({ questions, results, onAgain, onNew }) {
     byTopic[t][1] += 1;
     if (results[i]) byTopic[t][0] += 1;
   });
+
+  // Add this round to your all-time record and find your weakest topic
+  const [weakest, setWeakest] = useState(null);
+  useEffect(() => {
+    recordQuiz(byTopic).then((all) => {
+      const ranked = Object.entries(all)
+        .filter(([, [, n]]) => n >= 4)
+        .map(([t, [r, n]]) => [t, Math.round((r / n) * 100)])
+        .sort((x, y) => x[1] - y[1]);
+      if (ranked.length > 1) setWeakest(ranked[0]);
+    });
+  }, []);
+
   return (
     <View style={s.card}>
       <Text style={s.label}>Your score</Text>
@@ -265,6 +279,11 @@ function Results({ questions, results, onAgain, onNew }) {
           <Text style={[s.body, { color: r === n ? C.up : r === 0 ? C.down : C.note, fontWeight: "700" }]}>{r} / {n}</Text>
         </View>
       ))}
+      {weakest ? (
+        <Text style={[s.label, { marginTop: 14 }]}>
+          All-time, your weakest topic is <Text style={{ color: C.note, fontWeight: "700" }}>{weakest[0]}</Text> ({weakest[1]}% right). Try a round on just that.
+        </Text>
+      ) : null}
       <Pressable style={[q.button, { marginTop: 16 }]} onPress={onAgain}><Text style={q.buttonText}>Practice again</Text></Pressable>
       <Pressable style={[q.ghost, { marginTop: 8 }]} onPress={onNew}><Text style={q.ghostText}>Change topics</Text></Pressable>
     </View>
@@ -306,8 +325,7 @@ export default function QuizScreen({ debrief }) {
 
   // Questions from the last 10 debriefs, for "This week"
   useEffect(() => {
-    fetch(`${DATA_URL}quiz_bank.json?t=${Date.now()}`)
-      .then((r) => (r.ok ? r.json() : []))
+    getData("quiz_bank.json")
       .then((bank) => setWeek(Array.isArray(bank) && bank.length ? bank.map(normalize) : today))
       .catch(() => setWeek(today));
   }, [debrief.date]);

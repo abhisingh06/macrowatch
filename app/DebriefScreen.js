@@ -1,4 +1,5 @@
 import { StyleSheet, Text, View } from "react-native";
+import { Ionicons } from "@expo/vector-icons";
 import { C, Notes, Rich, Section, plain, s } from "./theme";
 
 const MOOD = {
@@ -38,13 +39,19 @@ function Print({ row, index }) {
   );
 }
 
-export default function DebriefScreen({ debrief, notesOn }) {
+export default function DebriefScreen({ debrief, notesOn, streak }) {
   const mood = MOOD[debrief.mood] || MOOD.mixed;
   return (
     <>
       <View style={d.moodRow}>
         <View style={[d.dot, { backgroundColor: mood.color }]} />
-        <Text style={s.label}>{mood.text} · {closeLabel(debrief.date)}</Text>
+        <Text style={[s.label, { flex: 1 }]}>{mood.text} · {closeLabel(debrief.date)}</Text>
+        {streak && streak.count >= 2 ? (
+          <View style={d.streak}>
+            <Ionicons name="flame" size={13} color={C.note} />
+            <Text style={d.streakText}>{streak.count}-day streak</Text>
+          </View>
+        ) : null}
       </View>
       <Text style={d.headline}>{plain(debrief.headline)}</Text>
       <Rich style={d.summary} text={debrief.summary} />
@@ -76,6 +83,8 @@ export default function DebriefScreen({ debrief, notesOn }) {
 const d = StyleSheet.create({
   moodRow: { flexDirection: "row", alignItems: "center", gap: 8 },
   dot: { width: 8, height: 8, borderRadius: 4 },
+  streak: { flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: C.noteBg, borderRadius: 10, paddingHorizontal: 8, paddingVertical: 3 },
+  streakText: { color: C.note, fontSize: 12, fontWeight: "700" },
   headline: { color: C.ink, fontSize: 28, fontWeight: "800", lineHeight: 32, letterSpacing: -0.6, marginTop: 6, marginBottom: 10 },
   summary: { color: C.body, fontSize: 16, lineHeight: 24 },
   tape: { flexDirection: "row", flexWrap: "wrap", borderTopWidth: 1, borderColor: C.rule },
