@@ -1,24 +1,31 @@
 [
   {
     "name": "AI trade jitters",
-    "backstory": "A few AI-linked giants make up so much of the [[S&P 500]] that doubts about AI hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money pushed chip stocks lower. Headlines put the December wipeout at about $4 trillion. Nvidia then jumped nearly 12% after a report on its cloud business model, and that started the bounce.",
-    "today": "The rally reached a fourth day, helped by Alphabet and Meta and by Google's Gemini news, while Bank of America flagged stocks as oversold. The mood is still not clean, because Nvidia CEO Jensen Huang wrote a holiday letter vowing to work tirelessly to regain trust, the House is taking up AI chip export control bills, and Cantor Fitzgerald downgraded four AI-infrastructure names over financing and execution risk. Anthropic and OpenAI also announced new models while the safety debate grows louder, and Anthropic is about to trade its first days in the Nasdaq-100 after a 12.8% jump to $155.07.",
+    "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a bounce that ran four days, which is the rally that ended today.",
+    "today": "The House passed the Export Controls Modernization Act, which tightens limits on US technology sales to China, and chip stocks fell hard. S&P also cut Nvidia's credit rating, saying its finances remain strong but potential export-control violations, ongoing investigations and a lack of executive oversight pose downside credit risks. In his first podcast since his scandal, Jensen Huang said Nvidia is pressure testing succession planning and creating an interim chief operating team, which speaks to how much the company leans on one person. Separately, the NSA warned that AI's ability to improve itself could overwhelm current security defenses.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-21"
-  },
-  {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, and the Bank of England had already hiked to 4%. Forecasters expected 2.9% inflation for 2026 and are now looking at about 3.5%.",
-    "today": "The ECB raised its three key rates by 25 basis points, which takes its deposit rate to 2.75% from December 23, and its wage tracker points to negotiated pay growth of 2.7% in 2027, up from 2.3% in 2026. The Bank of England held at 4%, and Catherine Mann explained in a speech why she dissented for a 50 basis point increase, saying that firms and households are likely to react more strongly to energy and food price rises when inflation has already been above target for four years. The Fed also announced that its extra capital requirement for the largest banks stays at 2026 levels through the end of 2027, and the ECB published plans for banks to build capital buffers early.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope that the war ends. Oil hit a four-month low earlier this week before it rebounded.",
-    "today": "WTI rose 0.64% to $81.77 as attacks on tankers in the Middle East outweighed concern about a surplus of oil next year. Energy stocks gained, with the NYSE Energy Sector Index up 1.6% and Canada's TSX up 0.5% on energy and industrials. Even with the bounce, US crude is down 27.7% from its Oct 30 high, and the big energy fund XLE closed Friday 14.2% below its own Oct 30 high.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before it rebounded.",
+    "today": "WTI jumped 3.16% to $84.53 after the Houthis said they attacked Saudi energy facilities, and energy stocks gained late in the day. The TSX edged lower anyway because tech losses outweighed energy gains. In Washington, Sen. Jack Reed called Defense Secretary Pete Hegseth to testify on the Iran war in January, and Goldman Sachs said the oil outlook for 2027 is getting harder to read.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
+  },
+  {
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England had already hiked to 4%, and forecasters now look for about 3.5% inflation in 2026 against 2.9% expected before.",
+    "today": "There was no new rate decision, but several pieces added detail. The ECB's rate rise takes its deposit rate to 2.75% from December 23, and Philip Lane published his explanation of the December decision. Catherine Mann's speech laid out five reasons she dissented for bigger Bank of England hikes. The Fed said its extra capital requirement for the largest banks stays at 2026 levels through the end of 2027, and the ECB published plans for banks to build capital buffers early.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-22"
+  },
+  {
+    "name": "US midterms and the dollar",
+    "backstory": "After the midterms produced what headlines called a Democratic rout, investors wondered how divided government might change tariffs, spending and the dollar. The dollar then rallied hard, but headlines credited hawkish Fed bets and not the election, and the dollar index reached a 21-month high.",
+    "today": "The dollar index slipped 0.04% to 106.12, and the euro, sterling and yen were little changed as traders waited a day before key US inflation and growth data. The Canadian dollar held near a one-week high on oil and better risk appetite, but the hawkish Fed outlook limited its gains. One opinion piece argued that Kevin Warsh will shape the 10-year yield's path in 2027.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-22"
   },
   {
     "name": "Yen defense",
@@ -26,12 +33,5 @@
     "today": "USD/JPY rose 0.12% to 161.69, so the yen stayed weak even after the Bank of Japan raised rates to a 31-year high last week. Headline inflation rose to 2.5% from 2.3% while the core-core measure held at 2.2%, which suggests underlying pressure is not extreme. British carmaker Caterham blamed the weak yen for a sales slump, saying it makes its cars overpriced in Japan.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-21"
-  },
-  {
-    "name": "US midterms and the dollar",
-    "backstory": "After the midterms produced what headlines called a Democratic rout, investors wondered how divided government might change tariffs, spending and the dollar. The dollar then rallied hard, but the headlines credited hawkish Fed bets and not the election.",
-    "today": "The dollar index rose 0.82% to 106.58, with Reuters calling it a 21-month high after hawkish Fed projections and fresh US data. The Canadian dollar hovered near its lowest since March 2025, the euro and sterling slipped, bitcoin fell back toward its 2026 lows, and gold dropped. Treasury Secretary Bessent said he expects the dollar to still be the world's reserve currency in 25 years, and an analyst flagged 106 on the dollar index as the key level, which has now been passed.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-16"
   }
 ]
