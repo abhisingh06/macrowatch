@@ -1,24 +1,31 @@
 [
   {
-    "name": "AI trade jitters",
-    "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a bounce that ran four days, which is the rally that ended today.",
-    "today": "The House passed the Export Controls Modernization Act, which tightens limits on US technology sales to China, and chip stocks fell hard. S&P also cut Nvidia's credit rating, saying its finances remain strong but potential export-control violations, ongoing investigations and a lack of executive oversight pose downside credit risks. In his first podcast since his scandal, Jensen Huang said Nvidia is pressure testing succession planning and creating an interim chief operating team, which speaks to how much the company leans on one person. Separately, the NSA warned that AI's ability to improve itself could overwhelm current security defenses.",
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and since then central banks have been trying to tell whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England had already hiked to 4%, and forecasters now expect about 3.5% inflation in 2026 compared with 2.9% before.",
+    "today": "Today's PCE report showed core inflation at a three-year high and came in hotter than expected, which looks like exactly the leak into the wider economy that central banks were worried about. Third-quarter growth was also strong, and some reports noted that overall inflation eased as energy prices fell. The ECB's rate rise took its deposit rate to 2.75% from today, Philip Lane published his explanation of the December decision, the Fed said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early. Economists also handed out early grades for Kevin Warsh's first seven months as Fed chair.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "name": "AI trade jitters",
+    "backstory": "A handful of AI giants make up so much of the [[S&P 500]] that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a four-day bounce, which ended when the House passed the Export Controls Modernization Act to tighten limits on US technology sales to China.",
+    "today": "Chip stocks recovered after Trump warned that broad restrictions on advanced AI chip exports could hurt markets and US-China relations, and the US and China extended their trade truce through July 10 while he weighs the bill. S&P's cut of Nvidia's [[credit rating]] from AA to AA- with a negative outlook, citing management oversight, internal controls and unresolved investigations, stayed in the news, and Jensen Huang said Nvidia is building an interim chief operating team. On the other side, Nvidia now trades at 15 times earnings, which is below the S&P 500, and investor Brad Gerstner said the sell-off made Nvidia and CoreWeave too cheap to ignore.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-23"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before it rebounded.",
-    "today": "WTI jumped 3.16% to $84.53 after the Houthis said they attacked Saudi energy facilities, and energy stocks gained late in the day. The TSX edged lower anyway because tech losses outweighed energy gains. In Washington, Sen. Jack Reed called Defense Secretary Pete Hegseth to testify on the Iran war in January, and Goldman Sachs said the oil outlook for 2027 is getting harder to read.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before rebounding after the Houthis said they attacked Saudi energy facilities.",
+    "today": "Oil fell 3.64% to $81.27 after President Trump met Israel's new prime minister, Gadi Eisenkot, in a meeting that pushed back the timeline for any further military action in Iran. Energy stocks still edged higher late in the afternoon. Back in Washington, Sen. Jack Reed has called for Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-23"
   },
   {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, so central banks have been trying to judge whether the jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England had already hiked to 4%, and forecasters now look for about 3.5% inflation in 2026 against 2.9% expected before.",
-    "today": "There was no new rate decision, but several pieces added detail. The ECB's rate rise takes its deposit rate to 2.75% from December 23, and Philip Lane published his explanation of the December decision. Catherine Mann's speech laid out five reasons she dissented for bigger Bank of England hikes. The Fed said its extra capital requirement for the largest banks stays at 2026 levels through the end of 2027, and the ECB published plans for banks to build capital buffers early.",
+    "name": "Yen defense",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency. Japan's oil import bill in yen terms has also hit a record.",
+    "today": "USD/JPY rose 0.06% to 161.79, so the yen stayed weak despite Japan's recent rate hike. Minutes from the Bank of Japan's October meeting show policymakers agreed they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-23"
   },
   {
     "name": "US midterms and the dollar",
@@ -26,12 +33,5 @@
     "today": "The dollar index slipped 0.04% to 106.12, and the euro, sterling and yen were little changed as traders waited a day before key US inflation and growth data. The Canadian dollar held near a one-week high on oil and better risk appetite, but the hawkish Fed outlook limited its gains. One opinion piece argued that Kevin Warsh will shape the 10-year yield's path in 2027.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-22"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in what's called a [[carry trade]], and that gap is the engine behind the weak currency. Japan's import bill for crude oil in yen terms has also hit a record.",
-    "today": "USD/JPY rose 0.12% to 161.69, so the yen stayed weak even after the Bank of Japan raised rates to a 31-year high last week. Headline inflation rose to 2.5% from 2.3% while the core-core measure held at 2.2%, which suggests underlying pressure is not extreme. British carmaker Caterham blamed the weak yen for a sales slump, saying it makes its cars overpriced in Japan.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-21"
   }
 ]

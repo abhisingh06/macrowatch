@@ -2,234 +2,6 @@
   {
     "type": "mc",
     "topic": "stocks",
-    "q": "The Nasdaq rose 0.84% on Tuesday even though the 10-year yield sat at 5.0%. What best explains that?",
-    "options": [
-      "Higher yields made tech shares more valuable, so investors bought them ahead of the Fed meeting",
-      "The Fed had signaled a pause, so worries about borrowing costs faded for growth stocks",
-      "Falling oil prices cooled inflation fears, which pulled money into tech shares on Tuesday",
-      "Buyers focused on beaten-down tech after a two-day selloff because the hike was already priced in"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Tech had been sold for two days and Wednesday's hike was already expected, so buyers stepped in. Oil actually rose, and the Fed has not signaled a pause.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "rates",
-    "q": "The 2-year Treasury yield is 4.79% while the Fed's rate is 3.875%. What does that gap most likely tell you?",
-    "options": [
-      "Traders think Wednesday's hike will surprise the market with an unexpected size",
-      "Traders are selling long bonds so the curve has already flipped below zero",
-      "Traders expect the Fed to raise rates more than once, not just on Wednesday",
-      "Traders expect the Fed to cut rates soon because payrolls fell by 6,000"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "A 2-year yield about 90 basis points above the Fed's rate means more hikes are priced in. The curve is still +22 basis points above flat, not inverted.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "tf",
-    "topic": "storylines",
-    "q": "Nvidia joined Tuesday's tech rebound because its delayed 10-Q deadline had already passed.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Nvidia sat out the rebound, and its delayed 10-Q is not due until Wednesday.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "updown",
-    "topic": "fx",
-    "q": "If Tokyo steps in to defend the yen once USD/JPY moves well past 160, what would USD/JPY probably do right after?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Intervention means selling dollars and buying yen, so USD/JPY drops quickly, even if the Fed rate gap still favors the dollar.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "order",
-    "topic": "central_banks",
-    "q": "Put the Fed storyline in cause-to-effect order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Oil shock lifts prices",
-      "Survey says inflation is broader than energy",
-      "Traders expect another hike by spring",
-      "The 2-year yield stays far above 3.875%"
-    ],
-    "explain": "The oil shock started the price jump, the survey says it has spread, so traders price more hikes and short yields stay high.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "order",
-    "topic": "fx",
-    "q": "Put the yen pressure chain in order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Fed hike widens the gap with Japan's 1.25%",
-      "Holding dollars pays more than holding yen",
-      "Traders sell yen and USD/JPY presses toward 160",
-      "Tokyo may step in and the yen jumps"
-    ],
-    "explain": "The wider rate gap makes dollars more rewarding, so yen selling pushes USD/JPY toward the line where Tokyo has stepped in before.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "tf",
-    "topic": "map",
-    "q": "October's US trade deficit topped $120 billion, a 19-month high, largely because of another surge in AI-related demand.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "The report points to AI demand as the main driver, which shows the AI buildout is visible in the trade data.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "tf",
-    "topic": "central_banks",
-    "q": "The San Francisco Fed study found that Fed surprises pass through to long-term forward rates mostly when inflation is supply-driven.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "It's the opposite: pass-through is strongest when inflation is demand-driven, so supply-driven episodes like the oil shock tend to see weaker effects on long yields.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "commodities",
-    "q": "Gold slipped 0.18% on a day when the 10-year yield was 5.0% and the dollar index rose 0.11%. What best explains gold's dip?",
-    "options": [
-      "A rally in tech shares pulled money out of gold because Nvidia also rose",
-      "Falling oil prices cut safe-haven demand, so investors sold gold along with energy",
-      "Traders expected a Fed cut, which weakened the dollar and made gold cost more",
-      "Gold pays no interest, so high yields and a firm dollar make it less appealing"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Gold pays nothing, so 5% yields and a firm dollar make it less attractive. Oil rose rather than fell, and Nvidia did not join the rally.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "updown",
-    "topic": "rates",
-    "q": "If a hawkish Fed surprise on Wednesday lifts the 2-year yield more than the 10-year yield, what would the yield curve (10-year minus 2-year, now +22 bp) probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "The curve narrows because the short yield rises faster than the long one. The obvious guess of up is wrong, because all yields rising doesn't mean the gap widens.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "storylines",
-    "q": "Strip out Nvidia and the struggling tech names, and the S&P 500 looks fine this quarter. What does that tell you about the index?",
-    "options": [
-      "Weakness is spread across most sectors, and Nvidia is only a small part of it",
-      "Nvidia's problems have not reached investors, so tech prices are still rising",
-      "Healthy stocks are hiding a wave of selling that will hit everything soon",
-      "The damage is concentrated in a few heavy tech names, not across the whole market"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "The pain is concentrated in a few big names, which is why the AI trade can drag the index even when most stocks are fine.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "Oil-driven inflation is mostly supply-driven. According to the San Francisco Fed study, what does that imply for a Fed surprise on Wednesday?",
-    "options": [
-      "It would move the dollar but leave every Treasury yield unchanged across the curve",
-      "It would move long-term yields equally, because the Fed ignores the source of prices",
-      "It would move long-term yields more, because supply shocks force the Fed to act harder",
-      "It would probably move long-term yields less than in a demand-driven period"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "The study finds Fed surprises pass through to long yields mainly in demand-driven episodes, so supply-driven inflation should mean a smaller effect on the 10-year.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "updown",
-    "topic": "commodities",
-    "q": "The OECD warned that an AI selloff could hamper global growth. If that happened, what would WTI crude probably do, even with Middle East supply worries still around?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Slower growth means less demand for oil, which can outweigh supply fears and pull prices down. The obvious guess of up ignores the demand side.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "commodities",
-    "q": "WTI rose 0.69% to $82.15 even though growth worries were in the air. What best explains it?",
-    "options": [
-      "Hedge funds trimmed bullish Brent bets, which cleared the way for higher prices",
-      "A weak jobs report with payrolls down 6,000 pushed fuel demand expectations higher",
-      "A firm dollar made oil cheaper for foreign buyers, which lifted their purchases",
-      "Fears of more Middle East supply disruptions outweighed fears of weaker demand"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Supply worries beat demand worries. A firm dollar usually makes oil pricier for foreign buyers, and hedge funds have actually been adding bullish Brent bets.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "terms",
-    "q": "Pimco says inflation has peaked. If it is right and yields fall from 5.01%, what happens to existing bonds?",
-    "options": [
-      "Their prices stay flat, because the coupon payment on each bond is fixed",
-      "Their prices rise, because older bonds paying more look better than new ones",
-      "Their prices fall, because new bonds will pay lower interest than they do",
-      "Their prices fall, because lower yields mean investors want less government debt"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "When yields fall, older bonds with higher payments become more valuable, so their prices rise. Bond prices and yields move in opposite directions.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "map",
-    "q": "The Bank of England let the dollar stablecoin USDC settle tokenized securities tests. Why could that matter for the dollar over time?",
-    "options": [
-      "It could make dollars the cash side of foreign trades, adding to dollar demand",
-      "It would let the Bank of England create dollars to support sterling directly",
-      "It would weaken the dollar because trades settle faster and need fewer dollars",
-      "It would force the Fed to hike rates faster to protect the stablecoin"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "If dollar stablecoins become the cash side of tokenized trades, dollars spread into foreign markets and demand for them can grow.",
-    "date": "2026-12-08"
-  },
-  {
-    "type": "mc",
-    "topic": "stocks",
     "q": "The Dow fell 3.13%, a bit more than the Nasdaq's 3.03%, even though AI financing was a main trigger. What best explains that?",
     "options": [
       "The Nasdaq had a smaller rate-hike worry than the Dow because tech companies earn more cash",
@@ -2286,5 +2058,218 @@
     "items": [],
     "explain": "More bonds competing for investors' cash can lift yields, and with S&P cutting Nvidia's rating, lenders are already paying closer attention to AI borrowers.",
     "date": "2026-12-22"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "Core inflation hit a three-year high, yet the S&P 500 still rose 0.4%. Which explanation best fits today's debrief?",
+    "options": [
+      "Falling oil pulled core inflation lower, which took the worry out of the report",
+      "A jump in the VIX showed investors were buying stocks to protect against inflation",
+      "Strong third-quarter growth and a chipmaker bounce outweighed the hot inflation reading",
+      "Traders expected the Fed to cut rates soon, so the hot report was read as good news"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Growth was strong and chip stocks recovered after Trump's comments, which offset the inflation news. Oil does not change core inflation, and the VIX actually fell.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "order",
+    "topic": "rates",
+    "q": "Put today's rates chain in the right cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Core inflation hits a three-year high",
+      "Traders expect more Fed rate hikes",
+      "The 10-year yield climbs to 5.03%",
+      "The dollar index rises 0.17%"
+    ],
+    "explain": "Hot inflation raises hike bets, which lifts yields, and higher US yields make the dollar more attractive.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "Why could a Trump comment about chip export limits lift the whole S&P 500 and not just chip stocks?",
+    "options": [
+      "A few AI giants are such a big share of the index that chip news swings it",
+      "Chipmakers are the biggest buyers of Treasuries, so their sales set the yield",
+      "The VIX is built from chip stock prices, so chip headlines move volatility first",
+      "Export rules change the Fed's rate path, which reprices every stock the same way"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The AI trade jitters storyline is about how concentrated the index is, so news about chips can move the entire S&P 500.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "The Bank of Japan moves quickly to a neutral rate, closing part of the gap with the Fed's 4.125%. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A smaller rate gap makes holding dollars less rewarding than holding yen, which weakens the carry trade and pulls USD/JPY down from 161.79.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "fx",
+    "q": "USD/JPY edged up to 161.79 even after the Bank of Japan raised rates to a 31-year high last week. What explains it best?",
+    "options": [
+      "Dollars still pay far more than yen, so traders keep selling yen for dollars",
+      "Japan's inflation fell, which removed the need for the yen to strengthen",
+      "Traders expect the Bank of Japan to stop hiking, which cut demand for the yen",
+      "Lower oil prices cut Japan's import bill, which weakened demand for the yen"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The Fed's 4.125% rate versus the Bank of Japan's 1.25% keeps the carry trade alive, and BoJ minutes show policymakers actually want to keep hiking.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "tf",
+    "topic": "storylines",
+    "q": "S&P cut Nvidia's credit rating to AA- mainly because the company's finances had weakened.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The cited reasons were management oversight, internal controls and unresolved investigations, while the company's finances remain strong.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Gold rose 0.83% to 3637.2 on a day when the 10-year yield and the dollar index both rose. What is the fair read?",
+    "options": [
+      "A stronger dollar made gold cheaper for foreign buyers, which lifted demand",
+      "Higher yields made bonds look riskier, so buyers rotated into gold",
+      "It went against the usual pattern and the news gives no clear reason why",
+      "Falling oil pushed investors toward gold as a hedge against inflation"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Higher yields and a firmer dollar usually hurt gold, which pays no interest, so today's rise is a surprise and the cause isn't obvious.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "Oil drops another 4% next week, but the next core PCE reading is hot again. What would the 10-year yield probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The obvious guess is that cheaper oil lowers yields, but today showed the Fed focuses on core inflation, and a hot core reading keeps hike bets and yields high.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "The Eurosystem wants to merge two capital buffers into one releasable buffer that switches on early. What is the main purpose?",
+    "options": [
+      "To give regulators capital they can free up in a shock so banks keep lending",
+      "To fund government borrowing by making banks hold more euro bonds",
+      "To match the Fed's rule by freezing capital requirements until January 2028",
+      "To raise bank profits by letting lenders hold less capital in normal times"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "A buffer built early can be released when losses loom, which keeps banks lending instead of cutting credit. The freeze through 2027 was the Fed's decision, not the ECB's goal.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "order",
+    "topic": "commodities",
+    "q": "Put today's oil chain in the right cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Trump meets Israel's new prime minister",
+      "The timeline for military action in Iran slips",
+      "WTI crude falls 3.64% to $81.27",
+      "Pressure on headline inflation eases"
+    ],
+    "explain": "The diplomacy lowered fear of supply disruptions, so traders paid less for oil, and cheaper oil should slowly lower headline inflation.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "tf",
+    "topic": "map",
+    "q": "The New York Fed review found that foreign exporters paid about 90% of the cost of the recent US tariffs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "It found the opposite: US importers and consumers paid about 90%, which pushes up goods prices.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "Oil fell almost 4% yet core inflation hit a three-year high. How does the tariff finding help explain this?",
+    "options": [
+      "Tariffs mostly hit energy goods, so they fade whenever oil prices fall",
+      "US buyers pay most of the tariff costs, so goods prices stay high beyond oil",
+      "Foreign exporters absorbed most of the cost, so the pressure comes from elsewhere",
+      "Tariffs lower goods prices at first, which hides inflation until later"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Because tariffs pass through to US buyers, goods prices stay higher and feed into core inflation no matter what oil does.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "updown",
+    "topic": "stocks",
+    "q": "Trump signs the broad AI chip export bill with no changes. What would the S&P 500 probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Tougher limits cut chip sales to China, which hurts the profits of giants that make up a big share of the index, so the whole S&P 500 would probably slip.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "tf",
+    "topic": "fx",
+    "q": "The Fed's 4.125% rate is about 2.9 percentage points above the Bank of Japan's 1.25%, which keeps the carry trade going.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "The gap is 4.125 minus 1.25, or nearly 2.9 points, so holding dollars pays much more than yen and traders keep selling yen.",
+    "date": "2026-12-23"
+  },
+  {
+    "type": "mc",
+    "topic": "terms",
+    "q": "Reciprocal deposits crossed $500 billion in the third quarter. What best explains the growth?",
+    "options": [
+      "Big depositors wanted full insurance after 2023 and small banks wanted to keep them",
+      "Rising yields above 5% made insured deposits pay more than Treasury bonds",
+      "Large banks pushed customers into the networks to shed risky short-term funding",
+      "The July housing law banned reciprocal deposits from counting as insured money"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "After the Silicon Valley Bank and Signature Bank failures, large depositors wanted full coverage, and the networks let small banks offer it. The July law actually raised the brokered deposit exception.",
+    "date": "2026-12-23"
   }
 ]
