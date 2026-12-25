@@ -2046,227 +2046,227 @@
   {
     "type": "mc",
     "topic": "rates",
-    "q": "The Fed's rate is 4.125% but the 10-year yield is 5.03%. What does that gap best suggest?",
+    "q": "The 10-year yield held at 5.03% even though stocks rose and oil slipped. What best explains why yields did not fall?",
     "options": [
-      "Investors expect the Fed to start cutting rates very soon",
-      "Investors expect interest rates to stay high or rise more",
-      "Investors think the Fed's rate is set too high for growth",
-      "Investors are buying long bonds as a safe place to hide"
+      "Hot core PCE inflation kept the door open to more Fed hikes",
+      "Falling oil showed supply worries were getting much worse",
+      "Schnabel's remarks pushed the Fed toward cutting its rate",
+      "The trade truce extension raised fears of fresh tariff costs"
     ],
-    "answer": 1,
+    "answer": 0,
     "items": [],
-    "explain": "A long-term yield above the Fed's rate means bond buyers want extra pay because they expect rates to stay high or climb, especially after the hot core inflation reading.",
+    "explain": "Core PCE hit a three-year high, so bond traders still expect tight policy and demand a high yield. The trade truce and oil move were small and don't explain a yield that stayed put.",
     "date": "2026-12-24"
   },
   {
-    "type": "mc",
-    "topic": "stocks",
-    "q": "The Dow gained 0.86% while the Nasdaq gained 0.63%. What does that gap best suggest?",
+    "type": "tf",
+    "topic": "fx",
+    "q": "The dollar index fell 0.29% mainly because the Fed signaled it was done raising rates.",
     "options": [
-      "A rising VIX had held back the more speculative stocks",
-      "The rally was broad and not only driven by big tech names",
-      "AI chip stocks alone were carrying the whole market higher",
-      "Investors were moving money from stocks into safer assets"
+      "True",
+      "False"
     ],
     "answer": 1,
     "items": [],
-    "explain": "The Dow has fewer tech names than the Nasdaq, so its bigger gain shows the rally spread widely. The VIX actually fell 5.48%, so nervousness was easing.",
+    "explain": "The dollar fell because stocks rallied and the yuan strengthened on the trade truce. The drop was limited because hot inflation keeps more Fed hikes possible.",
     "date": "2026-12-24"
   },
   {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "What did Isabel Schnabel say would most shape the ECB's decision on a possible hike in March?",
+    "type": "updown",
+    "topic": "fx",
+    "q": "Euro area services prices and wage deals come in hot at the turn of the year. What would the euro probably do against the dollar?",
     "options": [
-      "How far oil falls after Trump's comments about Iran",
-      "Services price increases and wage agreements in Europe",
-      "Whether AI spending slows Europe's technology sector",
-      "The size of the Fed's next move and the dollar's level"
+      "Up",
+      "Down"
     ],
-    "answer": 1,
+    "answer": 0,
     "items": [],
-    "explain": "She said the ECB needs to see if energy costs are leaking into wages and services, because only initial signs of wage effects have shown up so far.",
+    "explain": "Hot inflation sounds bad, but it raises the odds that the ECB hikes again in March. Higher expected euro rates make the euro more attractive, so it tends to rise.",
     "date": "2026-12-24"
   },
   {
-    "type": "mc",
+    "type": "order",
+    "topic": "map",
+    "q": "Put today's inflation chain in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Iran war cuts global oil supply",
+      "Headline inflation jumps",
+      "Core PCE hits a three-year high as prices spread",
+      "The 10-year yield stays at 5.03%"
+    ],
+    "explain": "The oil shock came first and lifted headline inflation. Core PCE then showed the spread into the wider economy, which kept bond yields high.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "order",
     "topic": "storylines",
-    "q": "Nvidia is down about $1.2 trillion in value for 2026, so what explains its climb today?",
-    "options": [
-      "S&P restored its credit rating to AA after the investigation",
-      "Nvidia named an interim chief operating team to calm investors",
-      "A report said SpaceX plans about $250 billion of AI chip buying",
-      "The House dropped the bill that limits chip sales to China"
+    "q": "Put the yen's weakness in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "The Fed's rate sits near 4.125% while Japan's is 1.25%",
+      "Traders borrow yen to hold higher-paying dollars",
+      "Selling yen pushes USD/JPY up to 161.81",
+      "Japan steps in by selling dollars to buy yen"
     ],
-    "answer": 2,
-    "items": [],
-    "explain": "The SpaceX report suggested a huge new buyer of AI chips, which eased worries about demand. The credit rating cut and the export bill were still hanging over the stock.",
+    "explain": "The rate gap creates the incentive for the carry trade. The selling pressure weakens the yen, and that is what pushes Japan to intervene.",
     "date": "2026-12-24"
   },
   {
     "type": "mc",
     "topic": "fx",
-    "q": "USD/JPY rose 0.12% to 161.81 even though the dollar index fell. Which explanation fits best?",
+    "q": "USD/JPY rose 0.12% to 161.81 while the dollar index fell 0.29%. What does this split best show?",
     "options": [
-      "Japan's record oil bill makes foreign buyers want its yen",
-      "The Bank of Japan has been cutting its rate toward zero",
-      "Traders borrow cheap yen to hold dollars that pay far more",
-      "Japan's government is buying dollars to help its exporters"
+      "Yuan gains from the trade truce pulled the yen down too",
+      "Bank of Japan minutes showed policymakers want to pause hikes",
+      "Japan sold yen on purpose to weaken its currency again",
+      "The yen follows its rate gap with the US more than the dollar"
     ],
-    "answer": 2,
+    "answer": 3,
     "items": [],
-    "explain": "The Bank of Japan's 1.25% rate is far below the Fed's 4.125%, so the carry trade keeps pushing the yen down. Japan's intervention is selling dollars, not buying them.",
+    "explain": "The yen is being driven by the carry trade and the interest rate gap, not by broad dollar moves. The Bank of Japan minutes actually said policymakers want to keep raising rates.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "updown",
+    "topic": "stocks",
+    "q": "Trump signs the chip crackdown with broad limits on US technology sales to China. What would Nvidia shares probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Tighter limits could shrink the market for Nvidia's chips in China. That pulls the other way from the SpaceX spending report that lifted the stock today.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "tf",
+    "topic": "central_banks",
+    "q": "Isabel Schnabel said the ECB has already decided to raise rates again in March.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "She said the March decision depends on services prices at the turn of the year and on wage agreements. The decision is open, not locked in.",
     "date": "2026-12-24"
   },
   {
     "type": "mc",
-    "topic": "map",
-    "q": "China's government bond yields hit record lows. What does the CNBC story say that most likely signals?",
+    "topic": "central_banks",
+    "q": "Schnabel said there are only initial signs of wage effects so far. What does that mean for the ECB's March decision?",
     "options": [
-      "Households and firms are spending freely and borrowing heavily",
-      "The Chinese central bank is raising rates to cool inflation",
-      "Savers and businesses are holding back and parking cash in bonds",
-      "Foreign investors are selling Chinese stocks to buy local bonds"
+      "It is off the table because wage growth has stayed contained",
+      "It is being left to the Fed because the ECB is changing leaders",
+      "It is settled, with a hike coming because inflation is near 4%",
+      "It is still open and depends on services prices and wage deals"
     ],
-    "answer": 2,
+    "answer": 3,
     "items": [],
-    "explain": "Households are saving and companies are reluctant to borrow, so extra cash flows into government bonds and pushes yields down, which raises fears of Japan-style stagnation.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "mc",
-    "topic": "rates",
-    "q": "NY Fed research said tariffs added 2.9 percentage points to goods inflation by February 2026. Who mostly paid for them?",
-    "options": [
-      "Foreign exporters cut their prices to absorb most of it",
-      "Foreign producers and US buyers shared the cost evenly",
-      "US importers and consumers paid nearly all of the cost",
-      "The US government paid it through lower federal spending"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "The authors found tariffs passed through almost one for one to import prices, with US importers bearing 86% to 94% of the burden, which is one source of core inflation.",
+    "explain": "Early signs mean the second-round effects aren't clear yet, so the ECB needs more data. Services prices and wage deals will decide whether it hikes.",
     "date": "2026-12-24"
   },
   {
     "type": "tf",
     "topic": "terms",
-    "q": "The VIX fell 5.48% to 14.82, which means traders were paying more for protection against stock drops.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "A falling VIX means traders were paying less for protection, which signals calm. The catch is that holiday trading is thin, so calm can be misleading.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "tf",
-    "topic": "fx",
-    "q": "The dollar index fell 0.29% mainly because the yuan strengthened after the trade truce extension, though hot inflation data limited the drop.",
+    "q": "The VIX fell 5.48% to 14.82, which fits traders paying less for protection against stock drops.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
     "items": [],
-    "explain": "Headlines credited the yuan's gain from the truce for the dollar's slip, while the hot inflation report kept hike bets alive and held the dollar up.",
+    "explain": "A falling VIX means less demand for crash insurance, which matches a calm, rising market into the holiday.",
     "date": "2026-12-24"
   },
   {
     "type": "tf",
     "topic": "central_banks",
-    "q": "Schnabel said the ECB will raise rates again in March because wage effects from energy are already large.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "She said the March decision depends on data, and that there are only initial signs of wage effects which have stayed contained so far.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "tf",
-    "topic": "fx",
-    "q": "The dollar index fell today but is still heading for its strongest year since 2022 because of the Fed's rate outlook.",
+    "q": "The Fed kept the extra capital requirement for the biggest banks at 2026 levels through 2027, with the new rule taking effect January 1, 2028.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
     "items": [],
-    "explain": "A one-day dip of 0.29% does not change the yearly picture. The Fed is raising rates while many other central banks are lower, which supports the dollar.",
+    "explain": "The Fed said holding the requirement steady avoids unnecessary volatility until the final rule starts in 2028.",
     "date": "2026-12-24"
   },
   {
-    "type": "updown",
-    "topic": "central_banks",
-    "q": "Early-2027 services prices and wage deals in Europe come in hotter than the ECB expected. What would short-term euro yields probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "Hot services and wage data would suggest energy costs are leaking into the wider economy, which raises the odds of a March hike, so short-term yields would move up.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "updown",
-    "topic": "fx",
-    "q": "Japan sells dollars to buy yen as USD/JPY nears 162. What would USD/JPY probably do right after?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Buying yen with dollars lifts the yen and pushes USD/JPY lower. The catch is that the carry trade can pull it back up if the rate gap stays wide.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "updown",
-    "topic": "commodities",
-    "q": "Hot inflation pushes traders to expect more Fed hikes, and the dollar firms up. What would gold probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Gold is often seen as an inflation hedge, but higher rates and a stronger dollar make it less attractive and pricier for foreign buyers, so it would probably fall.",
-    "date": "2026-12-24"
-  },
-  {
-    "type": "order",
+    "type": "mc",
     "topic": "map",
-    "q": "Put today's trade-to-dollar chain in order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "US and China extend the trade truce through July 10",
-      "The Chinese yuan strengthens",
-      "Money moves a little away from the dollar",
-      "Dollar index falls 0.29% to 106.06"
+    "q": "A NY Fed roundup on tariffs looked ahead through September 2027. What did the authors expect for inflation?",
+    "options": [
+      "The inflation effect fades but the price level stays higher",
+      "The inflation effect holds steady as importers absorb costs",
+      "The inflation effect ends and goods prices fall back down",
+      "The inflation effect grows as foreign exporters cut prices"
     ],
-    "explain": "The truce lowered trade fears, which lifted the yuan, and that pulled some money from the dollar, so the dollar index fell.",
+    "answer": 0,
+    "items": [],
+    "explain": "Importers and consumers pay about 90% of tariff costs, so prices stay higher. The effect on inflation fades because it is a one-time step up in prices, not a continuing climb.",
     "date": "2026-12-24"
   },
   {
-    "type": "order",
-    "topic": "central_banks",
-    "q": "Put the second-round effect chain Schnabel described in order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "War cuts oil supply and energy prices jump",
-      "Higher energy costs lift prices of other goods and services",
-      "Workers push for higher pay",
-      "ECB weighs another rate hike"
+    "type": "mc",
+    "topic": "rates",
+    "q": "China's government bond yields hit record lows. What does the debrief say this signals?",
+    "options": [
+      "Strong borrowing demand is pulling cash out of government bonds",
+      "Households are saving and firms borrow little, so cash flows into bonds",
+      "Foreign investors are dumping Chinese bonds before the truce ends",
+      "The central bank is hiking to fight an oil-driven inflation spike"
     ],
-    "explain": "The energy shock first shows up as indirect price increases, then can spread into wages, and the ECB's job is to stop that loop with higher rates if it forms.",
+    "answer": 1,
+    "items": [],
+    "explain": "Low yields reflect weak spending and borrowing, which is why analysts worry about Japan-style stagnation. It contrasts with the US 10-year yield at 5.03%.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Gold rose 0.78% to $3,646.70 on a day the dollar index fell. Which explanation fits the day's numbers?",
+    "options": [
+      "The VIX rose as traders paid more for protection against drops",
+      "A softer dollar made gold cheaper for buyers in other currencies",
+      "Oil jumped on Saudi attacks, which pushed investors toward gold",
+      "The 10-year yield fell sharply, which made gold cheaper to hold"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The yield was unchanged, oil fell 0.44% and the VIX fell, so those explanations are wrong. A weaker dollar is the usual helper for gold, though the headlines don't give a clear single cause.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "The Bank of Japan signals a quick move to a neutral rate, which would shrink the gap with US rates. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A smaller rate gap makes the carry trade less attractive, so fewer traders sell yen. That lifts the yen, which means USD/JPY falls.",
+    "date": "2026-12-24"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "A St. Louis Fed survey leaned toward a calmer inflation outcome. Which finding supports that?",
+    "options": [
+      "Most firms cut their staff because AI automated many roles",
+      "Most firms handed out large raises across every job group",
+      "Firms planning job cuts outnumbered firms planning to hire",
+      "Raises were aimed at specific hard-to-fill jobs, not everyone"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "Targeted raises mean wages aren't spreading broadly, which lowers the risk of second-round inflation. Only 6% of firms cut staff because of AI, and more firms planned to hire than to cut.",
     "date": "2026-12-24"
   }
 ]
