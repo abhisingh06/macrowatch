@@ -1,0 +1,876 @@
+{
+  "headline": "Stocks rise on China trade truce despite hot inflation",
+  "mood": "risk-on",
+  "summary": "Stocks rose in a shortened Christmas Eve session, with the [[S&P 500]] up 0.71% to 7430.93, because the US and China extended their [[trade truce]] through July 10 and investors liked fresh talk of AI spending. The Dow gained 0.86% and the Nasdaq 0.63%, and the [[VIX]], which measures how nervous traders are, fell 5.48% to 14.82, a calm reading. The catch is that this week's inflation report was hot, with [[core inflation]] at a three-year high, so the [[10-year yield]] held at 5.03% and traders still expect the Fed to lean toward more rate hikes. Meanwhile the dollar slipped 0.29% as the Chinese yuan strengthened on the truce, and oil edged down 0.44% to $80.93 after Trump ruled out immediate military action against Iran. Holiday trading is thin, so moves can look bigger than the conviction behind them.",
+  "one_thing": "Stocks looked past the hottest core inflation in three years because trade and AI news was friendlier, but a 10-year yield sitting at 5.03% is the market's reminder that the inflation fight isn't over. If inflation keeps leaking into services and wages, central banks will have to keep raising [[interest rates]], and that is the thing most likely to end this calm.",
+  "cross_asset": {
+    "stocks": "The S&P 500, Dow and Nasdaq all rose, so this was a broad rally and not just a handful of big names. The trade truce extension lifted sentiment because a trade fight with China would hurt companies that sell and build things globally, and a report that SpaceX may spend about $250 billion on AI chips helped Nvidia and the AI group. With the VIX down to 14.82, traders are paying little for protection, which is typical in a thin holiday session but also means there is less cushion if bad news shows up.",
+    "rates": "The 10-year yield was unchanged at 5.03%, and the 2-year sits at 4.85%, so the 10-year is a bit under 20 basis points above it. A yield is like the interest rate on a loan to the government, so a 10-year above 5% keeps [[mortgage]] and business borrowing costs high even though the Fed's own rate is 4.125%. Yields didn't move today because the hot inflation data was already priced in and the bond market was quiet on the holiday.",
+    "fx": "The [[dollar index]] fell 0.29% to 106.06 because the yuan gained on the truce, which pulled money away from the dollar, though the hot inflation data limited the drop. The dollar is still heading for its best year since 2022 because the Fed is raising rates while many other central banks are lower. USD/JPY rose 0.12% to 161.81, so the yen stayed weak, and it's not obvious why it slipped on a day the broader dollar fell.",
+    "commodities": "WTI crude slipped 0.44% to $80.93 after Trump ruled out immediate military action against Iran, which eased fears of new supply disruptions. Oil is still up about 40% for the year, so a small dip changes little for gasoline and inflation. Gold rose 0.78% to 3646.7, and a softer dollar usually helps because gold gets cheaper for buyers using other currencies, though the headlines don't give a clear reason for today's move."
+  },
+  "storylines": [
+    {
+      "name": "Central banks vs energy inflation",
+      "status": "developing",
+      "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and since then central banks have been trying to tell whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England is at 4%, and the ECB's deposit rate rose to 2.75% from today.",
+      "today": "Core PCE inflation, the Fed's preferred gauge, hit a three-year high and came in hotter than economists expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said in an interview that euro area inflation of almost 4% is almost twice the target, that the ECB can't undo an energy shock but can limit its spread, and that whether to hike again in March depends on services prices and wage deals. She also said there are only initial signs of wage effects so far, and she leaves the ECB on January 3 for a job at the IMF. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
+      "market_link": "Core inflation rose, which means the Fed may need to keep raising rates, so short-term yields stay high and the 10-year holds above 5%. Higher yields make borrowing for homes and businesses more expensive, which slows spending over time. Higher US rates also attract money to the dollar, which is one reason the dollar is heading for its best year since 2022.",
+      "next_chapter": "The ECB's March decision, the January readings on services prices and wage deals in Europe, and the next US inflation reports will show whether this is a one-time energy jump or a lasting problem. A new face on the ECB board after Schnabel leaves is also worth watching.",
+      "note": [
+        "The big idea is that an energy price shock is now showing up in core inflation, which is the part central banks care about most because it reflects broad price pressure and not just oil.",
+        "That matters because central banks can't make oil cheaper, but they can raise rates to stop higher costs from turning into higher wages and prices everywhere, and that is what the Fed, ECB and Bank of England are doing.",
+        "Schnabel said the ECB has learned it can't just look through a supply shock if it makes inflation stick, which is the same lesson the Fed seems to be applying.",
+        "A line you could say out loud is that the debate has moved from whether oil prices are fading to whether inflation has already spread beyond energy."
+      ],
+      "headlines": [
+        {
+          "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+          "source": "CNBC Economy",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+        },
+        {
+          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+        },
+        {
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+        },
+        {
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+        },
+        {
+          "title": "Philip R. Lane: The December 2026 monetary policy decision",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+        },
+        {
+          "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-gain-dollar-retreats-052655702.html"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+        },
+        {
+          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+        },
+        {
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+        }
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "AI trade jitters",
+      "status": "developing",
+      "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a four-day bounce, which ended when the House passed a bill to tighten limits on US technology sales to China.",
+      "today": "Nvidia climbed after a report that SpaceX plans about $250 billion of AI chip spending, and Jefferies analysts said SpaceX's spending is key to reviving power stocks as well. Trump also extended the US-China trade truce through July 10, and a Reuters headline said he is set to sign the chip crackdown even though he had warned earlier that broad restrictions could hurt markets, so where the bill ends up is still not fully clear. Even after today, Nvidia is down about $1.2 trillion in value for 2026, according to one headline.",
+      "market_link": "A huge buyer like SpaceX means more demand for chips, which helps Nvidia and its suppliers, and since Nvidia is such a large piece of the S&P 500, it lifts the whole index. More AI buildout also means more electricity demand, which is why power stocks are mentioned. The risk is that export limits on China could cut chip sales abroad, which would hurt the same stocks.",
+      "next_chapter": "A decision by Trump on the chip export bill, any change in the US-China truce before July 10, and more word on whether the SpaceX chip spending is real.",
+      "note": [
+        "The big idea is that AI spending news is still the main driver of the stock market because so few companies carry so much of the index.",
+        "Today's lift came from a new source of demand (SpaceX) and calmer trade talks, which shows how quickly sentiment can swing between worry and excitement.",
+        "The trade truce is a short-term fix with a July 10 deadline, so it eases pressure now without removing the risk.",
+        "A line you could say is that AI chips are caught between booming demand and government limits on who can buy them."
+      ],
+      "headlines": [
+        {
+          "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014\u00a0and these stocks could benefit",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+          "source": "Yahoo (stocks)",
+          "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "source": "Yahoo (stocks)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+          "source": "Yahoo (stocks)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/"
+        },
+        {
+          "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+          "source": "Yahoo (dollar)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
+        },
+        {
+          "title": "Update: US Equity Indexes End Higher as China Trade Truce Extension Fuels Christmas Rally",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-181839156.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+          "source": "Yahoo (gold)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Iran war and oil",
+      "status": "fading",
+      "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
+      "today": "Oil settled little changed, with WTI down 0.44% at $80.93, after Trump ruled out immediate military action against Iran, which eased worries about further supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
+      "market_link": "When military action looks less likely, traders pay less of a safety premium for oil, so prices drift lower. Cheaper oil means cheaper gasoline and shipping costs, which helps cool headline inflation, and that gives bond yields a reason to ease. The catch is that oil is still very high compared with a year ago, so the inflation effect is only partly fading.",
+      "next_chapter": "Any new attacks on energy facilities, Hegseth's possible January testimony, and Goldman's view on 2027 supply and demand.",
+      "note": [
+        "The big idea is that the oil risk premium is shrinking because Trump delayed any new military action, but oil is still up roughly 40% on the year.",
+        "That matters because oil feeds directly into gasoline and heating costs, which is why headline inflation rose in the first place.",
+        "Cheaper oil helps headline inflation but does nothing about core inflation, which is the part that was hot this week.",
+        "A line you could say is that oil is giving central banks a little help, but not enough to stop them worrying about core prices."
+      ],
+      "headlines": [
+        {
+          "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+        },
+        {
+          "title": "BC-OILS",
+          "source": "Yahoo (oil)",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016009.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Yen defense",
+      "status": "developing",
+      "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency.",
+      "today": "USD/JPY rose 0.12% to 161.81, so the yen stayed weak even though the dollar fell against most other currencies. Minutes from the Bank of Japan's October meeting show policymakers agree they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
+      "market_link": "The Bank of Japan's rate is 1.25% while the Fed's is 4.125%, a gap of nearly 2.9 percentage points, so borrowing yen to hold dollars still pays. That keeps the yen weak, and a weak yen makes imports like oil more expensive for Japan. If the yen suddenly strengthened, traders unwinding the carry trade could force selling in other markets.",
+      "next_chapter": "Whether the Bank of Japan moves faster on rates, any new yen-buying by Japan's government near 162, and whether US rate hikes slow.",
+      "note": [
+        "The big idea is that the yen is weak because Japanese interest rates are far lower than US rates, and Japan's rate hikes so far haven't closed that gap.",
+        "A weak yen makes everything Japan imports, especially oil, more expensive, which is why the government keeps threatening to step in.",
+        "The BOJ minutes show the central bank wants to keep raising rates, which would slowly narrow the gap that drives the carry trade.",
+        "A line you could say is that the yen won't recover until US and Japanese interest rates move closer together."
+      ],
+      "headlines": [
+        {
+          "title": "BC-US-Foreign Exchange",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/bc-us-foreign-exchange-150023601.html"
+        },
+        {
+          "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-gain-dollar-retreats-052655702.html"
+        },
+        {
+          "title": "How Citi sees the U.S. dollar trading next",
+          "source": "Yahoo (yen)",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/citi-sees-u-dollar-trading-153618143.html"
+        }
+      ],
+      "articles": [],
+      "first_seen": "2026-11-09"
+    }
+  ],
+  "stories": [
+    {
+      "tag": "Inflation -> Fed",
+      "title": "Core inflation hits a three-year high and the Fed stays in hiking mode",
+      "what": "Core PCE, the Fed's preferred inflation measure, accelerated to a three-year high and came in hotter than economists expected. Headlines said the hot reading kept expectations of further Fed tightening in play, and the 10-year yield held at 5.03%.",
+      "why": "Core inflation leaves out food and energy, so a jump there means price pressure is spreading beyond oil. For a normal person that means mortgage rates and car loans stay expensive for longer, and it makes the Fed less likely to cut anytime soon.",
+      "watch": "The next inflation and jobs reports in January, and whether services prices keep rising."
+    },
+    {
+      "tag": "US-China -> chips",
+      "title": "Trade truce extended through July 10 while the chip bill hangs in the balance",
+      "what": "The US and China extended their trade truce, and Trump said the US plans to avoid further escalation. A Reuters headline said he is set to sign the chip export crackdown, even though he warned earlier that broad restrictions could hurt markets.",
+      "why": "A trade fight with China can raise costs for companies and slow global growth, so an extension calms the market. It also helped the Chinese yuan, which is part of why the dollar slipped.",
+      "watch": "Whether Trump signs the Export Controls Modernization Act and what the final rules say about advanced AI chips."
+    },
+    {
+      "tag": "AI capex",
+      "title": "A reported $250 billion SpaceX chip order puts Nvidia back in the spotlight",
+      "what": "A report said SpaceX may spend about $250 billion on AI chips, and Jefferies analysts said SpaceX could be the biggest contributor to the AI buildout and could revive power stocks. Nvidia climbed on the news.",
+      "why": "A huge new customer would show that AI demand still has room to grow, which matters because AI stocks make up so much of the S&P 500. The catch is that the figure is only reported, and Nvidia is still down about $1.2 trillion in value this year.",
+      "watch": "Confirmation of the order, and whether other big spenders follow with their own plans."
+    },
+    {
+      "tag": "Oil -> inflation",
+      "title": "Oil eases as Trump rules out immediate action against Iran",
+      "what": "WTI fell 0.44% to $80.93, and headlines described oil as little changed after Trump said no immediate military action is planned. Crude is still set for roughly a 40% gain this year.",
+      "why": "Lower fear of new supply cuts means a smaller safety premium in the oil price, which helps gasoline prices and headline inflation. Because oil is still high for the year, the relief is modest.",
+      "watch": "Any new attacks on energy sites and the January debate over Hegseth's testimony."
+    },
+    {
+      "tag": "Fed -> dollar",
+      "title": "The dollar is heading for its best year since 2022",
+      "what": "The dollar index slipped 0.29% to 106.06 on Christmas Eve, but headlines said it is still on course for its strongest year since 2022 because the Fed is raising rates. The yuan's gain after the truce extension helped pull the dollar down today.",
+      "why": "A strong dollar makes imports cheaper for Americans but makes dollar debts harder to repay for countries and companies that borrowed in dollars. It also pressures currencies like the yen, which is why Japan keeps stepping in.",
+      "watch": "Citi's view that the dollar could break higher in early 2027 before fading, and any shift in Fed rate expectations."
+    }
+  ],
+  "under_the_radar": [
+    {
+      "title": "China's record-low bond yields raise Japan-style stagnation fears",
+      "what": "A CNBC report said China's government bond yields are at record lows because households are saving instead of spending and businesses are reluctant to borrow, so extra cash keeps flowing into government bonds.",
+      "chain": "If people and companies in the world's second-largest economy don't spend, demand for commodities and imported goods could stay soft, which would hold down prices for things like industrial metals. Low yields at home could also push Chinese investors to look for better returns abroad, which could add demand for bonds elsewhere. Japan lived through years of weak demand and very low rates, so investors worry China may be heading the same way.",
+      "watch": "Chinese yields falling further, weak spending data, or new government stimulus aimed at getting households to spend.",
+      "note": [
+        "The big idea is that Chinese households and companies are choosing to save, which pushes bond yields down and signals weak demand.",
+        "This matters globally because China is a huge buyer of raw materials and goods, so weak demand there can hold down prices for those things.",
+        "The comparison to Japan means a long period of low growth and low interest rates that is hard to escape.",
+        "A line you could say is that record-low Chinese yields are a sign of weak demand, not strength."
+      ]
+    },
+    {
+      "title": "The Fed and ECB both lean on bank capital rules",
+      "what": "The Fed said the extra capital requirement for the biggest banks will stay at 2026 levels through the end of 2027 until a new rule starts on January 1, 2028. Separately, the ECB said it supports banks building releasable capital buffers early and gradually.",
+      "chain": "Capital is the cushion a bank keeps to absorb losses, so keeping the Fed's rule steady lets big banks plan their lending without sudden changes. The ECB's approach is like saving rain money now so that in a crisis authorities can release the buffer and let banks keep lending. If rates keep rising, borrowers could struggle, so these cushions matter more.",
+      "watch": "Signs of rising loan losses at banks, or any change in how fast the ECB wants buffers built.",
+      "note": [
+        "The big idea is that regulators are setting up bank cushions ahead of time while interest rates are high.",
+        "The Fed's choice to hold requirements steady avoids surprise changes, and the ECB's releasable buffers are designed to be used when times get hard.",
+        "This matters for credit because banks with strong cushions are more able to keep lending in a downturn.",
+        "A line you could say is that the ECB wants banks to build the cushion in good times so it can be released in bad times."
+      ]
+    },
+    {
+      "title": "Reciprocal deposits pass $500 billion",
+      "what": "A St. Louis Fed piece said reciprocal deposits at US banks topped $500 billion for the first time in the third quarter, reaching $503.4 billion, up 14.4% from a year ago. Community and regional banks hold 82% of them.",
+      "chain": "Reciprocal deposit networks let a bank spread a large customer's money across many banks in $250,000 pieces so all of it is covered by deposit insurance. That helps smaller banks keep big depositors who might otherwise move to giant banks, so it supports stability after the 2023 bank failures. If deposit worries came back, these networks could be a key reason smaller banks hold on to funding.",
+      "watch": "Any new stress at regional banks, or rule changes that reclassify these deposits as less risky.",
+      "note": [
+        "The big idea is that banks are using networks to make large deposits fully insured, and the practice has grown to more than $500 billion.",
+        "It started growing fast after the 2023 collapses of Silicon Valley Bank and Signature Bank because large depositors wanted full protection.",
+        "These deposits now make up 7.5% of total deposits at community and regional banks, up from 1.4% in 2018, so small banks depend on them.",
+        "A line you could say is that reciprocal deposits are how smaller banks compete with giant banks for big depositors."
+      ]
+    }
+  ],
+  "deep_dive": [
+    {
+      "why_now": "Isabel Schnabel is leaving the ECB on January 3, and her interview was published today, just days after the ECB raised its deposit rate to 2.75%. It is one of the clearest looks at how the ECB is thinking about energy-driven inflation and a possible March hike.",
+      "key_points": [
+        "Schnabel said euro area inflation of almost 4% is almost twice the ECB's target, and that monetary policy can't undo an energy shock but can limit its spread through the whole basket of goods and services.",
+        "She said the ECB can no longer simply look through supply shocks if they lead to persistently higher inflation, and that it reacted faster this time because of lessons from the last round.",
+        "On a possible March hike, she said the decision will depend on services price increases at the turn of the year and on wage agreements.",
+        "She said the indirect effects of energy on other prices are already visible, but only initial signs of second-round effects through wages have appeared, and so far they are contained."
+      ],
+      "market_angle": "Euro rates and the euro are the most exposed. Higher services prices or bigger wage deals would raise odds of a March hike, which would push short-term euro yields and the euro higher. Calm wage data would do the opposite.",
+      "trade_idea": "A desk might pay fixed in short-dated euro interest rate swaps to bet that the ECB raises rates again in March. The main risk is that services prices and wage deals come in calmer than feared, which would take the hike out of the price quickly.",
+      "note": [
+        "The big idea is that the ECB sees inflation of almost 4% and treats wage behavior as the deciding factor for what comes next.",
+        "Second-round effects means higher energy costs turning into higher wages and then higher prices again, and that is the loop central banks most want to stop.",
+        "Because only initial signs have shown up so far, the ECB's March decision is still open, which keeps traders watching the data closely.",
+        "A line you could say is that the ECB's next move depends on whether wages and services prices confirm the leak from energy."
+      ],
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+    },
+    {
+      "why_now": "Core inflation just hit a three-year high, so it matters why prices are rising beyond energy. This NY Fed review points to tariffs as one clear cause that adds to price pressure.",
+      "key_points": [
+        "The most-read post of the year found that US importers and consumers, not foreign exporters, paid nearly all of the cost of the new tariffs, with importers bearing 94% from January to August 2025 and 86% by November.",
+        "An update using data through February 2026 found tariffs passed through almost one for one to import prices, and added 2.9 percentage points to goods price inflation, while goods prices would have slightly fallen without them.",
+        "Looking ahead to September 2027, the authors said tariffs would leave price levels higher, but their effect on inflation would fade.",
+        "Other top posts described a K-shaped economy where higher-income households' spending grows faster than others, and noted that younger workers face higher unemployment in jobs that can be done remotely."
+      ],
+      "market_angle": "This points to goods inflation that stays elevated for a while, which supports high Treasury yields and a stronger dollar, and could cap how much central banks can ease. If the fade the authors expect arrives, it would eventually help bonds.",
+      "trade_idea": "A desk might buy US inflation-linked bonds against regular Treasuries, betting that expected inflation stays high. The main risk is that the tariff effect fades as the authors expect and energy keeps falling, which would pull inflation expectations lower.",
+      "note": [
+        "The big idea is that tariffs are being paid for by US companies and shoppers, which pushes goods prices up.",
+        "That matters because it is one source of the core inflation that central banks are worried about, separate from oil.",
+        "The authors expect the tariff effect on the inflation rate to fade by late 2027, though prices will stay at a higher level.",
+        "A line you could say is that tariffs are a tax on US buyers, and that is part of why inflation has been so stubborn."
+      ],
+      "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+      "source": "NY Fed Liberty Street",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "Friday, Dec. 25",
+      "event": "Christmas Day closures for US financial markets, banks and mail",
+      "why": "Markets are closed, so any news over the holiday will only show up in prices when trading restarts, which can cause bigger moves in thin conditions."
+    },
+    {
+      "when": "Jan. 3",
+      "event": "Isabel Schnabel leaves the ECB's Executive Board",
+      "why": "It changes the ECB's leadership just before the first big data on services prices and wages, so traders will look for any shift in tone."
+    },
+    {
+      "when": "Pending",
+      "event": "Trump's decision on the Export Controls Modernization Act for advanced AI chips",
+      "why": "It will decide how much of Nvidia's and other chipmakers' business with China is at risk, which matters for the AI trade."
+    },
+    {
+      "when": "March",
+      "event": "ECB Governing Council decision on whether to raise rates again",
+      "why": "It will show whether the ECB thinks energy inflation is spreading through wages and services, and it will move euro rates and the euro."
+    },
+    {
+      "when": "July 10",
+      "event": "Expiry of the extended US-China trade truce",
+      "why": "The market's calm on trade is tied to this date, so any sign of trouble before then could return fear to stocks and the yuan."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Core PCE inflation",
+      "def": "It is the Fed's favorite price gauge with food and energy removed, like checking your health by looking at a long-term trend and not one bad day."
+    },
+    {
+      "term": "Second-round effects",
+      "def": "It is when higher energy costs lead workers to ask for higher pay and companies to raise prices again, like a stone's ripples spreading across a pond."
+    },
+    {
+      "term": "VIX",
+      "def": "It is a gauge of how much traders expect stocks to swing, like a storm warning meter where low numbers mean calm skies."
+    },
+    {
+      "term": "Yield curve",
+      "def": "It compares interest rates on short and long government loans, like checking whether a bank pays more for a one-year deposit than a ten-year one."
+    },
+    {
+      "term": "Releasable capital buffer",
+      "def": "It is extra money banks set aside that authorities can free up in a crisis, like a rainy-day fund you can open when a storm hits."
+    },
+    {
+      "term": "Export controls",
+      "def": "They are government limits on what technology companies can sell abroad, like a store being told it can't sell certain items to certain customers."
+    }
+  ],
+  "cross_asset_notes": [
+    "The big idea is that stocks rose on trade and AI optimism while bonds held at high yields, so the market is cheerful on growth but still worried about inflation.",
+    "The trade truce extension helped stocks and the yuan at the same time, which weakened the dollar a bit, showing how one headline can move several markets.",
+    "The 10-year yield at 5.03% sits well above the Fed's 4.125% rate, which suggests investors expect rates to stay high or go higher, and it keeps mortgage and business borrowing expensive.",
+    "Oil's small dip and gold's gain were modest, so the commodity moves added little to the story today, and holiday thin trading means moves may not be reliable.",
+    "A line you could say is that stocks are celebrating the holidays while bonds are still pricing a stubborn inflation problem."
+  ],
+  "take": "Core inflation hit a three-year high, the Fed is at 4.125%, and the 10-year Treasury yield is sitting at 5.03%. Would you bet that the 10-year yield will be higher or lower three months from now, and what is your reasoning? Tell us what single piece of data would prove you wrong.",
+  "glossary": {
+    "10-year yield": {
+      "def": "It is the interest rate the US government pays to borrow money for ten years, and it sets the tone for many other long-term loan rates. When the yield goes up, borrowing gets more expensive for homes and businesses.",
+      "analogy": "It is like the interest rate on a ten-year loan you make to the government, where a higher rate means lenders are asking for more to wait that long.",
+      "today": "The 10-year yield held at 5.03% (unchanged) after a hot inflation report, which tells you bond traders still expect interest rates to stay high."
+    },
+    "S&P 500": {
+      "def": "It is an index that tracks 500 of the biggest US companies, and it is the most common way to measure how the US stock market is doing. Because the biggest companies count the most, a few AI giants can move the whole index.",
+      "analogy": "It is like a class average where the biggest students' grades count the most.",
+      "today": "The S&P 500 rose 0.71% to 7430.93 in a shortened Christmas Eve session, helped by the trade truce extension and AI spending news."
+    },
+    "VIX": {
+      "def": "It is a gauge of how much traders expect US stocks to swing over the next month, based on what they pay for protection against drops. A low number means traders feel calm, and a high number means they feel nervous.",
+      "analogy": "It is like a storm warning meter where a low reading means clear skies.",
+      "today": "The VIX fell 5.48% to 14.82, a calm reading, though thin holiday trading can make calm look bigger than it really is."
+    },
+    "carry trade": {
+      "def": "It is a trade where you borrow in a currency with low interest rates and put the money into one that pays more, keeping the difference as profit. The trade pushes down the currency you borrowed.",
+      "analogy": "It is like borrowing from a bank that charges almost nothing and parking the cash in a savings account that pays much more.",
+      "today": "The carry trade is why USD/JPY rose 0.12% to 161.81 even though the dollar fell against most other currencies, because yen rates are far below dollar rates."
+    },
+    "core inflation": {
+      "def": "It is the rate of price increases with food and energy taken out, because those two swing a lot from month to month. Central banks watch it closely because it shows whether price pressure is spreading across the whole economy.",
+      "analogy": "It is like checking your health by looking at your long-term trend and not one bad day.",
+      "today": "Core PCE inflation, the Fed's favorite version, reached a three-year high and came in hotter than economists expected, which keeps pressure on the Fed to stay tough."
+    },
+    "dollar index": {
+      "def": "It is a score that shows how the US dollar is doing against a basket of major currencies like the euro, yen and pound. When it rises, the dollar is getting stronger.",
+      "analogy": "It is like a team's overall ranking that combines its results against several rivals.",
+      "today": "The dollar index fell 0.29% to 106.06 as the Chinese yuan gained on the trade truce, but it is still heading for its best year since 2022."
+    },
+    "headline inflation": {
+      "def": "It is the overall rate of price increases, including food and energy. It moves a lot when oil prices change, because gasoline and heating costs count in the total.",
+      "analogy": "It is like your whole grocery and gas bill, while core inflation is the same bill with the groceries that swing in price taken out.",
+      "today": "Oil slipped 0.44% to $80.93, which helps headline inflation a little, but crude is still up about 40% this year so the relief is modest."
+    },
+    "interest rates": {
+      "def": "They are the price of borrowing money, shown as a percentage of the loan you pay each year. Central banks set the shortest-term rate, and markets set longer-term rates like the 10-year yield.",
+      "analogy": "It is like the rental fee you pay for using someone else's money.",
+      "today": "The Fed's rate is 4.125% and the ECB's deposit rate rose to 2.75% today, and hot inflation data means traders think more increases could come."
+    },
+    "mortgage": {
+      "def": "It is a loan used to buy a home, paid back over many years with interest. Mortgage rates tend to follow long-term yields like the 10-year Treasury yield.",
+      "analogy": "It is like a very long rent-to-own payment plan with the bank where the interest rate decides how big each monthly bill is.",
+      "today": "With the 10-year yield sitting at 5.03%, mortgage borrowing stays expensive, which is one way high inflation and high rates reach everyday households."
+    },
+    "neocloud": {
+      "def": "It is a company that rents out computing power for AI, often using lots of borrowed money to buy chips and build data centers. These firms depend on steady demand and cheap financing to survive.",
+      "analogy": "It is like a landlord who borrows heavily to build apartment buildings and hopes tenants show up to pay the rent.",
+      "today": "Worries about neocloud firms helped drive the December wipeout of about $4 trillion, so today's report of a huge SpaceX chip order lifted sentiment about AI demand."
+    },
+    "trade truce": {
+      "def": "It is an agreement between countries to pause new tariffs or trade restrictions for a set time. It lowers the risk of a trade fight, but it can end when the deadline passes.",
+      "analogy": "It is like a ceasefire in a fight that gives both sides time to talk but doesn't settle the argument.",
+      "today": "The US and China extended their trade truce through July 10, which lifted stocks and the Chinese yuan and helped push the dollar lower."
+    }
+  },
+  "market_chains": [
+    {
+      "title": "Rates",
+      "steps": [
+        {
+          "label": "Core inflation runs hot",
+          "explain": "The Fed's preferred price gauge hit a three-year high and beat forecasts.",
+          "detail": "[[Core inflation]] leaves out food and energy, so a hot reading means price pressure is spreading beyond oil. That is exactly what central banks feared when the Iran war pushed energy costs up.",
+          "icon": "inflation",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Fed hike bets stay alive",
+          "explain": "Traders think the Fed may need to keep raising its rate.",
+          "detail": "The Fed's rate is 4.125%, and a hot reading makes it harder to argue that rate increases are finished. Headlines said expectations of further tightening stayed in play, so traders did not move toward cuts.",
+          "icon": "bank",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "10-year yield holds at 5.03%",
+          "explain": "Long-term borrowing costs stayed high and did not fall.",
+          "detail": "The [[10-year yield]] was unchanged on the day, which means the hot data did not push it higher or lower. Holding above 5% shows bond traders still expect [[interest rates]] to stay high for a long time.",
+          "icon": "chart_up",
+          "direction": null,
+          "board_label": "10Y yield",
+          "value": 5.03,
+          "change": 0,
+          "unit": "bp",
+          "dir": "flat"
+        },
+        {
+          "label": "Borrowing stays expensive",
+          "explain": "Loans for homes and businesses stay costly.",
+          "detail": "A [[mortgage]] rate follows long-term yields, so a 10-year above 5% keeps home loans pricey. Businesses also pay more to borrow, which slows spending and hiring over time.",
+          "icon": "house",
+          "direction": "up",
+          "board_label": null
+        }
+      ],
+      "links": [
+        "which means",
+        "so",
+        "and that means"
+      ]
+    },
+    {
+      "title": "Trade",
+      "steps": [
+        {
+          "label": "Truce extended to July 10",
+          "explain": "The US and China agreed to keep their trade pause going.",
+          "detail": "The [[trade truce]] lowers the risk of new tariffs on goods moving between the two countries. Trump also said the US plans to avoid further escalation, which calmed traders.",
+          "icon": "news",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Yuan strengthens",
+          "explain": "The Chinese currency gained as trade fears faded.",
+          "detail": "Less fear of a trade fight made China's currency more attractive to hold. Headlines credited the yuan's gain for part of the dollar's slip.",
+          "icon": "globe",
+          "direction": "up",
+          "board_label": null
+        },
+        {
+          "label": "Dollar index slips",
+          "explain": "The dollar fell against a basket of major currencies.",
+          "detail": "The [[dollar index]] fell 0.29% to 106.06 as money moved a little away from the dollar. Hot US inflation data limited the drop, because it kept Fed hike bets alive.",
+          "icon": "dollar",
+          "direction": "down",
+          "board_label": "Dollar index",
+          "value": 106.06,
+          "change": -0.29,
+          "unit": "%",
+          "dir": "down"
+        },
+        {
+          "label": "Stocks rise and fear fades",
+          "explain": "Calmer trade talks helped stocks and lowered nervousness.",
+          "detail": "The [[S&P 500]] gained 0.71% to 7430.93, and the [[VIX]] fell 5.48% to 14.82. Talk of big AI chip spending added to the good mood, though thin holiday trading makes the move less reliable.",
+          "icon": "chart_up",
+          "direction": "up",
+          "board_label": "S&P 500",
+          "value": 7430.93,
+          "change": 0.71,
+          "unit": "%",
+          "dir": "up"
+        }
+      ],
+      "links": [
+        "which lifted",
+        "so",
+        "and also"
+      ]
+    },
+    {
+      "title": "Oil",
+      "steps": [
+        {
+          "label": "Trump rules out quick action",
+          "explain": "He said no immediate military action is planned against Iran.",
+          "detail": "The Iran war cut oil supply earlier this year, so any new attack raises fear of more lost barrels. Pushing back military action lowers that fear.",
+          "icon": "news",
+          "direction": null,
+          "board_label": null
+        },
+        {
+          "label": "Safety premium shrinks",
+          "explain": "Traders pay less extra for oil as a hedge against disruption.",
+          "detail": "When the chance of new supply cuts falls, the fear built into the price fades. Oil still held up because it is on track for a gain of about 40% this year.",
+          "icon": "oil",
+          "direction": "down",
+          "board_label": null
+        },
+        {
+          "label": "WTI dips 0.44%",
+          "explain": "US crude slipped to $80.93.",
+          "detail": "A small dip like this does little to change gasoline prices on its own. It only slightly eases pressure on [[headline inflation]].",
+          "icon": "oil",
+          "direction": "down",
+          "board_label": "WTI crude",
+          "value": 80.93,
+          "change": -0.44,
+          "unit": "%",
+          "dir": "down"
+        },
+        {
+          "label": "Core inflation stays the worry",
+          "explain": "Cheaper oil does not fix the hot core reading.",
+          "detail": "Oil feeds into headline numbers first, but core inflation was the part that came in hot this week. That is why central banks still sound cautious even when oil eases.",
+          "icon": "inflation",
+          "direction": null,
+          "board_label": null
+        }
+      ],
+      "links": [
+        "which means",
+        "so",
+        "but"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "The Fed's rate is 4.125% but the 10-year yield is 5.03%. What does that gap best suggest?",
+      "options": [
+        "Investors expect the Fed to start cutting rates very soon",
+        "Investors expect interest rates to stay high or rise more",
+        "Investors think the Fed's rate is set too high for growth",
+        "Investors are buying long bonds as a safe place to hide"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "A long-term yield above the Fed's rate means bond buyers want extra pay because they expect rates to stay high or climb, especially after the hot core inflation reading."
+    },
+    {
+      "type": "mc",
+      "topic": "stocks",
+      "q": "The Dow gained 0.86% while the Nasdaq gained 0.63%. What does that gap best suggest?",
+      "options": [
+        "A rising VIX had held back the more speculative stocks",
+        "The rally was broad and not only driven by big tech names",
+        "AI chip stocks alone were carrying the whole market higher",
+        "Investors were moving money from stocks into safer assets"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "The Dow has fewer tech names than the Nasdaq, so its bigger gain shows the rally spread widely. The VIX actually fell 5.48%, so nervousness was easing."
+    },
+    {
+      "type": "mc",
+      "topic": "central_banks",
+      "q": "What did Isabel Schnabel say would most shape the ECB's decision on a possible hike in March?",
+      "options": [
+        "How far oil falls after Trump's comments about Iran",
+        "Services price increases and wage agreements in Europe",
+        "Whether AI spending slows Europe's technology sector",
+        "The size of the Fed's next move and the dollar's level"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "She said the ECB needs to see if energy costs are leaking into wages and services, because only initial signs of wage effects have shown up so far."
+    },
+    {
+      "type": "mc",
+      "topic": "storylines",
+      "q": "Nvidia is down about $1.2 trillion in value for 2026, so what explains its climb today?",
+      "options": [
+        "S&P restored its credit rating to AA after the investigation",
+        "Nvidia named an interim chief operating team to calm investors",
+        "A report said SpaceX plans about $250 billion of AI chip buying",
+        "The House dropped the bill that limits chip sales to China"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "The SpaceX report suggested a huge new buyer of AI chips, which eased worries about demand. The credit rating cut and the export bill were still hanging over the stock."
+    },
+    {
+      "type": "mc",
+      "topic": "fx",
+      "q": "USD/JPY rose 0.12% to 161.81 even though the dollar index fell. Which explanation fits best?",
+      "options": [
+        "Japan's record oil bill makes foreign buyers want its yen",
+        "The Bank of Japan has been cutting its rate toward zero",
+        "Traders borrow cheap yen to hold dollars that pay far more",
+        "Japan's government is buying dollars to help its exporters"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "The Bank of Japan's 1.25% rate is far below the Fed's 4.125%, so the carry trade keeps pushing the yen down. Japan's intervention is selling dollars, not buying them."
+    },
+    {
+      "type": "mc",
+      "topic": "map",
+      "q": "China's government bond yields hit record lows. What does the CNBC story say that most likely signals?",
+      "options": [
+        "Households and firms are spending freely and borrowing heavily",
+        "The Chinese central bank is raising rates to cool inflation",
+        "Savers and businesses are holding back and parking cash in bonds",
+        "Foreign investors are selling Chinese stocks to buy local bonds"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "Households are saving and companies are reluctant to borrow, so extra cash flows into government bonds and pushes yields down, which raises fears of Japan-style stagnation."
+    },
+    {
+      "type": "mc",
+      "topic": "rates",
+      "q": "NY Fed research said tariffs added 2.9 percentage points to goods inflation by February 2026. Who mostly paid for them?",
+      "options": [
+        "Foreign exporters cut their prices to absorb most of it",
+        "Foreign producers and US buyers shared the cost evenly",
+        "US importers and consumers paid nearly all of the cost",
+        "The US government paid it through lower federal spending"
+      ],
+      "answer": 2,
+      "items": [],
+      "explain": "The authors found tariffs passed through almost one for one to import prices, with US importers bearing 86% to 94% of the burden, which is one source of core inflation."
+    },
+    {
+      "type": "tf",
+      "topic": "terms",
+      "q": "The VIX fell 5.48% to 14.82, which means traders were paying more for protection against stock drops.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "A falling VIX means traders were paying less for protection, which signals calm. The catch is that holiday trading is thin, so calm can be misleading."
+    },
+    {
+      "type": "tf",
+      "topic": "fx",
+      "q": "The dollar index fell 0.29% mainly because the yuan strengthened after the trade truce extension, though hot inflation data limited the drop.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Headlines credited the yuan's gain from the truce for the dollar's slip, while the hot inflation report kept hike bets alive and held the dollar up."
+    },
+    {
+      "type": "tf",
+      "topic": "central_banks",
+      "q": "Schnabel said the ECB will raise rates again in March because wage effects from energy are already large.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "She said the March decision depends on data, and that there are only initial signs of wage effects which have stayed contained so far."
+    },
+    {
+      "type": "tf",
+      "topic": "fx",
+      "q": "The dollar index fell today but is still heading for its strongest year since 2022 because of the Fed's rate outlook.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "A one-day dip of 0.29% does not change the yearly picture. The Fed is raising rates while many other central banks are lower, which supports the dollar."
+    },
+    {
+      "type": "updown",
+      "topic": "central_banks",
+      "q": "Early-2027 services prices and wage deals in Europe come in hotter than the ECB expected. What would short-term euro yields probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 0,
+      "items": [],
+      "explain": "Hot services and wage data would suggest energy costs are leaking into the wider economy, which raises the odds of a March hike, so short-term yields would move up."
+    },
+    {
+      "type": "updown",
+      "topic": "fx",
+      "q": "Japan sells dollars to buy yen as USD/JPY nears 162. What would USD/JPY probably do right after?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Buying yen with dollars lifts the yen and pushes USD/JPY lower. The catch is that the carry trade can pull it back up if the rate gap stays wide."
+    },
+    {
+      "type": "updown",
+      "topic": "commodities",
+      "q": "Hot inflation pushes traders to expect more Fed hikes, and the dollar firms up. What would gold probably do?",
+      "options": [
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "items": [],
+      "explain": "Gold is often seen as an inflation hedge, but higher rates and a stronger dollar make it less attractive and pricier for foreign buyers, so it would probably fall."
+    },
+    {
+      "type": "order",
+      "topic": "map",
+      "q": "Put today's trade-to-dollar chain in order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "US and China extend the trade truce through July 10",
+        "The Chinese yuan strengthens",
+        "Money moves a little away from the dollar",
+        "Dollar index falls 0.29% to 106.06"
+      ],
+      "explain": "The truce lowered trade fears, which lifted the yuan, and that pulled some money from the dollar, so the dollar index fell."
+    },
+    {
+      "type": "order",
+      "topic": "central_banks",
+      "q": "Put the second-round effect chain Schnabel described in order.",
+      "options": [],
+      "answer": 0,
+      "items": [
+        "War cuts oil supply and energy prices jump",
+        "Higher energy costs lift prices of other goods and services",
+        "Workers push for higher pay",
+        "ECB weighs another rate hike"
+      ],
+      "explain": "The energy shock first shows up as indirect price increases, then can spread into wages, and the ECB's job is to stop that loop with higher rates if it forms."
+    }
+  ],
+  "reads": [
+    {
+      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "source": "Yahoo (dollar)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
+    },
+    {
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "source": "Yahoo (oil)",
+      "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    },
+    {
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "source": "Yahoo (dollar)",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-eyes-best-since-2022-144006552.html"
+    }
+  ],
+  "date": "2026-12-24",
+  "board": [
+    {
+      "label": "S&P 500",
+      "value": 7430.93,
+      "change": 0.71,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Dow",
+      "value": 50539.15,
+      "change": 0.86,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "Nasdaq",
+      "value": 25187.15,
+      "change": 0.63,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "10Y yield",
+      "value": 5.03,
+      "change": 0,
+      "unit": "bp",
+      "dir": "flat"
+    },
+    {
+      "label": "Dollar index",
+      "value": 106.06,
+      "change": -0.29,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "USD/JPY",
+      "value": 161.81,
+      "change": 0.12,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "WTI crude",
+      "value": 80.93,
+      "change": -0.44,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Gold",
+      "value": 3646.7,
+      "change": 0.78,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
+      "label": "VIX",
+      "value": 14.82,
+      "change": -5.48,
+      "unit": "%",
+      "dir": "down"
+    }
+  ]
+}

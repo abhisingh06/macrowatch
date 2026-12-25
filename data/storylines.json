@@ -1,31 +1,31 @@
 [
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and since then central banks have been trying to tell whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England had already hiked to 4%, and forecasters now expect about 3.5% inflation in 2026 compared with 2.9% before.",
-    "today": "Today's PCE report showed core inflation at a three-year high and came in hotter than expected, which looks like exactly the leak into the wider economy that central banks were worried about. Third-quarter growth was also strong, and some reports noted that overall inflation eased as energy prices fell. The ECB's rate rise took its deposit rate to 2.75% from today, Philip Lane published his explanation of the December decision, the Fed said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early. Economists also handed out early grades for Kevin Warsh's first seven months as Fed chair.",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and since then central banks have been trying to tell whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England is at 4%, and the ECB's deposit rate rose to 2.75% from today.",
+    "today": "Core PCE inflation, the Fed's preferred gauge, hit a three-year high and came in hotter than economists expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said in an interview that euro area inflation of almost 4% is almost twice the target, that the ECB can't undo an energy shock but can limit its spread, and that whether to hike again in March depends on services prices and wage deals. She also said there are only initial signs of wage effects so far, and she leaves the ECB on January 3 for a job at the IMF. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "name": "AI trade jitters",
-    "backstory": "A handful of AI giants make up so much of the [[S&P 500]] that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a four-day bounce, which ended when the House passed the Export Controls Modernization Act to tighten limits on US technology sales to China.",
-    "today": "Chip stocks recovered after Trump warned that broad restrictions on advanced AI chip exports could hurt markets and US-China relations, and the US and China extended their trade truce through July 10 while he weighs the bill. S&P's cut of Nvidia's [[credit rating]] from AA to AA- with a negative outlook, citing management oversight, internal controls and unresolved investigations, stayed in the news, and Jensen Huang said Nvidia is building an interim chief operating team. On the other side, Nvidia now trades at 15 times earnings, which is below the S&P 500, and investor Brad Gerstner said the sell-off made Nvidia and CoreWeave too cheap to ignore.",
+    "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market, and worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion. Nvidia then jumped nearly 12% and started a four-day bounce, which ended when the House passed a bill to tighten limits on US technology sales to China.",
+    "today": "Nvidia climbed after a report that SpaceX plans about $250 billion of AI chip spending, and Jefferies analysts said SpaceX's spending is key to reviving power stocks as well. Trump also extended the US-China trade truce through July 10, and a Reuters headline said he is set to sign the chip crackdown even though he had warned earlier that broad restrictions could hurt markets, so where the bill ends up is still not fully clear. Even after today, Nvidia is down about $1.2 trillion in value for 2026, according to one headline.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before rebounding after the Houthis said they attacked Saudi energy facilities.",
-    "today": "Oil fell 3.64% to $81.27 after President Trump met Israel's new prime minister, Gadi Eisenkot, in a meeting that pushed back the timeline for any further military action in Iran. Energy stocks still edged higher late in the afternoon. Back in Washington, Sen. Jack Reed has called for Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
+    "today": "Oil settled little changed, with WTI down 0.44% at $80.93, after Trump ruled out immediate military action against Iran, which eased worries about further supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency. Japan's oil import bill in yen terms has also hit a record.",
-    "today": "USD/JPY rose 0.06% to 161.79, so the yen stayed weak despite Japan's recent rate hike. Minutes from the Bank of Japan's October meeting show policymakers agreed they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
+    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency.",
+    "today": "USD/JPY rose 0.12% to 161.81, so the yen stayed weak even though the dollar fell against most other currencies. Minutes from the Bank of Japan's October meeting show policymakers agree they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-24"
   },
   {
     "name": "US midterms and the dollar",
