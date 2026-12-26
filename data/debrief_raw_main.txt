@@ -1,257 +1,252 @@
-```json
 {
-  "headline": "Stocks lift into Christmas while bond yields stay stubbornly high",
-  "mood": "risk-on",
-  "summary": "US stocks closed higher in a thin Christmas Eve session, with the [[S&P 500]] up 0.71% to 7430.93, the Dow up 0.86% and the Nasdaq up 0.63%. Three things helped. The [[VIX]] fell 5.48% to 14.82, which means traders were paying less for crash protection, Trump extended the US-China trade truce through July 10, and oil slipped 0.44% to $80.93 after Trump ruled out immediate military action against Iran. The [[dollar index]] fell 0.29% to 106.06 because stocks rallied and the Chinese yuan strengthened, but the drop was limited because a hotter-than-expected [[core PCE]] reading keeps more Fed tightening on the table. The [[10-year yield]] stayed at 5.03%, which tells us bond traders are not relaxing about inflation even while stock traders feel festive. Gold rose 0.78% to $3,646.70, and the yen stayed weak with USD/JPY at 161.81.",
-  "one_thing": "Stocks ended the holiday week higher, but the 10-year yield is still sitting at 5.03% because core inflation hit a three-year high and central banks look ready to keep hiking. Until that inflation worry cools, any stock rally is happening on top of very expensive borrowing costs.",
-  "cross_asset": {
-    "stocks": "All three major US indexes rose, with the Dow leading at +0.86%, the S&P 500 at +0.71% and the Nasdaq at +0.63%. The lift came from the extended US-China trade truce, a falling VIX, and chip stocks like Nvidia climbing after a report that SpaceX plans about $250 billion of AI chip spending. Holiday sessions are thin, meaning fewer people are trading, so moves can look bigger or smaller than the real conviction behind them.",
-    "rates": "The 10-year yield held at 5.03% and the 2-year sat near 4.85%, so the gap between them is roughly 18 [[basis point]]s. Yields did not fall even though oil eased, because core PCE inflation came in hotter than economists expected and hit a three-year high. A 10-year yield above 5% matters to normal people because mortgage rates and business loan rates tend to follow it, so borrowing stays expensive.",
-    "fx": "The dollar index slipped 0.29% to 106.06 because strong stocks reduced the need for safe dollars and because the yuan gained on the trade truce extension. The fall was limited because the hot inflation data keeps expectations of more Fed hikes alive, and higher US rates make the dollar more attractive to hold. The yen was the exception, with USD/JPY up 0.12% to 161.81, so it stayed weak even as the dollar fell against most other currencies.",
-    "commodities": "WTI crude fell 0.44% to $80.93, a small move, after Trump ruled out immediate military action against Iran, which eased worries about new supply disruptions. Oil is still on track for a gain of about 40% this year, so it remains a big reason inflation is elevated. Gold rose 0.78% to $3,646.70, and a softer dollar usually helps gold because it becomes cheaper for buyers using other currencies, though the headlines don't give a clear reason for today's jump."
-  },
-  "storylines": [
-    {
-      "name": "Central banks vs energy inflation",
-      "status": "developing",
-      "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and central banks have been trying to figure out whether that jump fades by itself or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week.",
-      "today": "Core PCE, the Fed's preferred inflation gauge, hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said euro area inflation of almost 4% is almost twice the target, and that a March hike depends on services prices and wage deals. She added that there are only initial signs of wage effects so far, and she leaves the ECB on January 3 for a job at the IMF. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
-      "headline_ids": [7, 10, 11, 12, 13, 14, 19, 28],
-      "doc_ids": [0, 4, 5],
-      "market_link": "Hot core inflation means the Fed may need to keep raising rates, so bond investors demand a higher yield to lend, which is why the 10-year stays at 5.03%. Higher yields make mortgages and business loans more expensive, which slows the economy over time. They also make the dollar more attractive, which is why the dollar's drop today was small even though stocks rallied.",
-      "next_chapter": "The next push comes from services prices and wage deals at the turn of the year, because those show whether the energy shock is spreading. For the ECB, that data feeds straight into the March decision on another hike, now under new leadership after Schnabel leaves.",
-      "note": [
-        "The big idea is that central banks are no longer worried only about oil prices, they are worried that higher prices spread to everything else, which is what core inflation measures.",
-        "Core PCE hitting a three-year high matters because it strips out food and energy, so it suggests the problem is broadening, and that is why the Fed's 4% to 4.25% range may not be the end of the hiking.",
-        "Schnabel's point is that central banks can't fix an oil shock but can stop it from spreading through wages and services, so watch those two things for the March ECB call.",
-        "Interview line: 'The market question isn't whether oil is up, it's whether the energy shock is turning into wage and services inflation, and today's core PCE says it might be.'"
-      ]
-    },
-    {
-      "name": "AI trade jitters",
-      "status": "developing",
-      "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market. Worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and Nvidia's nearly 12% jump started a four-day bounce that ended when the House passed a bill tightening limits on US technology sales to China.",
-      "today": "Nvidia climbed after a report that SpaceX plans about $250 billion of AI chip spending, and Jefferies analysts said that spending is key to reviving power stocks as well. Trump extended the US-China trade truce through July 10, and a Reuters headline said he is set to sign the chip crackdown even though he had warned that broad restrictions could hurt markets, so the final shape of the bill is still not fully clear. Even after today, Nvidia is down about $1.2 trillion in value for 2026.",
-      "headline_ids": [24, 28, 1, 6],
-      "doc_ids": [],
-      "market_link": "A giant new buyer of AI chips means more future sales for chip makers, so their shares rise, and because those companies are so large the whole S&P 500 gets a lift. The chip crackdown pulls the other way because tighter limits on sales to China could shrink the market for those same companies. The trade truce helps in between, since it lowers the chance of a new tariff shock.",
-      "next_chapter": "The story moves when Trump actually signs the chip bill and the details show how broad the limits are. It also moves if more big spenders like SpaceX confirm their AI plans, because that would calm fears that AI spending is running out of steam.",
-      "note": [
-        "The big idea is that AI stocks are so large in the index that a worry about AI spending becomes a worry about the whole market, which is why a $4 trillion December wipeout felt so dramatic.",
-        "Today's bounce came from demand news (SpaceX's reported $250 billion of chip spending) and policy relief (the trade truce through July 10), but the chip bill could still cut into sales to China.",
-        "Nvidia is still down about $1.2 trillion for 2026, which shows today's rally is a recovery attempt and not a clean all-clear.",
-        "Interview line: 'The AI trade is a spending story and a policy story at the same time, so I watch both big customer orders and the China chip rules.'"
-      ]
-    },
-    {
-      "name": "Iran war and oil",
-      "status": "developing",
-      "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
-      "today": "Oil settled little changed, with WTI down 0.44% at $80.93, after Trump ruled out immediate military action against Iran. That eased worries about further supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
-      "headline_ids": [23],
-      "doc_ids": [],
-      "market_link": "Cheaper oil means gasoline and shipping costs ease, which should cool headline inflation, and that is seen as dovish for the Fed, meaning it reduces the pressure to hike. Less pressure to hike is mildly negative for the dollar, which is exactly what one dollar report pointed to today. The catch is that a 40% gain for the year has already fed through into prices, so a small one-day dip doesn't undo the damage.",
-      "next_chapter": "Oil moves again if there is a new attack on energy facilities or a clearer sign that the war is winding down. The congressional hearing request in January could also bring more detail about where the conflict is heading.",
-      "note": [
-        "The big idea is that oil is calmer today because Trump ruled out immediate military action against Iran, but it is still up about 40% for the year, which is the root of the inflation problem central banks are fighting.",
-        "Oil falling by 0.44% is a tiny move, so the right reading is that traders are waiting, not that the risk is gone.",
-        "The chain to remember is that lower oil means lower inflation pressure, which means less need for Fed hikes, which means a slightly weaker dollar.",
-        "Goldman saying the 2027 outlook is harder to read tells you even the big banks don't know whether supply will recover."
-      ]
-    },
-    {
-      "name": "Yen defense",
-      "status": "developing",
-      "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency.",
-      "today": "USD/JPY rose 0.12% to 161.81, so the yen stayed weak even though the dollar fell against most other currencies. Minutes from the Bank of Japan's October meeting show policymakers agree they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
-      "headline_ids": [26, 29, 30, 28],
-      "doc_ids": [],
-      "market_link": "The Fed's rate is 4.125% and the Bank of Japan's is 1.25%, a gap of almost 3 percentage points, so borrowing yen to hold dollars pays well and keeps pushing the yen down. If the Bank of Japan hikes faster, that gap shrinks and the carry trade becomes less attractive, which would lift the yen. A weaker yen also makes imports pricier for Japanese households, which is why Japan keeps reacting.",
-      "next_chapter": "The story moves if the Bank of Japan signals a quicker path to a neutral rate, or if Japan steps in again to buy yen. Citi's view suggests a yen recovery could come later, but it is not the near-term base case.",
-      "note": [
-        "The big idea is that the yen is weak because investors earn far more in dollars than in yen, so the interest rate gap is doing the work and not any single piece of news.",
-        "USD/JPY rose even on a day the dollar index fell 0.29%, which shows the yen is driven by its own story, the carry trade, and not just by dollar moves.",
-        "The Bank of Japan agreeing it must keep raising rates is the real fix, because narrowing the gap is the only thing that weakens the carry trade for good.",
-        "Interview line: 'The yen is a rate-gap story, so I watch the Bank of Japan's pace of hikes more than Japan's intervention threats.'"
-      ]
-    }
-  ],
-  "stories": [
-    {
-      "tag": "Inflation and the Fed",
-      "title": "Core inflation hits a three-year high and keeps the Fed in tightening mode",
-      "what": "Core PCE inflation accelerated to a three-year high, coming in hotter than economists expected. The Fed raised rates 12-0 last week to a range of 4% to 4.25%, and the dollar's drop today was limited because traders still see more tightening ahead.",
-      "why": "Core inflation leaves out food and energy, so a hot reading suggests the oil shock is spreading into the wider economy. That is the scenario central banks feared, and it explains why the 10-year yield is stuck at 5.03% even on a happy stock day.",
-      "watch": "Watch the next inflation reports and any Fed comments on whether more hikes are needed."
-    },
-    {
-      "tag": "ECB",
-      "title": "Schnabel says a March ECB hike depends on services prices and wages",
-      "what": "In an interview, Isabel Schnabel said euro area inflation of almost 4% is almost twice the target and that the ECB can't undo an energy shock but can limit its spread. She said only initial signs of wage effects have shown up so far, and she leaves the ECB on January 3 for the IMF.",
-      "why": "The ECB's deposit rate went up to 2.75% this week, and her comments tell us the next move is not decided and hangs on whether higher energy costs are leaking into wages. A new leadership team will make that call, which adds some uncertainty about how hawkish the ECB will be.",
-      "watch": "Watch services price readings at the turn of the year and wage agreements in Europe."
-    },
-    {
-      "tag": "Trade and tech",
-      "title": "Trade truce extended while the chip crackdown gets closer to law",
-      "what": "Trump extended the US-China trade truce through July 10, which helped the yuan strengthen, and a Reuters headline said he is set to sign a bill tightening limits on US technology sales to China. He had warned earlier that broad restrictions could hurt markets.",
-      "why": "The truce lowers the risk of new tariffs, which is good for stocks and for the dollar's rivals like the yuan. The chip bill is a new risk for chip makers that sell to China, and the mix explains why stocks rose but Nvidia is still far below where it started 2026.",
-      "watch": "Watch for the signing and for how broad the final restrictions turn out to be."
-    },
-    {
-      "tag": "Oil and the war",
-      "title": "Oil eases as Trump rules out immediate action against Iran",
-      "what": "WTI fell 0.44% to $80.93 after Trump ruled out immediate military action against Iran. Crude is still up about 40% for the year.",
-      "why": "Lower oil helps the inflation fight, because energy feeds into gas prices, shipping and goods. That's why one dollar report called the oil weakness dovish for the Fed, even though today's inflation data was still hot.",
-      "watch": "Watch for new attacks on energy facilities and for the January request to have Hegseth testify on the war."
-    },
-    {
-      "tag": "Yen and the carry trade",
-      "title": "Yen stays weak even as the dollar slips",
-      "what": "USD/JPY rose 0.12% to 161.81 while the dollar index fell 0.29%. Bank of Japan minutes showed policymakers agree they must keep raising rates.",
-      "why": "The yen is being driven by the interest rate gap between Japan and the US, not by general dollar moves. Until the gap narrows, traders have little reason to stop borrowing yen to buy dollars.",
-      "watch": "Watch for any Bank of Japan signal on a faster hike path or new Japanese buying of yen."
-    }
-  ],
-  "under_the_radar": [
-    {
-      "title": "Banks are being told to hold more capital for longer",
-      "what": "The Fed said the extra capital requirement for the largest banks stays at 2026 levels through the end of 2027, with the changes taking effect on January 1, 2028, to avoid unnecessary volatility. The ECB separately said it wants banks to build up capital buffers that can be released in a crisis early and gradually.",
-      "chain": "Capital is the cushion a bank holds against losses, so a bigger cushion makes the system safer but can leave less room for lending. With rates high and inflation sticky, banks that hold more capital may be slower to lend, which could cool borrowing in the economy a little. The Fed's choice to keep requirements steady also gives banks clarity about the rules for the next year.",
-      "watch": "Watch for bank commentary on loan growth and for any sign that tighter capital rules are limiting credit to businesses.",
-      "note": [
-        "The big idea is that regulators in the US and Europe are both preparing banks for trouble by keeping or building cushions, even while the economy is not in crisis.",
-        "The Fed is freezing the extra requirement at 2026 levels until a new rule starts in 2028, which means no surprise change for the biggest banks for now.",
-        "The ECB's 'releasable' buffers work like a rainy-day fund that can be spent when losses hit, so banks keep lending instead of freezing up.",
-        "Interview line: 'Regulators are building banking cushions in good times so they can release them in bad times.'"
-      ]
-    },
-    {
-      "title": "China's record-low bond yields raise Japan-style stagnation worries",
-      "what": "China's government bond yields have hit record lows because households are saving instead of spending and businesses are reluctant to borrow. Investors with extra cash are putting it into government bonds.",
-      "chain": "Very low yields suggest weak demand inside China, which can mean less appetite for imports and commodities and weaker growth for the global economy. It also contrasts sharply with the US, where the 10-year yield is 5.03%, so the gap between Chinese and US rates could keep pressure on the yuan, though the yuan strengthened today on the trade truce.",
-      "watch": "Watch for Chinese policy moves to boost spending and for any sign that Chinese consumers start to borrow again.",
-      "note": [
-        "The big idea is that a very low bond yield in China is a sign of weak spending and borrowing, not a sign of strength.",
-        "Japan went through a long stagnation with low rates and shaky demand, so analysts use it as the warning example.",
-        "The gap with the US is stark, with US 10-year yields at 5.03% while China's are at record lows, which shows how differently the world's two largest economies are behaving.",
-        "Interview line: 'China's record-low yields look like an economy that saves too much and borrows too little.'"
-      ]
-    },
-    {
-      "title": "A regional Fed survey says wage growth is moderate and targeted",
-      "what": "A St. Louis Fed survey of firms in its district found employment is stable and wage increases are being aimed at specific jobs, not handed out across the board. It also found AI has had a limited effect on hiring so far, with only 6% of firms cutting staff because of automation.",
-      "chain": "Central banks are worried that energy-driven inflation will spill into wages, which would make it harder to stop. If raises stay narrow and moderate, the spread through wages is slower, which would give the Fed and the ECB less reason to keep hiking. That would eventually bring bond yields down and ease pressure on borrowers.",
-      "watch": "Watch for wage deals and other labor data that show whether raises become broad-based in early 2027.",
-      "note": [
-        "The big idea is that firms are raising pay only where they struggle to hire or keep people, which is not the broad wage spiral central banks fear.",
-        "This matters because the wage question is the deciding factor for whether energy inflation fades or sticks, so this survey leans toward the calmer outcome.",
-        "It is only one district's survey, so it is a hint and not proof, especially when core PCE just came in hot.",
-        "Interview line: 'Wage pressure looks targeted, not broad, but the inflation data says we still have to watch it closely.'"
-      ]
-    }
-  ],
-  "deep_dive": [
-    {
-      "doc": 4,
-      "why_now": "Schnabel is leaving the ECB on January 3, and her interview lays out what the central bank is watching before it decides on another hike in March. That matters this week because euro area inflation is almost 4% and core inflation in the US just hit a three-year high.",
-      "key_points": [
-        "Schnabel said almost 4% inflation is almost twice the ECB's target, and that monetary policy can't undo an energy price shock but can limit the spread of that shock to the whole basket of goods and services.",
-        "Whether the ECB hikes again in March depends on how much prices rise at the turn of the year, especially for services, and on wage agreements.",
-        "She said the indirect effects of higher energy prices are already visible, but there are only initial signs of second-round effects through wages, and those have stayed contained so far.",
-        "Looking back, she said the ECB was late to see inflation build up after the pandemic and kept stimulating for too long, but this time it reacted faster because it learned that supply shocks can't simply be looked through if they lead to persistently higher inflation.",
-        "She explained that in October the ECB chose a measured approach because of high uncertainty, and in December, with new projections, it raised rates again."
-      ],
-      "market_angle": "If services prices and wage deals come in hot, euro area bond yields would likely rise and the euro could gain on expectations of a March hike. If they cool, yields could fall and the euro could soften. A hawkish ECB would also matter for global yields, since it adds to the pressure on the 10-year US yield from the hot core PCE report.",
-      "trade_idea": "A desk might consider betting that euro area 2-year yields rise, by selling short-dated euro government bonds, on the view that services prices and wages keep the ECB hiking. The main risk is that energy prices keep falling and wage deals stay contained, which would let the ECB pause and send those yields lower.",
-      "note": [
-        "The big idea is that the ECB sees the energy shock as already spreading into other prices, and the open question is whether it spreads into wages too.",
-        "Schnabel's message is that the March decision is not locked in, it depends on services prices and wage deals, so those are the numbers to watch.",
-        "Her point about not 'looking through' supply shocks is a lesson learned from being late on inflation earlier, which is why the ECB is now quicker to hike.",
-        "Interview line: 'The ECB's next move depends on second-round effects, meaning whether higher energy costs show up in wages and services.'"
-      ]
-    },
-    {
-      "doc": 1,
-      "why_now": "With core inflation at a three-year high, the question of who pays for tariffs and how long the price effects last is directly tied to whether inflation fades or sticks. This NY Fed roundup pulls together the year's most-read research on exactly that.",
-      "key_points": [
-        "The most-read post found that US importers and consumers, not foreign exporters, paid about 90 percent of the cost of the 2025-26 tariffs, with importers bearing 94 percent from January to August 2025, 92 percent in September-October and 86 percent in November.",
-        "An update using data through February 2026 found tariffs passing through nearly one for one to import prices, and they added 2.9 percentage points to goods price inflation, whereas without tariffs goods prices would have fallen slightly.",
-        "Looking ahead through September 2027, the authors showed that tariffs would leave price levels higher but that their effect on inflation would fade.",
-        "Other top posts described a 'K-shaped' economy in which higher-income households see stronger spending and wealth growth than lower-income households, and workers are receiving a historically small share of national income.",
-        "One post found younger workers face higher unemployment in jobs that can be done remotely, a pattern that predates the spread of AI."
-      ],
-      "market_angle": "If tariffs keep goods prices higher but their inflation effect fades through 2027, that argues against a permanent inflation spiral, which would eventually support lower bond yields. In the near term, though, goods prices stay elevated, which keeps pressure on the Fed and supports a firm dollar. The K-shaped picture also means consumer spending depends heavily on higher-income households, which matters for retail and consumer stocks.",
-      "trade_idea": "A desk might consider buying inflation-protected Treasuries against regular Treasuries to bet that inflation stays above what the market expects in the near term, given tariffs, sticky core inflation and oil still up about 40% this year. The main risk is that oil keeps falling and tariff effects fade faster than expected, which would pull inflation expectations lower.",
-      "note": [
-        "The big idea is that tariffs are mostly paid by American importers and consumers, so they work like a tax on US buyers that shows up in prices.",
-        "The study says tariffs added 2.9 percentage points to goods inflation by February 2026, which helps explain why inflation is sticking around beyond oil.",
-        "The inflation effect is expected to fade by September 2027 even though the price level stays higher, which means prices don't fall back but they stop rising as fast.",
-        "Interview line: 'Tariffs are a one-time price level shift, so the inflation effect fades, but the higher prices stay.'"
-      ]
-    }
-  ],
-  "watch_next": [
-    {
-      "when": "January 3",
-      "event": "Isabel Schnabel leaves the ECB for a job at the IMF",
-      "why": "It starts the handover to new leadership just before the key early-2027 inflation data, so the tone of future ECB comments could shift."
-    },
-    {
-      "when": "March",
-      "event": "ECB decision on whether to hike again",
-      "why": "Schnabel said it depends on services prices at the turn of the year and wage agreements, so those numbers will drive euro rates."
-    },
-    {
-      "when": "Coming days",
-      "event": "Trump signing the chip crackdown bill",
-      "why": "The final details will show how broad the limits on US technology sales to China are, which matters for Nvidia and other AI-linked stocks."
-    },
-    {
-      "when": "January",
-      "event": "Sen. Jack Reed's request for Defense Secretary Pete Hegseth to testify on the Iran war",
-      "why": "It could bring new information on where the conflict is heading, which feeds into oil prices and inflation."
-    },
-    {
-      "when": "Early 2027",
-      "event": "Citi's call for the dollar index to break higher",
-      "why": "Citi expects any rise to be short-lived, with a yen recovery driving a later decline, so it is a test of how long the dollar stays strong."
-    }
-  ],
-  "terms": [
-    {
-      "term": "Core PCE",
-      "def": "The Fed's favorite inflation gauge, which leaves out food and energy prices, like checking your grocery bill after ignoring the one-off spike in your gas bill."
-    },
-    {
-      "term": "Second-round effects",
-      "def": "When a first price jump, like higher oil, leads to a second round of price increases through wages and services, like one domino knocking over a second row."
-    },
-    {
-      "term": "Carry trade",
-      "def": "Borrowing in a currency with low interest rates to put the money in one that pays more, like borrowing from a cheap lender to deposit in a high-interest account."
-    },
-    {
-      "term": "VIX",
-      "def": "A measure of how much traders are paying for protection against stock swings, like the price of insurance going down when the weather looks calm."
-    },
-    {
-      "term": "Yield curve",
-      "def": "The comparison of short-term and long-term interest rates on government bonds, like checking whether a 2-year loan costs less than a 10-year loan."
-    },
-    {
-      "term": "Releasable capital buffer",
-      "def": "Extra money banks set aside in good times that regulators let them use in a crisis, like a rainy-day fund you are allowed to spend when it pours."
-    }
-  ],
-  "cross_asset_notes": [
-    "The big idea is that stocks and bonds sent different messages today, with stocks rallying on the trade truce and a falling VIX, while the 10-year yield stayed at 5.03% because core inflation hit a three-year high.",
-    "The dollar fell 0.29% because stocks rose and the yuan strengthened, but the drop was limited since hot inflation keeps the Fed's tightening path alive, so the dollar is held up by high US rates.",
-    "Oil fell 0.44% to $80.93 as Trump ruled out immediate action against Iran, and lower oil helps inflation over time, but it is still up about 40% this year, so it hasn't solved the problem.",
-    "The yen is the outlier, with USD/JPY up to 161.81 on a day the dollar fell, because the interest rate gap with Japan keeps the carry trade going no matter what the broader dollar does.",
-    "Interview line: 'Stocks are celebrating the holidays and the trade truce, but bonds are saying inflation is not beaten, and that gap is the thing to watch in 2027.'"
-  ],
-  "take": "Core inflation just hit a three-year high and the 10-year Treasury yield is sitting at 5.03%. Would you bet that the 10-year yield is higher or lower three months from now, and what would you need to see, such as oil, services prices or wage deals, to prove you wrong?",
-  "read_ids": [7, 11, 24, 9]
+"headline": "Stocks rise in thin Christmas Eve trade as dollar slips",
+"mood": "risk-on",
+"summary": "US stocks ended the shortened Christmas Eve session higher, with the [[S&P 500]] up 0.71% to 7430.93 and the Dow up 0.86%, while the [[VIX]] fell 5.48% to 14.82, which tells us traders were calm. The [[dollar index]] slipped 0.29% to 106.06, partly because a strong stock market reduced demand for the safety of dollars and partly because WTI crude dipped 0.44% to $80.93 after Trump ruled out immediate military action against Iran. The [[10-year yield]] stayed at 5.03% even though [[core PCE]], the Fed's preferred inflation gauge, hit a three-year high and came in hotter than expected, which means traders still expect the Fed to keep tightening. Chip news also helped the mood because Trump extended the US-China trade truce through July 10, and the Chinese yuan got stronger as a result. Trading volume was thin because of the holiday, so today's moves probably say less than a normal day would.",
+"one_thing": "Inflation is still running hot enough that markets expect more rate hikes, and the 10-year yield sitting still at 5.03% shows that pressure hasn't gone away even while stocks rally. Because holiday trading was thin, the calm could break quickly once everyone is back in January.",
+"cross_asset": {
+"stocks": "The S&P 500 rose 0.71%, the Dow rose 0.86% and the Nasdaq rose 0.63%, so the gains were broad and not just tech. Stocks climbed even with hot inflation because bond yields didn't jump and oil eased, which means there was no new pressure on company profits or borrowing costs. Nvidia also rose after a report that SpaceX plans about $250 billion of AI chip spending, and since a handful of AI giants make up so much of the index, that kind of news lifts the whole market.",
+"rates": "The 10-year Treasury yield finished at 5.03%, unchanged on the day, and the 2-year yield was about 4.85%, so the gap between them is a bit under 20 basis points. A 10-year yield above 5% is what keeps mortgages and business loans expensive, and it sits above the Fed's 4% to 4.25% policy range, which suggests investors expect rates to stay high or go higher. Yields held steady today because the hot inflation data was already expected to push the Fed toward more tightening, and falling oil roughly offset it.",
+"fx": "The dollar index fell 0.29% to 106.06 as stocks rallied, because when investors feel confident they need fewer dollars as a safe place to park money. The Chinese yuan strengthened after the trade truce was extended, which also took some weight off the dollar. USD/JPY went the other way, rising 0.12% to 161.81, so the yen stayed weak even on a day when the dollar fell against most other currencies.",
+"commodities": "WTI crude slipped 0.44% to $80.93 after Trump ruled out immediate military action against Iran, which calmed fears of new supply disruptions, though crude is still up about 40% this year. Gold rose 0.78% to $3,646.70, and a softer dollar usually helps gold because gold is priced in dollars and becomes cheaper for buyers using other currencies. It's not obvious that anything else drove gold today."
+},
+"storylines": [
+{
+"name": "Central banks vs energy inflation",
+"status": "developing",
+"backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week.",
+"today": "Core PCE hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said euro area inflation of almost 4% is almost twice the target, and that a March hike depends on services prices and wage deals, adding that signs of wage effects are only initial and contained so far. She leaves the ECB on January 3 for a job at the IMF, so a new person will help make the March call. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
+"headline_ids": [7, 10, 11, 12, 14, 28],
+"doc_ids": [0, 4, 5],
+"market_link": "Core inflation rose, which means the Fed has less reason to stop hiking, so traders keep betting on higher short-term rates and the 10-year yield stays above 5%. Higher yields make mortgages and business loans more expensive, which slows the economy, and they also make future company profits worth less today, which is why stocks are sensitive to this story. In Europe, if services prices and wages stay hot, the ECB hikes in March, which would support the euro and push euro bond yields up.",
+"next_chapter": "The story moves forward if early-2027 services prices and wage deals in the euro area come in hot or cool, since Schnabel named those as the keys for March. In the US, the next inflation readings will show whether core PCE's three-year high was a one-off or a trend.",
+"note": [
+"The big idea is that an energy price shock may be turning into broad inflation, and the hot core PCE number is the first real evidence of that.",
+"This matters because central banks can look through a one-time oil jump, but they can't ignore it if it spreads into wages and services, so the debate is now about hiking more and not about stopping.",
+"Schnabel's own words show the logic: monetary policy can't undo an energy shock, but it can limit how far the shock spreads through the economy.",
+"You could say out loud: the question for the Fed and the ECB is whether energy inflation fades by itself or becomes second-round inflation, and today's data leaned toward the second."
+]
+},
+{
+"name": "AI trade jitters",
+"status": "developing",
+"backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market. Worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and Nvidia's nearly 12% jump started a four-day bounce that ended when the House passed a bill tightening limits on US technology sales to China.",
+"today": "Nvidia climbed after a report that SpaceX plans about $250 billion of AI chip spending, and Jefferies analysts said that spending is key to reviving power stocks as well. Trump extended the US-China trade truce through July 10, and a Reuters headline said he is set to sign the chip crackdown even though he had warned that broad restrictions could hurt markets, so the final shape of the bill is still not fully clear. Even after today, Nvidia is down about $1.2 trillion in value for 2026.",
+"headline_ids": [1, 6, 24],
+"doc_ids": [],
+"market_link": "Big AI chip orders mean more revenue for chipmakers and more demand for electricity, so Nvidia and power stocks rise, and because those names are huge parts of the index, the S&P 500 rises with them. The chip crackdown works the other way, because limits on selling to China cut a market for US chip firms, which can pull the same stocks down. That push and pull is why a single AI headline can move the whole market.",
+"next_chapter": "The story moves when Trump signs the chip crackdown and the final rules show how broad the limits really are. Any new sign that AI spending is slowing, or that borrowed-money neocloud firms are struggling, would bring the jitters back.",
+"note": [
+"The big idea is that AI spending is now a market-wide driver and not just a tech story, because a few companies make up so much of the S&P 500.",
+"Today's lift came from demand news (the SpaceX chip report), while the downside risk comes from policy (the China chip crackdown), so the two forces are in a tug of war.",
+"Nvidia is still down about $1.2 trillion for the year even after rising, which shows how deep the earlier damage was.",
+"A line for an interview: the index is only as steady as the AI trade, so I watch chip policy and spending plans as closely as I watch the Fed."
+]
+},
+{
+"name": "Iran war and oil",
+"status": "fading",
+"backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
+"today": "WTI settled down 0.44% at $80.93 after Trump ruled out immediate military action against Iran, which eased worries about more supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
+"headline_ids": [23],
+"doc_ids": [],
+"market_link": "Oil got a bit cheaper, which means gasoline and shipping costs have less reason to climb, so headline inflation has less fuel and central banks feel a little less pressure. That is why a weaker oil price was described as friendly for the Fed and a negative for the dollar. The catch is that the move was small, so it doesn't change the inflation picture on its own.",
+"next_chapter": "The story would heat up again with new attacks on energy facilities or a shift in Washington's stance, and it would cool further if the war moves toward an end. The January testimony request from Sen. Reed could bring new details about where the war is heading.",
+"note": [
+"The big idea is that oil is calmer for now because the immediate risk of a US strike on Iran was taken off the table, but the year's 40% gain is still the root of the inflation problem.",
+"The chain to remember is oil down, inflation pressure down, Fed less aggressive, dollar a bit weaker, which is exactly what happened today in small size.",
+"Goldman saying the 2027 outlook is harder to read tells us even professionals don't know whether supply will tighten or loosen next year."
+]
+},
+{
+"name": "Yen defense",
+"status": "developing",
+"backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency.",
+"today": "USD/JPY rose 0.12% to 161.81, so the yen stayed weak even though the dollar fell against most other currencies. Minutes from the Bank of Japan's October meeting show policymakers agree they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
+"headline_ids": [26, 28, 29, 30],
+"doc_ids": [],
+"market_link": "The Fed's range of 4% to 4.25% is far above the Bank of Japan's 1.25%, so borrowing yen to hold dollars still pays well, which keeps pressure on the yen. If the Bank of Japan raises rates faster, that gap shrinks, the carry trade pays less, and the yen should strengthen. Since Japan has already spent huge sums defending the currency, a move above 161 keeps officials under pressure to act again.",
+"next_chapter": "The story moves if the Bank of Japan signals a quick hike to a neutral rate or Japanese officials step in to buy yen again. Citi's call is a reminder that the real turn probably depends on the interest rate gap narrowing.",
+"note": [
+"The big idea is that the yen is weak because of the interest rate gap, so only a smaller gap, either from Japan raising or the Fed easing, will fix it.",
+"Today shows the yen can fall even when the dollar broadly drops, which means the yen's story is separate from the general dollar story.",
+"The Bank of Japan minutes matter because they say policymakers agree on continuing to hike, and some want to do it fast.",
+"A line to use: the carry trade is why USD/JPY sits near 162, and the Bank of Japan, not the yen itself, is what has to change."
+]
 }
-```
+],
+"stories": [
+{
+"tag": "Inflation -> Fed",
+"title": "Hot core inflation keeps more Fed hikes in play",
+"what": "Core PCE hit a three-year high and came in hotter than expected, and the 10-year yield stayed at 5.03% afterward. The dollar still slipped because stocks rallied and oil eased, but hotter inflation limited those losses.",
+"why": "Core PCE strips out food and energy, so a high reading suggests the oil shock is spreading into the rest of the economy, which is the exact fear the Fed has had. The Fed already raised its rate 12-0 to a range of 4% to 4.25%, so more hot data makes a further hike more likely and keeps borrowing costs for mortgages and businesses high.",
+"watch": "The next inflation reports, and whether Fed officials talk about hiking again early in 2027."
+},
+{
+"tag": "Chips -> China",
+"title": "Trump set to sign chip crackdown while extending the trade truce",
+"what": "Trump extended the US-China trade truce through July 10 and is set to sign a bill tightening limits on US technology sales to China, even though he had warned broad restrictions could hurt markets. The yuan strengthened on the truce, and the dollar dipped.",
+"why": "Chipmakers like Nvidia are such a big part of the S&P 500 that rules on who they can sell to affect the whole index. The truce lowers the chance of a tariff fight in the near term, while the crackdown is a reminder that tech tensions are not going away.",
+"watch": "The final text of the bill once it is signed, and what happens as the July 10 truce deadline gets closer."
+},
+{
+"tag": "ECB -> March",
+"title": "Schnabel's exit leaves the March ECB hike question open",
+"what": "In an interview, ECB board member Isabel Schnabel said inflation of almost 4% is almost twice the target and that a March hike depends on services prices and wage deals. She added that second-round effects through wages are only at an initial stage and contained for now, and she leaves the bank on January 3 for the IMF.",
+"why": "Euro area inflation is nearly double the target, so the ECB has to decide whether energy costs are spreading into everyday prices. She also admitted the ECB was late on inflation last time and that it can't simply look through supply shocks if they last, which hints at a bias toward acting.",
+"watch": "Services price data and wage deals around the turn of the year, and who steps in to replace her at the ECB."
+},
+{
+"tag": "Oil -> inflation",
+"title": "Crude drifts lower after Trump rules out immediate strike on Iran",
+"what": "WTI fell 0.44% to $80.93 after Trump ruled out immediate military action against Iran, which eased fears of new supply disruptions. Crude is still on track for a gain of about 40% this year.",
+"why": "Cheaper oil means lower fuel and shipping costs, so inflation has less to feed on, which is mildly good for bonds and for the dollar going lower. The move is small, though, so it hasn't changed the inflation problem built up over the year.",
+"watch": "New attacks on energy facilities, since oil jumped earlier this week after the Houthis said they attacked Saudi facilities, and Sen. Reed's push for January testimony."
+},
+{
+"tag": "Yen -> carry",
+"title": "Yen stays weak near 162 even as the dollar falls",
+"what": "USD/JPY rose 0.12% to 161.81, while the dollar index dropped 0.29%. Minutes from the Bank of Japan's October meeting show policymakers agree they must keep raising rates.",
+"why": "The Bank of Japan's rate is 1.25% while the Fed's midpoint is 4.125%, so traders still profit by selling yen and buying dollars. Until that gap narrows, the yen is likely to stay under pressure no matter what the broad dollar does.",
+"watch": "Any move by Japanese authorities to buy yen again, and signs the Bank of Japan wants a quick hike."
+}
+],
+"under_the_radar": [
+{
+"title": "Big banks get a longer runway on capital rules",
+"what": "The Fed said the extra capital requirement for the largest banks will stay at 2026 levels through December 31, 2027, and the changes it finalized earlier this month only start on January 1, 2028. The ECB also published a strategy that favors banks building capital buffers early and gradually, so they can be released when trouble hits.",
+"chain": "Stable capital rules mean the biggest US banks don't have to suddenly hold on to more capital, so they aren't forced to cut back lending. Meanwhile in Europe, banks that build buffers in good times can release them in a shock, which keeps loans flowing to households and firms. Steady lending matters when rates are high, because credit is what keeps businesses growing.",
+"watch": "Signs that bank lending is slowing, or credit spreads widening, which would show the rules are not enough to keep credit flowing.",
+"note": [
+"The big idea is that regulators in both the US and Europe are trying to avoid surprises for banks while interest rates are high.",
+"The Fed's choice avoids what it called unnecessary volatility in capital requirements, so banks can plan their lending without a sudden rule change.",
+"The ECB's releasable buffers work like a rainy-day fund that is filled early so it can be spent when things go bad, which keeps a shock from becoming a credit crunch.",
+"A line for interviews: bank capital rules are a quiet driver of how easily businesses and households can borrow."
+]
+},
+{
+"title": "China's record-low bond yields raise Japan-style worries",
+"what": "Chinese government bond yields have hit record lows because households are saving instead of spending and businesses are reluctant to borrow, so extra cash is flowing into government bonds.",
+"chain": "If people and firms in China keep holding back, demand for goods, oil and metals is weaker, which can cool global commodity prices and slow growth for countries that sell to China. Low Chinese yields next to a US 10-year yield above 5% also create a big gap, which can tempt money toward the dollar. That said, the yuan strengthened today, so the trade truce looks like the stronger driver for now.",
+"watch": "Whether Chinese yields fall further and whether Beijing responds with new support, as either would show the weakness is getting deeper.",
+"note": [
+"The big idea is that low bond yields in China are a sign of weak demand, because investors have few places to put money that are growing.",
+"The Japan comparison matters because Japan spent decades with low growth and low inflation, and people worry China could drift the same way.",
+"For other markets the effect shows up through commodities and global growth, so weaker China can mean softer oil and metals demand."
+]
+},
+{
+"title": "Crypto slumps while stocks climb",
+"what": "Bitmine is down about 51% this year and ether has fallen 48%, even as US stocks rally and the S&P 500 trades near 7,431.",
+"chain": "With the 10-year Treasury yield above 5%, safe assets that pay interest compete with assets that pay nothing, which can pull money away from speculative bets. It's not clear from the headlines that this is the main cause, but it fits a market where borrowing is expensive. If crypto losses keep growing, firms that hold large amounts of it could face pressure, which could spill into credit.",
+"watch": "Whether the weakness spreads to other speculative areas like the borrowed-money neocloud firms.",
+"note": [
+"The big idea is that not every risky asset is rising, so the stock market's strength is narrower than it looks.",
+"High interest rates make it harder for assets with no income to attract buyers, so crypto and AI-related borrowing are both sensitive to the Fed.",
+"This is a good reminder to compare several markets before deciding whether the mood is truly risk-on."
+]
+}
+],
+"deep_dive": [
+{
+"doc": 4,
+"why_now": "Schnabel leaves the ECB on January 3 and the interview was published today, so it gives a rare look at how an outgoing policymaker thinks about a March hike with euro area inflation near 4%.",
+"key_points": [
+"Schnabel says almost 4% inflation is almost twice the ECB's target, and that while monetary policy can't undo an energy price shock, it can stop that shock from spreading to the whole basket of goods and services.",
+"She says the March decision will depend on price increases at the turn of the year, especially for services, and on wage agreements, because both show whether the energy shock is leaking into other prices.",
+"Indirect effects of energy on other prices are already visible, but she says second-round effects through wages are only at initial signs and have stayed contained so far.",
+"She admits that the ECB was late to see inflation build in the earlier episode and kept stimulus going too long, which in hindsight was a mistake, and says the lesson is that you can't simply look through supply shocks if they lead to persistently higher inflation.",
+"She explains that in October the ECB took a measured approach because of high uncertainty, and then raised rates again in December after seeing new projections."
+],
+"market_angle": "Euro area short-term bond yields and the euro are most exposed. Hot services and wage data would raise the odds of a March hike, which would push euro yields up and likely support the euro, while cool data would do the opposite.",
+"trade_idea": "A desk might sell short-dated euro government bonds, betting that a March hike gets priced in if services inflation stays hot. The main risk is that services prices cool and wages stay contained, so hike bets fade and the bonds rally.",
+"note": [
+"The big idea is that the ECB is leaning toward acting because it believes it was late last time, and it wants to avoid repeating that.",
+"Her key test for March is services prices and wage deals, because those show whether energy costs are turning into broad inflation.",
+"The so-what is that she is leaving right when the decision lands, so the new leadership will face the call with fresh data and less certainty about the tone.",
+"A line you could use: the ECB will hike in March if second-round effects show up in services and wages, and Schnabel has said it won't just look through the energy shock."
+]
+},
+{
+"doc": 1,
+"why_now": "With core inflation at a three-year high, this year-end review from the New York Fed helps explain how much of today's price pressure is from tariffs and not just oil, and who is paying for it.",
+"key_points": [
+"The Fed's most-read post found that US importers and consumers, not foreign exporters, paid about 90% of the cost of the 2025-26 tariffs, because foreign firms barely cut their prices.",
+"Another post estimated that tariffs added 2.9 percentage points to goods price inflation by February 2026, and that without them goods prices would have fallen slightly.",
+"Looking ahead through September 2027, the authors say tariffs leave price levels higher, but their effect on inflation fades.",
+"The posts also describe a K-shaped economy where high-income households have seen faster spending growth than middle and lower income households, and where workers receive a historically small share of national income.",
+"Younger workers face higher unemployment in jobs that can be done remotely, which the authors say predates the spread of AI."
+],
+"market_angle": "If the tariff push on inflation fades through 2027, goods inflation could cool and help bonds, but energy and services could still keep core inflation high. The K-shaped pattern suggests spending is strongest among wealthier households, which favors companies that sell to them over those aimed at lower-income shoppers.",
+"trade_idea": "A desk might favor retailers and brands serving higher-income customers over discount-focused ones, betting the K-shaped spending gap persists. The main risk is that a stock market slide hits the wealth of high earners, which would weaken the very spending the trade depends on.",
+"note": [
+"The big idea is that tariffs are a tax paid mostly by Americans, and they have already added to goods inflation.",
+"The effect on inflation is expected to fade even though price levels stay higher, which means tariffs are a one-time lift and not an endless one.",
+"The K-shaped economy means averages hide big differences, so consumer data can look fine while lower-income households struggle.",
+"A line to say out loud: today's inflation has three layers, which are energy, tariffs and services, and only the services layer worries central banks about a lasting spiral."
+]
+}
+],
+"watch_next": [
+{
+"when": "Soon, once signed",
+"event": "Trump signs the chip crackdown bill",
+"why": "The final text will show how broad the limits on US technology sales to China are, which matters for Nvidia and the whole AI trade."
+},
+{
+"when": "January 3",
+"event": "Isabel Schnabel leaves the ECB for the IMF",
+"why": "She is one of the voices shaping the March hike debate, so her exit means a new person will help decide with fresh data on services and wages."
+},
+{
+"when": "March",
+"event": "ECB decision on a possible hike",
+"why": "Schnabel said it depends on services prices and wage deals, so the data before then will move euro yields and the euro."
+},
+{
+"when": "January",
+"event": "Possible testimony from Defense Secretary Pete Hegseth on the Iran war",
+"why": "Sen. Jack Reed wants it, and any news on where the war is heading would move oil, which drives inflation."
+},
+{
+"when": "July 10",
+"event": "US-China trade truce extension runs out",
+"why": "A truce that ends would raise tariff risk again, so the date is an anchor for yuan and chip stocks."
+}
+],
+"terms": [
+{
+"term": "Core PCE",
+"def": "It is the Fed's preferred inflation gauge that leaves out food and energy, like checking your health without counting a one-day fever from a cold snap."
+},
+{
+"term": "Carry trade",
+"def": "It means borrowing in a low-interest currency like the yen to hold a higher-paying one like the dollar, like borrowing cheaply from one friend to lend at a higher rate to another."
+},
+{
+"term": "Second-round effects",
+"def": "These are the later price increases that happen when an initial shock like oil leads to higher wages and prices elsewhere, like a stone causing ripples across a pond."
+},
+{
+"term": "Yield curve",
+"def": "It compares interest rates on short and long loans to the government, like seeing how much a bank pays for a 2-year deposit versus a 10-year one."
+},
+{
+"term": "VIX",
+"def": "It is a measure of how much traders expect stocks to swing, like a weather forecast for storms, and a low reading of 14.82 means calm skies."
+},
+{
+"term": "Releasable capital buffer",
+"def": "It is extra money a bank sets aside in good times that regulators let it use in bad times, like a rainy-day fund you fill early so you can spend it when it pours."
+}
+],
+"cross_asset_notes": [
+"The big idea is that markets were calm and mildly optimistic, with stocks up, the VIX down and oil quiet, but the 10-year yield at 5.03% shows inflation worries are still sitting in the background.",
+"The dollar fell 0.29% because stocks rose and oil dipped, which shows that on a risk-on day the dollar loses some of its safe-haven appeal, even while the Fed's hawkish outlook limits the damage.",
+"The yen didn't follow the dollar lower, since USD/JPY rose to 161.81, which shows the interest rate gap with Japan is a stronger force than the general dollar mood.",
+"Oil and gold moved in line with a softer dollar and easier geopolitical worry, but the moves were small, and with thin holiday volume it would be a mistake to read too much into them.",
+"A line for an interview: today was a holiday calm on top of an inflation problem, so the real test for stocks, bonds and the dollar comes when full trading and fresh data return in January."
+],
+"take": "Core inflation just hit a three-year high, yet the 2-year Treasury yield sits at about 4.85% and the Fed's range is only 4% to 4.25%. Would you bet that the 2-year yield is higher or lower by the end of March, and what specific data or event would prove you wrong?",
+"read_ids": [7, 11, 24, 9]
+}

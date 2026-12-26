@@ -1,8 +1,8 @@
 [
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and central banks have been trying to figure out whether that jump fades by itself or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week.",
-    "today": "Core PCE, the Fed's preferred inflation gauge, hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said euro area inflation of almost 4% is almost twice the target, and that a March hike depends on services prices and wage deals. She added that there are only initial signs of wage effects so far, and she leaves the ECB on January 3 for a job at the IMF. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week.",
+    "today": "Core PCE hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said euro area inflation of almost 4% is almost twice the target, and that a March hike depends on services prices and wage deals, adding that signs of wage effects are only initial and contained so far. She leaves the ECB on January 3 for a job at the IMF, so a new person will help make the March call. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-24"
   },
@@ -16,7 +16,7 @@
   {
     "name": "Iran war and oil",
     "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
-    "today": "Oil settled little changed, with WTI down 0.44% at $80.93, after Trump ruled out immediate military action against Iran. That eased worries about further supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
+    "today": "WTI settled down 0.44% at $80.93 after Trump ruled out immediate military action against Iran, which eased worries about more supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-24"
   },
