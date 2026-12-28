@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "board": [
     {
       "label": "S&P 500",
-      "value": 7430.93,
-      "change": 0.71,
-      "unit": "%",
-      "dir": "up"
-    },
-    {
-      "label": "Dow",
-      "value": 50539.15,
-      "change": 0.86,
-      "unit": "%",
-      "dir": "up"
-    },
-    {
-      "label": "Nasdaq",
-      "value": 25187.15,
-      "change": 0.63,
-      "unit": "%",
-      "dir": "up"
-    },
-    {
-      "label": "10Y yield",
-      "value": 5.03,
-      "change": 0,
-      "unit": "bp",
-      "dir": "flat"
-    },
-    {
-      "label": "Dollar index",
-      "value": 106.06,
-      "change": -0.29,
+      "value": 7418.97,
+      "change": -0.16,
       "unit": "%",
       "dir": "down"
     },
     {
+      "label": "Dow",
+      "value": 50481.92,
+      "change": -0.11,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "Nasdaq",
+      "value": 25090.63,
+      "change": -0.38,
+      "unit": "%",
+      "dir": "down"
+    },
+    {
+      "label": "10Y yield",
+      "value": 5.04,
+      "change": 1,
+      "unit": "bp",
+      "dir": "up"
+    },
+    {
+      "label": "Dollar index",
+      "value": 106.43,
+      "change": 0.35,
+      "unit": "%",
+      "dir": "up"
+    },
+    {
       "label": "USD/JPY",
-      "value": 161.81,
-      "change": 0.12,
+      "value": 162.73,
+      "change": 0.57,
       "unit": "%",
       "dir": "up"
     },
     {
       "label": "WTI crude",
-      "value": 80.93,
-      "change": -0.44,
+      "value": 80.21,
+      "change": -0.89,
       "unit": "%",
       "dir": "down"
     },
     {
       "label": "Gold",
-      "value": 3646.7,
-      "change": 0.78,
+      "value": 3608.0,
+      "change": -1.06,
       "unit": "%",
-      "dir": "up"
+      "dir": "down"
     },
     {
       "label": "VIX",
-      "value": 14.82,
-      "change": -5.48,
+      "value": 15.43,
+      "change": 4.12,
       "unit": "%",
-      "dir": "down"
+      "dir": "up"
     }
   ],
   "missing": []

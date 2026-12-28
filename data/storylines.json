@@ -1,31 +1,31 @@
 [
   {
-    "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week.",
-    "today": "Core PCE hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared. ECB board member Isabel Schnabel said euro area inflation of almost 4% is almost twice the target, and that a March hike depends on services prices and wage deals, adding that signs of wage effects are only initial and contained so far. She leaves the ECB on January 3 for a job at the IMF, so a new person will help make the March call. The Fed also said it will hold the extra capital requirement for the biggest banks at 2026 levels through the end of 2027, and the ECB laid out plans for banks to build capital buffers early.",
+    "name": "Yen defense",
+    "backstory": "Japan's yen has been weak for months because traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]]. Japan has fought back by selling dollars to buy yen, including a record $50 billion in a single day. As long as the interest rate gap stays wide, the pressure keeps coming back.",
+    "today": "USD/JPY rose 0.57% to 162.73 and the yen briefly hit a five-month low as investors weighed the Bank of Japan's latest signals against expected US rate increases. The summary of the BOJ's December meeting showed policymakers debated how much the weak yen is pushing up prices, with one member stressing how important the currency's moves are. One report noted that bitcoin fell nearly 4% the last time America helped rescue the yen in July, and that the yen is now close to that level again.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-28"
   },
   {
     "name": "AI trade jitters",
-    "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market. Worries about [[neocloud]] firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and Nvidia's nearly 12% jump started a four-day bounce that ended when the House passed a bill tightening limits on US technology sales to China.",
-    "today": "Nvidia climbed after a report that SpaceX plans about $250 billion of AI chip spending, and Jefferies analysts said that spending is key to reviving power stocks as well. Trump extended the US-China trade truce through July 10, and a Reuters headline said he is set to sign the chip crackdown even though he had warned that broad restrictions could hurt markets, so the final shape of the bill is still not fully clear. Even after today, Nvidia is down about $1.2 trillion in value for 2026.",
+    "backstory": "A handful of AI giants make up so much of the [[S&P 500]] that doubts about AI spending hit the whole market. Worries about firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and Nvidia's nearly 12% jump started a four-day bounce that ended when the House passed a bill tightening limits on US technology sales to China.",
+    "today": "Trump's comments cleared the way for the chip export bill, which pushed the Nasdaq down 0.38%, more than the Dow or the S&P. Optical stocks fell while rare earth stocks rallied, because traders worry China could retaliate, and rare earth miners would benefit if it did. Separately, a report said wealthy investors are getting more selective on AI bets for 2027, and an earlier piece warned an earnings shock could send stocks tumbling.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-28"
+  },
+  {
+    "name": "Central banks vs energy inflation",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up headline inflation, and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. The Fed raised its rate 12-0 last week to a range of 4% to 4.25%, the Bank of England sits at 4%, and the ECB's deposit rate rose to 2.75% this week. Core PCE recently hit a three-year high and came in hotter than expected, which looks like the leak into the wider economy that central banks feared.",
+    "today": "Trump said the Federal Reserve is the country's biggest and most dangerous enemy and called for lower rates, but reports said Wall Street has tuned him out and Democrats are vowing to block any attempt to influence the Fed. ECB board member Isabel Schnabel said euro area inflation near 4% is almost twice the target, and that a March hike depends on services prices and wage deals. She added that signs of wage effects are only initial and contained so far. She leaves on January 3 for the IMF, so a new person will help make the March call. A St. Louis Fed survey backed the calm view on pay, because most firms said raises are targeted at hard-to-fill jobs and not broad.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-28"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and oil hit a four-month low earlier this week before bouncing after the Houthis said they attacked Saudi energy facilities.",
-    "today": "WTI settled down 0.44% at $80.93 after Trump ruled out immediate military action against Iran, which eased worries about more supply disruptions. Crude is still on track for a gain of about 40% this year. Back in Washington, Sen. Jack Reed wants Defense Secretary Pete Hegseth to testify on the war in January, and Goldman Sachs says the 2027 oil outlook is getting harder to read.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends. Crude is still on track for a gain of about 40% this year.",
+    "today": "WTI fell 0.89% to $80.21, shaking off a brief spike after the US strike on Cuba, as investors kept weighing the outlook for US-Iran relations. One analyst said the reaction was muted compared with the start of the Iran war because of the absence of energy supply risk. Energy stocks still rose about 0.4% late in the day, while cruise line stocks dipped. Natural gas tumbled on mild weather and on fears that disruption around Cuba could trap Gulf Coast exports and create a glut.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-24"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "A weak yen pushed Japan to step in by selling dollars to buy yen, including a record $50 billion in one day. Traders can earn much more holding dollars than yen, so they keep selling yen in a [[carry trade]], and that gap is the engine behind the weak currency.",
-    "today": "USD/JPY rose 0.12% to 161.81, so the yen stayed weak even though the dollar fell against most other currencies. Minutes from the Bank of Japan's October meeting show policymakers agree they need to keep raising rates, and some want a quick move to a level that is neutral for the economy. Citi also said the dollar index could break higher in early 2027 but not for long, with a yen recovery likely to drive a later decline.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-28"
   },
   {
     "name": "US midterms and the dollar",
