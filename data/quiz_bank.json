@@ -2,234 +2,6 @@
   {
     "type": "mc",
     "topic": "stocks",
-    "q": "The S&P 500 closed down 1.15% after being up nearly 1% in the morning. What best explains the reversal?",
-    "options": [
-      "Buyers lacked confidence once AI and Fed worries returned",
-      "Oil prices spiked late and squeezed company profit margins",
-      "Oracle's results disappointed and dragged the tech sector",
-      "Bond yields surged and pulled money out of equities fast"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "Early buyers couldn't hold their gains once neocloud financing doubts and the Fed's tough tone came back. Oil rose only 0.47%, the 10-year yield slipped 2 basis points, and Oracle's cloud revenue was up 80%.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "rates",
-    "q": "The 10-year yield fell only 2 basis points even though stocks dropped 1.15%. What best explains why it didn't fall more?",
-    "options": [
-      "Heavy Treasury selling by foreign buyers offset the shelter buying",
-      "The Fed hike made bonds less risky, which held yields steady",
-      "Safe-haven bond buying was offset by worries the Fed isn't done",
-      "Cheaper oil cooled inflation fears and cancelled out the buying"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "Nervous stock investors bought Treasuries, which pushes yields down, but Goolsbee's warning and the 12-0 hike kept traders from betting on cuts, so the two forces mostly cancelled out.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "commodities",
-    "q": "Gold fell 1.57% to $3684.90 on a day when stocks also dropped. Why didn't it work as a shelter?",
-    "options": [
-      "Fear faded across the day, so demand for shelter dried up",
-      "Kazakhstan's central bank sold large amounts into the market",
-      "Oil's sharp jump pulled investors toward energy over metals",
-      "High yields and a strong dollar made holding it costlier"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Gold pays no interest, so with yields high and the dollar index near a 21-month high, holding it costs more in missed income. Kazakhstan is actually slowing its sales, the VIX rose, and oil barely moved.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "tf",
-    "topic": "commodities",
-    "q": "WTI jumped more than 2% because new Middle East attacks and Saudi production cuts outweighed surplus forecasts.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "WTI rose only 0.47% to $77.56 and stayed near four-month lows, because traders still believe next year's supply will be ample.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "tf",
-    "topic": "fx",
-    "q": "The dollar index sits near a 21-month high mainly because of the Democratic midterm rout.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Headlines credited bets on higher US rates after the Fed hike and the inflation data, not the election, for the dollar's rally.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "tf",
-    "topic": "central_banks",
-    "q": "The New York Fed model's slower path back to 2% inflation mostly reflects changes to the model, not new data.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "The post says most of the revision to inflation and growth comes from model changes, which is why the forecast is one input and not a sign that the world changed.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "updown",
-    "topic": "fx",
-    "q": "The Bank of Japan raises rates this week as seventy economists expect, and carry traders start buying back yen. What does USD/JPY probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Buying yen back pushes the yen higher, so USD/JPY falls. The catch is that Japan's rate would still be far below the Fed's 4.125%, so the move may be limited.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "updown",
-    "topic": "rates",
-    "q": "Goldman's warning proves right and US data show a sharp slowdown. What does the 2-year Treasury yield probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "A growth scare would make traders drop bets on more Fed hikes, and the 2-year yield follows expected Fed rates closely, so it would fall.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "updown",
-    "topic": "commodities",
-    "q": "Stocks fall another 1% while Fed officials keep sounding hawkish and the dollar stays near its high. What does gold probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "The obvious guess is a shelter bid, but today showed that high yields and a strong dollar beat fear, so gold fell for a third session.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "order",
-    "topic": "map",
-    "q": "Put today's AI-trade chain in order, from cause to effect.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Neocloud firms struggle to get financing",
-      "Analyst cuts Nvidia's future revenue estimates",
-      "Nvidia weighs on the S&P 500",
-      "VIX rises as stocks reverse"
-    ],
-    "explain": "The financing trouble hits Nvidia's customers first, which lowers revenue forecasts, which drags the index and raises the fear gauge.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "order",
-    "topic": "storylines",
-    "q": "Put the yen pressure chain in order, from cause to effect.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Japan's 1.25% rate sits far below US rates",
-      "Traders earn more by holding dollars",
-      "Traders keep selling yen",
-      "USD/JPY climbs above the 160 area"
-    ],
-    "explain": "The wide rate gap makes dollars more rewarding, so traders sell yen, which pushes USD/JPY up past the level Tokyo has been defending.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "fx",
-    "q": "The Canadian dollar slipped after Canada's headline inflation had its biggest monthly fall since December 2022. What is the most likely link?",
-    "options": [
-      "Cooling prices triggered Canadian intervention to weaken the loonie",
-      "Cooling prices pushed Canadian yields above US yields",
-      "Cooling prices signaled stronger demand for Canadian oil exports",
-      "Cooling prices eased pressure on the Bank of Canada to tighten"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Softer inflation means the Bank of Canada has less reason to raise rates, which makes the currency less attractive while the US dollar rallies on rate bets.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "Why did Goolsbee's point about services and AI-related prices matter more to markets than cheaper oil?",
-    "options": [
-      "They are tied to oil, which has already hit four-month lows",
-      "They are slow to reverse, so inflation can stay high as oil calms",
-      "They show wage growth is falling, which lets the Fed pause",
-      "They drove most of the 0.1% monthly drop in consumer prices"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Services and AI buildout costs don't fade quickly like energy prices, so the Fed can't relax even with calm oil, which kept the mood hawkish.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "storylines",
-    "q": "In the Iran war and oil storyline, why did WTI barely move despite new attacks and sharp Saudi cuts?",
-    "options": [
-      "Traders expect the Fed's hike to crush global fuel demand soon",
-      "Traders trust the 2027 surplus forecasts more than the headlines",
-      "Traders believe the Saudi cuts will be reversed within days",
-      "Traders think the war is over and attacks are no longer a risk"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Forecasts for ample supply next year held oil near four-month lows. That belief is also the part that could break if a real disruption, like a naval blockade, cut supply.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "terms",
-    "q": "Why could a Bank of Japan hike hit bitcoin and stocks even though Japan's rate stays far below the US rate?",
-    "options": [
-      "The hike signals the Fed will follow with another quarter-point",
-      "Higher Japanese yields make US Treasuries look much riskier",
-      "Japanese investors must sell US stocks to fund the higher rate",
-      "Borrowers of cheap yen must buy it back, selling other assets"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "In a carry trade, investors borrow cheap yen to buy other assets, so a rising yen forces them to buy yen back and sell those assets, which is why the last similar hike sent bitcoin tumbling.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "rates",
-    "q": "Why could the fight over Fed Governor Lisa Cook's seat matter for long-term yields?",
-    "options": [
-      "Doubts about Fed independence raise the extra pay long bonds demand",
-      "The Justice Department case would freeze Treasury auctions this month",
-      "A ruling would set mortgage rates directly through the Fed",
-      "Her case decides whether the Fed can keep hiking next meeting"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "If investors doubt the Fed can fight inflation free of politics, they ask for a bigger term premium, which pushes long-term yields up. The Justice Department also isn't pursuing a case against her.",
-    "date": "2026-12-14"
-  },
-  {
-    "type": "mc",
-    "topic": "stocks",
     "q": "The Dow fell 1.62% while the Nasdaq fell only 0.87%. Which explanation fits today's news best?",
     "options": [
       "Oil prices jumped higher, which raised costs for the old-line companies in the Dow",
@@ -2263,5 +2035,229 @@
     "items": [],
     "explain": "With the 10-year yield at 5.04%, mortgage rates stay high, so buyers and sellers both stay put. Few homes for sale keeps prices firm, which feeds the shelter costs central banks are watching.",
     "date": "2026-12-28"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Gold fell 1.4% to $3,552.5 on a day of US strikes on Cuba. What best explains the drop?",
+    "options": [
+      "Falling oil prices pulled down every commodity that is priced in dollars",
+      "Early Fed minutes showed policymakers leaning toward cutting rates soon",
+      "Higher Treasury yields made a metal paying no interest less appealing",
+      "Investors felt calmer after the strikes and stopped buying safe havens"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "The 10-year yield rose to 5.06%, and gold pays nothing, so it looked worse by comparison. The Fed minutes are not out until Wednesday and the Cuba strikes didn't give gold a lift.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "The Nasdaq fell 0.61% while the Dow fell just 0.05%. What best explains the gap?",
+    "options": [
+      "The death cross signal showed up only in the Nasdaq and not the Dow",
+      "Weak chip and AI news hit tech-heavy names much harder than the Dow",
+      "Lower oil prices crushed energy stocks that carry most of the Nasdaq",
+      "Rising yields hurt banks and industrials in the Dow far more than tech"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Micron led chips lower and Google disclosed stolen Gemini code, and tech is the part of the market most sensitive to higher yields. The Dow holds far fewer of those names, and it flashed a death cross too.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "The Fed minutes on Wednesday show policymakers leaning toward more rate hikes. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "More hike talk would push US yields higher and widen the gap with Japan's 1.25% rate, which makes selling yen more rewarding, so USD/JPY would climb from 162.74.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "With USD/JPY at 162.74, Japan's government sells dollars to buy yen. What would USD/JPY probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Buying yen makes the yen stronger, so USD/JPY falls. A sharp yen jump can also force carry traders to close other bets to repay yen loans, which is why bitcoin dipped the last time.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "updown",
+    "topic": "commodities",
+    "q": "Tension over Cuba rises again while the 10-year yield keeps climbing above 5%. What would gold probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The obvious guess is that fear lifts gold, but today the Cuba strikes did not help it and gold fell 1.4%. Higher yields made a metal with no interest less attractive.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "updown",
+    "topic": "stocks",
+    "q": "BTIG's pain trade plays out, with interest rates rising and stock prices falling together. What would the VIX probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Most investors are positioned for lower rates, so a surprise would force selling and raise expected swings in stocks. That would push the VIX up from today's calm 15.55.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "tf",
+    "topic": "rates",
+    "q": "Reports said the 10-year yield topping 5% was the first time since 2008, with federal debt above $40 trillion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The reports said the first time since 2001. The debt figure above $40 trillion and interest costs now larger than defense spending were correct.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "tf",
+    "topic": "commodities",
+    "q": "WTI fell 1.45% to $78.73 even with attacks on ships near Hormuz, because traders saw no real loss of oil supply.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Oil only reprices hard when supply actually disappears. Thin holiday trade and stored oil also made the headlines matter less.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "tf",
+    "topic": "stocks",
+    "q": "The VIX at 15.55 showed investors were panicking about the death crosses in the Dow and S&P 500.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A VIX of 15.55 is a calm reading, so the day was a slow grind lower. The death cross is also a lagging signal that describes weakness that already happened.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "tf",
+    "topic": "terms",
+    "q": "The Dow and S&P 500 flashed their first death crosses since April 2025, a signal that mostly lags the market.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "A death cross shows momentum has already cooled, so it describes the past more than it forecasts what comes next.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "order",
+    "topic": "fx",
+    "q": "Put today's yen pressure in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "US yields rise and the gap with Japan widens",
+      "Traders earn more holding dollars than yen",
+      "Traders sell yen in carry trades",
+      "USD/JPY climbs to 162.74"
+    ],
+    "explain": "A wider rate gap makes dollars more rewarding, which leads to yen selling, which pushes USD/JPY higher.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "order",
+    "topic": "commodities",
+    "q": "Put today's oil move in cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Ships are attacked near the Strait of Hormuz",
+      "Traders judge that no real supply was lost",
+      "WTI slips 1.45% to $78.73",
+      "The energy inflation worry eases a little"
+    ],
+    "explain": "Traders look at whether supply actually disappears, and they decided it hadn't, so oil fell and the inflation worry from energy eased.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "Euro area inflation is near 4%, almost twice the target. According to Schnabel, what most decides a March ECB hike?",
+    "options": [
+      "Services prices and wage deals across the euro area",
+      "The US 10-year yield and the strength of the dollar",
+      "Crude oil prices and shipping through the Strait of Hormuz",
+      "Credit card losses and commercial real estate stress"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Schnabel said a March hike depends on services prices and wage deals, and that signs of wage effects are only initial and contained so far.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "Which two parts make up a 10-year yield, according to the St. Louis Fed piece?",
+    "options": [
+      "The current Fed rate plus the latest CPI-W reading",
+      "Expected inflation plus how strong the dollar index is",
+      "Expected average short-term rates plus a term premium",
+      "Core PCE plus the expected pace of GDP growth"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "The piece splits the yield into the expected path of short-term rates over ten years and a term premium, which is extra pay for the risk of holding long-term debt.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "Bitcoin fell nearly 4% the last time America helped rescue the yen in July. What is the best reason a yen rescue can hit bitcoin?",
+    "options": [
+      "Carry traders sell other assets to repay yen loans after a yen jump",
+      "A stronger yen pushes US yields higher, which hurts coins directly",
+      "Japan's government sells bitcoin to raise the dollars it needs for yen",
+      "Bitcoin pays interest in yen, so a stronger yen lowers its payout"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Many carry trades are funded with borrowed yen, so when the yen jumps, traders must close other bets to repay those loans, and risk assets like bitcoin get sold.",
+    "date": "2026-12-29"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "The St. Louis Fed's Q3 bank review said profits stayed strong. Which loans showed rising noncurrent rates?",
+    "options": [
+      "Mortgage loans and auto loans",
+      "Student loans and small business credit lines",
+      "Treasury holdings and corporate bond portfolios",
+      "Credit card loans and commercial real estate loans"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "Noncurrent credit card loans rose to 3.03% and commercial real estate loans to 1.52%, while overall credit quality held steady.",
+    "date": "2026-12-29"
   }
 ]
