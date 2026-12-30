@@ -1,31 +1,31 @@
 [
   {
     "name": "Central banks vs energy inflation",
-    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. [[Core PCE]] recently hit a three-year high and came in hotter than expected, which looked like the leak they feared, so the Fed raised its rate 12-0 to a range of 4% to 4.25% and the ECB lifted its [[deposit rate]] to 2.75%.",
-    "today": "The 10-year yield pushed to 5.06% and the dollar reached a 22-month high against the euro ahead of Wednesday's [[Fed minutes]], because traders see more tightening ahead, with one report pointing to expectations of a January hike. Inflation is still the problem, since the [[CPI-W]] measure of consumer prices was up 3.49% for the period ending in November, and ECB board member Isabel Schnabel said euro area inflation near 4% is almost twice the target. At the same time growth looks shaky, because one piece warns [[GDP]] could show no growth at the end of 2026, and BTIG warns that the crowd may be wrong to expect lower rates. Trump keeps calling for lower rates, but reports say Wall Street has tuned him out.",
+    "backstory": "The Iran war cut oil supply early in 2026, which pushed up [[headline inflation]], and central banks have been trying to work out whether that jump fades on its own or leaks into wages and services. [[Core PCE]] hit a three-year high and came in hotter than expected, which looked like the leak they feared, so the Fed raised its rate 12-0 to a range of 4% to 4.25% and the ECB lifted its deposit rate to 2.75%.",
+    "today": "The minutes from the December 8-9 meeting showed almost all officials saw further hikes as likely, and some were open to bigger moves because progress on inflation had stalled. Part of the reasoning was to send a clear message to the public that the Fed is determined to slow price increases. Traders in prediction markets are split almost evenly on whether 2027 brings 25, 50 or 75 basis points of hikes, and the CPI-W measure of consumer prices was up 3.49% for the period ending in November, so inflation is still well above comfortable levels.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-29"
-  },
-  {
-    "name": "Yen defense",
-    "backstory": "The yen has been weak for months because traders can earn much more holding dollars than yen, so they borrow yen cheaply and sell it in a [[carry trade]]. Japan has fought back by selling dollars to buy yen, including a record $50 billion in a single day, but as long as the interest rate gap stays wide the pressure keeps coming back.",
-    "today": "[[USD/JPY]] rose 0.52% to 162.74, so the yen weakened again as US yields climbed, with the Fed at 4% to 4.25% and the Bank of Japan at 1.25%. The summary of the BOJ's December meeting showed policymakers debating how much the weak yen is pushing up prices, with one member stressing how important currency moves are, and another report says the latest BOJ hike has reshuffled winners and losers among Japanese exporters like Toyota. A separate report noted that bitcoin fell nearly 4% the last time America helped rescue the yen in July, and the yen is now close to that level again.",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   {
     "name": "AI trade jitters",
-    "backstory": "A handful of AI giants make up so much of the [[S&P 500]] that doubts about AI spending hit the whole market. Worries about firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and a four-day bounce sparked by Nvidia's nearly 12% jump ended when the House passed a bill tightening limits on US technology sales to China.",
-    "today": "The [[Nasdaq]] fell 0.61% as Micron led chip stocks lower, Google said in a filing that an attacker used an employee credential to steal code from two of its popular Gemini models, and Anthropic faced backlash over a tracking tool in Claude. Politics added pressure, because House Democrats said Musk, Amodei, Altman and Zuckerberg will be called to testify in February, and the Pentagon took a Chinese memory chip rival of Micron off its military list, which could mean tougher competition for Micron. Commentators also argued that the chip export fight with China and the Cuba strikes are blind spots that could come back to haunt the year-end rally.",
+    "backstory": "A handful of AI giants make up so much of the S&P 500 that doubts about AI spending hit the whole market. Worries about firms that rent out computing power with borrowed money helped drive a December wipeout of about $4 trillion, and a four-day bounce sparked by Nvidia's jump ended when the House passed a bill tightening limits on US technology sales to China.",
+    "today": "Alphabet disclosed a breach involving its Gemini models in an SEC filing and called it material, but it hasn't said why, which leaves investors guessing about the cost. Cybersecurity stocks rose on the news, while the Nasdaq fell 0.83% with the rest of the market. Other AI headlines were mixed, with Super Micro down about 36% over three months despite a raised sales target, Palantir's Pentagon AI revenue expected to double in 2027, and the NSA warning that AI that improves itself could overwhelm current security defenses.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   {
     "name": "Iran war and oil",
-    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply disruptions and hope the war ends, and crude is still on track for a gain of about 40% this year.",
-    "today": "[[WTI]] fell 1.45% to $78.73 in thin trade even though there were fresh attacks on shipping in and near the Strait of Hormuz and Iran said it would not negotiate, which shows traders don't see a new loss of supply. The US strike on Cuba rattled travel stocks while gas prices stayed steady, and analysts described Wall Street's reaction to Cuba, including in 10-year yields and gold, as a nothingburger. Energy stocks rose about 1.1% late in the day anyway, though it's not clear why they rose while crude slid.",
+    "backstory": "The conflict began in early 2026 and cut global oil output sharply in March, but prices stayed below record highs because stored oil filled the gap. Traders have swung between fear of new supply losses and hope that the war ends, and crude is still on track for one of its biggest annual gains in years.",
+    "today": "Oil fell about 3% in the afternoon and closed down 2.36% at $77.07 because US inventories rose, not because of any war news. Brent is still up 43% for the year, so the war premium is baked into prices. Cuba is a side story, with reports saying Trump is using Venezuela's oil to push for regime change there while Cuba's own crude imports have cratered, but markets have mostly shrugged at it.",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
+  },
+  {
+    "name": "Yen defense",
+    "backstory": "The yen has been weak for months because traders can earn much more holding dollars than yen, so they borrow yen cheaply and sell it in a [[carry trade]]. Japan has fought back by selling dollars to buy yen, including a record $50 billion in a single day, but the pressure keeps coming back as long as the gap between interest rates stays wide.",
+    "today": "USD/JPY slipped 0.13% to 162.38, so the yen firmed slightly even as the dollar rose against most other currencies, and the reason is not clear. The gap in policy rates is still huge, with the Fed at 4.125% and the Bank of Japan at 1.25%, which is almost 3 percentage points. Nissan was also heading for its worst year since 2008, a reminder that Japan's companies are feeling stress from the currency and the economy.",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-30"
   },
   {
     "name": "US midterms and the dollar",
