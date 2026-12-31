@@ -1,234 +1,6 @@
 [
   {
     "type": "mc",
-    "topic": "rates",
-    "q": "The 10-year yield rose 6 bp to 4.89% on a day when the Nasdaq gained 1.48%. What best explains why yields rose even as stocks bounced?",
-    "options": [
-      "The Bank of Japan raised rates and pulled money from US bonds",
-      "Investors sold Treasuries to buy chip stocks after Nvidia rallied",
-      "Traders expect more Fed hikes after firm core prices and Bowman",
-      "Oil dropped to a four-month low and scared bond buyers away"
-    ],
-    "answer": 2,
-    "items": [],
-    "explain": "Wholesale core prices rose 0.4% and Bowman said inflation is stickier than expected, so traders priced in more Fed hikes. Oil actually rose today and the BOJ decision is still ahead.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "tf",
-    "topic": "stocks",
-    "q": "Micron's gain of almost 8% on Wednesday came after the company reported strong quarterly earnings.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "The jump followed news of a memory deal with Apple. Micron's earnings are still coming and will test the memory-chip downturn debate.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "updown",
-    "topic": "commodities",
-    "q": "Tanker attacks in the Gulf escalate again and WTI jumps. Given how oil and bond yields have moved lately, what would the 10-year yield probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "The obvious guess is that scary news sends money into bonds and pushes yields down. Lately oil has fed inflation worries and hawkish Fed bets, so yields tend to rise with oil.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "order",
-    "topic": "commodities",
-    "q": "Put today's oil chain in the right cause-and-effect order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Tankers are attacked in the Gulf",
-      "WTI crude jumps 3.58%",
-      "Inflation worries grow",
-      "Hawkish Fed bets get support"
-    ],
-    "explain": "Supply fear lifted oil, higher oil feeds inflation worries, and that supports the idea that the Fed keeps hiking.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "commodities",
-    "q": "Gold fell 1.62% to $3,677.60 while the VIX dropped 6.42%. What best explains the gold drop?",
-    "options": [
-      "Wholesale prices fell 0.1%, which cut demand for hard assets",
-      "Tanker attacks pushed investors out of safe assets into oil",
-      "Calmer stocks drew all the money away from precious metals",
-      "A stronger dollar and rising yields made gold less appealing"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Gold pays no interest, so when yields rise and the dollar hits a 21-month high it looks worse. The headline wholesale dip was outweighed by the 0.4% core rise.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "tf",
-    "topic": "fx",
-    "q": "The dollar index rose 0.82% to 106.58, and headlines credited the Democratic midterm rout for the move.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Headlines credited hawkish Fed projections and fresh US data, not the election. The dollar is trading as a rate story.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "fx",
-    "q": "USD/JPY rose 0.27% to 162.2 even though Japan has sold dollars to defend the yen. What best explains this?",
-    "options": [
-      "The Bank of Japan already hiked this week and cut its rate gap",
-      "Japan's 1.25% rate versus the Fed's 4.125% rewards holding dollars",
-      "Japan's November exports beat forecasts and lifted dollar demand",
-      "Cheaper oil imports made Japan's currency weaker against the dollar"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "The rate gap means traders earn more holding dollars, so they keep selling yen. Exports missed forecasts, oil import prices hit a record, and the BOJ decision is still ahead.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "updown",
-    "topic": "fx",
-    "q": "The Bank of Japan hikes this week as expected, but Governor Ueda hints at very few more hikes in 2027. What would USD/JPY probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "A hike alone doesn't close a gap of 1.25% versus 4.125%. If Ueda sounds cautious, traders keep favoring dollars, so the yen stays under pressure.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "central_banks",
-    "q": "Bowman said the 4.0% unemployment rate overstates the labor market's health. What reason did she give?",
-    "options": [
-      "The job-finding rate is low and long-term unemployment rose",
-      "Wage growth has surged and is pushing up inflation",
-      "Household surveys now have unusually high response rates",
-      "Payrolls jumped sharply in November after October's drop"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "She pointed to low job-finding and more long-term unemployed workers. She also said wage growth is modest, so labor costs are not driving inflation.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "updown",
-    "topic": "central_banks",
-    "q": "Energy prices keep falling and AI investment spending slows, the two things Bowman named as possible path-changers. What would the dollar index probably do?",
-    "options": [
-      "Up",
-      "Down"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Both would reduce the case for more Fed hikes, so US yields would ease and the dollar's main support would weaken.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "storylines",
-    "q": "How did Bowman connect the AI trade to the Fed's rate path?",
-    "options": [
-      "AI job losses are raising unemployment above the Fed's target",
-      "AI spending is propping up growth, so a slowdown could shift rates",
-      "Cheaper AI software is pushing wages and prices lower",
-      "AI chip profits will force the Fed to cut rates soon"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "She said strong growth is driven by robust investment tied to AI, so whether that pace can be sustained matters for inflation and rates.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "stocks",
-    "q": "The Nasdaq (+1.48%) beat the Dow (+0.43%) on a day of rising yields. What best explains the gap?",
-    "options": [
-      "Oil's 3.58% rise boosted the many energy firms in the Nasdaq",
-      "Chip leaders such as Nvidia and Micron bounced and weigh heavily",
-      "Higher yields make tech companies' future profits more valuable",
-      "A stronger dollar lifts foreign sales for the Nasdaq's companies"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "The rebound was led by chip stocks after the selloff. Higher yields actually hurt companies whose profits arrive far in the future.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "tf",
-    "topic": "rates",
-    "q": "Banks slid into a bear market partly because a flattening yield curve narrows the gap between what they pay to borrow and what they earn lending.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "items": [],
-    "explain": "Banks borrow short and lend long, so a flatter curve shrinks their profit. Cybersecurity risk was the second worry.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "order",
-    "topic": "map",
-    "q": "Put the chain from hot core prices to housing in the right order.",
-    "options": [],
-    "answer": 0,
-    "items": [
-      "Wholesale core prices rise 0.4%",
-      "Traders expect more Fed hikes",
-      "The 10-year yield climbs to 4.89%",
-      "Homebuilder sentiment hits a 15-year low"
-    ],
-    "explain": "Sticky core prices raise hike expectations, which lifts yields and mortgage costs, and that squeezes homebuilders.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "terms",
-    "q": "Credit spreads are pushing higher while the S&P 500 rose 1.17%. What does this combination most likely suggest?",
-    "options": [
-      "Treasury yields fell, which pushed corporate borrowing costs down",
-      "Bond investors want more protection, so the rally may be fragile",
-      "Stocks and credit agree, so the bounce will probably last",
-      "Companies can borrow more cheaply, which confirms the rally"
-    ],
-    "answer": 1,
-    "items": [],
-    "explain": "Wider spreads mean lenders worry more about companies repaying. When credit and stocks disagree, the stock move can be less reliable.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
-    "topic": "storylines",
-    "q": "The St. Louis Fed note said forecasters expected 2.9% inflation for 2026 but now see about 3.5%. What does that miss mostly show?",
-    "options": [
-      "The Fed cut rates early, which made prices climb above forecasts",
-      "Labor costs rose faster than expected and drove prices up sharply",
-      "Unemployment jumped above forecasts, which forced the Fed to hike",
-      "Energy and growth surprised on the upside, so rates came in higher"
-    ],
-    "answer": 3,
-    "items": [],
-    "explain": "Growth was about 2.5% against 1.9% expected and energy prices rose, so inflation and the 10-year yield (4.6% against 4.1%) both beat forecasts. Unemployment actually fell, and Bowman said wages are not driving inflation.",
-    "date": "2026-12-16"
-  },
-  {
-    "type": "mc",
     "topic": "stocks",
     "q": "The Nasdaq rose 4.14% while the Dow rose 2.21%. What best explains the gap?",
     "options": [
@@ -2242,5 +2014,233 @@
     ],
     "explain": "More stored crude cuts the price first, which helps headline inflation, but the Fed's focus on core inflation means bond yields hardly react.",
     "date": "2026-12-30"
+  },
+  {
+    "type": "mc",
+    "topic": "storylines",
+    "q": "WTI rose 5.59% today after slipping earlier in the week on rising US inventories. What actually moved it today?",
+    "options": [
+      "Strong Chinese factory data that lifted expected oil demand",
+      "A report that US crude stockpiles unexpectedly fell sharply",
+      "A report that Trump is weighing major new Iran strikes",
+      "Confirmed Iranian output cuts that tightened global supply"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Today's jump came from a report about possible strikes, not a confirmed supply cut. China's factory activity actually contracted for a third month.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "rates",
+    "q": "The 10-year yield rose 14 basis points to 5.2% on the same day oil jumped. Which link best explains the move?",
+    "options": [
+      "Pricier oil lifted the dollar, so foreign buyers dumped Treasuries",
+      "Pricier oil raised mortgage demand, so lenders bought fewer Treasuries",
+      "Pricier oil raised inflation fears, so traders expected more Fed hikes",
+      "Pricier oil hurt growth, so traders rushed into long-term bonds"
+    ],
+    "answer": 2,
+    "items": [],
+    "explain": "Oil feeds inflation, and the Fed is already leaning toward more hikes, so yields rose. A growth scare would have pulled yields down instead.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "stocks",
+    "q": "The S&P 500 fell 0.9% for a fourth straight day while the VIX rose 5.17% to 17.69. What is the best read?",
+    "options": [
+      "Steady selling without panic, since the fear gauge is modest",
+      "Outright panic, since the fear gauge rose more than stocks",
+      "A tech-only selloff, since the Nasdaq fell more than the Dow",
+      "Healthy rotation, since the Dow fell less than the Nasdaq"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "A VIX in the high teens is modest, and the Dow (-0.88%) and Nasdaq (-0.96%) fell by nearly the same amount. So the slide was broad and steady.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Copper had its biggest jump since July 2025 on Trump's tariff announcement. What best explains the rally?",
+    "options": [
+      "Higher oil prices made copper cheaper to mine and ship",
+      "Chinese factory data improved, which lifted demand for metals",
+      "The tariff closed US mines, which tightened domestic output",
+      "Imported refined copper becomes costlier for US buyers on Jan. 1"
+    ],
+    "answer": 3,
+    "items": [],
+    "explain": "The 15% duty on refined copper imports makes foreign copper pricier inside the US. China's factory activity contracted, so it was not a demand story.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "commodities",
+    "q": "Gold rose 1.45% even though the 10-year yield jumped 14 basis points, which usually hurts gold. What fits best?",
+    "options": [
+      "The dollar weakened, which made gold cheaper for foreign buyers",
+      "Investors wanted a safe haven as Iran war fears grew",
+      "Higher yields made gold pay more interest than Treasuries do",
+      "The Fed signaled hikes were finished, which eased pressure on gold"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Gold pays no interest, so higher yields normally hurt it. War fears likely won out, and the dollar actually rose today, so the other choices fail.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "central_banks",
+    "q": "The Fed minutes said almost all officials saw more hikes as likely, and traders are split on 25, 50 or 75 basis points. What does that mean?",
+    "options": [
+      "The open question is whether the Fed will hike again at all",
+      "The open question is how large the 2027 hikes will be",
+      "The open question is when the first rate cut will arrive",
+      "The open question is whether the ECB will move before it"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "With almost everyone expecting hikes, the debate has shifted from whether to how big. That size drives the 10-year yield and the dollar.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "terms",
+    "q": "The St. Louis Fed piece splits a 10-year yield into expected short-term rates plus a term premium. Why does that matter for today's 14 basis point jump?",
+    "options": [
+      "The split shows the jump came entirely from lower inflation worries",
+      "Part of the jump may be extra pay for risk, not only Fed hikes",
+      "Most of the jump must be Fed hikes, since yields track the policy rate",
+      "The term premium only moves on days when the Fed changes its rate"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Investors can demand more compensation for holding long bonds, so a higher yield does not automatically mean more expected Fed tightening.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "mc",
+    "topic": "map",
+    "q": "Mortgage rates stayed above 7% while the 10-year yield hit 5.2%. Why do the two tend to move together?",
+    "options": [
+      "Lenders price long loans off long-term government borrowing costs",
+      "The Treasury sets mortgage rates after each bond auction",
+      "Stock market gains pull home loan costs up along with yields",
+      "Lenders set mortgage rates directly from the Fed's policy rate"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Long loans like mortgages are priced off the 10-year yield, so a jump in the yield makes cheaper mortgages in 2027 harder to expect.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "updown",
+    "topic": "rates",
+    "q": "Suppose Trump ordered the strikes on Iran and Brent rose even further above $90. What would the 10-year yield, now at 5.2%, probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Safe-haven buying could pull yields down, but today showed the inflation link winning, since pricier oil means more Fed hikes and higher yields.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "Suppose the dollar index climbs well above 107.48. What would happen to the dollar sales reported by Philip Morris, which gets about 88% of its sales outside the Americas?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The obvious guess is that a strong dollar helps a US company, but foreign sales convert into fewer dollars, so reported sales shrink.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "updown",
+    "topic": "fx",
+    "q": "Suppose the Bank of Japan raised rates and narrowed its almost 3 point gap to the Fed's 4.125%. What would USD/JPY at 162.97 probably do?",
+    "options": [
+      "Up",
+      "Down"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "A smaller rate gap makes the yen carry trade less rewarding, so the yen would strengthen and USD/JPY would fall.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "tf",
+    "topic": "commodities",
+    "q": "Gold fell today because the jump in the 10-year yield made Treasuries more attractive.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "Gold actually rose 1.45% to 3584.8, probably because investors wanted a safe haven as war fears grew.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "tf",
+    "topic": "fx",
+    "q": "Japan's net public liabilities were about 43% of GDP in the second quarter of 2026, far below the US at 106%, even though Japan's gross debt is much higher.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "items": [],
+    "explain": "Japan holds lots of financial assets, so netting them out shrinks its debt, though those assets bring their own risks.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "tf",
+    "topic": "storylines",
+    "q": "Headlines credited the Democratic midterm win, not Fed hike bets, for the dollar's best year since 2014.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "items": [],
+    "explain": "The dollar's rally was credited to expected Fed hikes, which pushed US yields above those of other major economies.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "order",
+    "topic": "map",
+    "q": "Put today's oil-driven chain in the right cause-to-effect order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Report says Trump is weighing new Iran strikes",
+      "WTI jumps 5.59% to $80.63",
+      "Traders expect more Fed hikes",
+      "10-year yield rises 14 basis points to 5.2%"
+    ],
+    "explain": "The strike report came first and lifted oil, and then oil-driven inflation fears raised hike expectations, which pushed up long-term yields.",
+    "date": "2026-12-31"
+  },
+  {
+    "type": "order",
+    "topic": "fx",
+    "q": "Put the strong-dollar squeeze on US company profits in the right order.",
+    "options": [],
+    "answer": 0,
+    "items": [
+      "Fed hike bets lift US yields",
+      "Dollar index rises to 107.48",
+      "Foreign sales convert into fewer dollars",
+      "Reported profits at firms like Philip Morris shrink"
+    ],
+    "explain": "Higher expected Fed rates draw money into dollars, and then the stronger dollar shrinks what overseas sales are worth when converted back.",
+    "date": "2026-12-31"
   }
 ]
