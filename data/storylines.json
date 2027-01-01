@@ -1,29 +1,29 @@
 [
   {
     "name": "Iran war and oil",
-    "backstory": "The war began in early 2026 and cut global oil supply sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply losses and hope that the fighting ends. That tug of war is why crude is finishing the year with one of its biggest gains in years.",
-    "today": "A New York Times report that President Trump is considering major new strikes on Iran sent oil sharply higher, with WTI up 5.59% to $80.63 and Brent above $90. Oil had recently been slipping because US inventories rose and not because of any war news, so this was a fresh jolt of fear. Separately, the Saudi-led coalition said it has found and removed 26 naval mines that the Houthis placed in the southern Red Sea, which is an important oil shipping route.",
+    "backstory": "The war began in early 2026 and cut global oil supply sharply in March, but prices stayed below record highs because stored oil filled the gap. Since then traders have swung between fear of new supply losses and hope that the fighting ends. That tug of war is why crude finishes the year with one of its biggest gains in years.",
+    "today": "A New York Times report said President Trump is considering major new strikes on Iran, and that sent WTI up 5.91% to $80.87 with Brent above $90. Oil had been slipping just before this because US inventories were rising, so this was a fresh jolt of fear and not a continuation of an existing trend. Separately, the Saudi-led coalition said it found and removed 26 naval mines that the Houthis placed in the southern Red Sea, an important shipping route, which is a small piece of good news for supply. UK futures also nudged higher on oil-driven inflation worries, so the move was felt well beyond the US.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-31"
   },
   {
     "name": "Central banks vs energy inflation",
     "backstory": "The Iran war cut oil supply and pushed up headline inflation, and central banks have been trying to figure out whether that jump fades on its own or leaks into wages and services. [[Core PCE]] hit a three-year high and came in hotter than expected, which looked like the leak they feared. The Fed then raised its rate 12-0 to a range of 4% to 4.25% and the ECB lifted its deposit rate to 2.75%.",
-    "today": "The minutes from the Fed's December 8-9 meeting, released Dec. 30, showed almost all officials saw more hikes as likely, and today's oil jump gave that view more support. The 10-year yield rose 14 basis points to 5.2%, and one economist warned that 'at some point, something is going to crack', which is when the bond market would rally. Mortgage rates stayed above 7%, which capped a hard year for home buyers, and prediction markets are split almost evenly on whether 2027 brings 25, 50 or 75 basis points of hikes.",
+    "today": "The minutes from the Fed's December 8-9 meeting, released Dec. 30, showed almost all officials saw more hikes as likely, and today's oil jump gave that view more support. The 10-year yield rose 14 basis points to 5.2%, and one economist warned that at some point something is going to crack, which is the moment the bond market would rally. Mortgage rates stayed above 7%, which capped a hard year for home buyers, and prediction markets are split almost evenly on whether 2027 brings 25, 50 or 75 basis points of hikes. Morning market reports from the UK, Australia and Canada all pointed to US rate expectations as the main driver of sentiment.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-31"
   },
   {
     "name": "US midterms and the dollar",
     "backstory": "After the midterms produced what headlines called a Democratic rout, investors wondered how divided government might change tariffs, spending and the dollar. The dollar then rallied hard, but headlines credited hawkish Fed bets and not the election. The dollar index reached a multi-month high as traders bet the Fed would keep hiking.",
-    "today": "The dollar index rose 0.45% to 107.48 and the dollar closed its best year since 2014 as traders weighed how many times the Fed will hike in 2027. It gained against the euro and pound, and USD/CAD rose for a third straight day. Articles also pointed out the cost for US companies, because a strong dollar shrinks the value of foreign sales when they are converted back into dollars. Philip Morris, for example, earns about 88% of its sales outside the Americas.",
+    "today": "The dollar index rose 0.41% to 107.44, a fresh high of nearly two years, and the dollar finished its best year since 2014. Articles said soaring crude and Treasury yields supported it, because higher oil raises inflation expectations and that could push the Fed to tighten. The dollar gained against the euro and pound and USD/CAD rose for a third straight day. Articles also pointed out the cost for US companies, because a strong dollar shrinks the value of foreign sales when they are converted back into dollars, and Philip Morris earns about 88% of its sales outside the Americas.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-31"
   },
   {
     "name": "Yen defense",
     "backstory": "The yen has been weak for months because traders can earn much more holding dollars than yen, so they borrow yen cheaply and sell it in a [[carry trade]]. Japan has fought back by selling dollars to buy yen, including a record $50 billion in a single day. The pressure keeps returning as long as the interest rate gap stays wide.",
-    "today": "USD/JPY rose 0.14% to 162.97, so the yen gave back some of the small gains it had made earlier in the week. The gap is still huge, with the Fed at 4.125% and the Bank of Japan at 1.25%, and today's jump in US yields to 5.2% widened the appeal of holding dollars even more. A St. Louis Fed piece also showed that Japan's public debt looks very heavy at 237% of GDP, but its net liabilities are only 43% of GDP because the public sector owns lots of financial assets.",
+    "today": "USD/JPY slipped 0.19% to 162.43, so the yen was a touch stronger, but the rate gap is still huge with the Fed at 4.125% and the Bank of Japan at 1.25%. Today's jump in US yields to 5.2% makes holding dollars even more attractive, so the yen's small gain is not clearly explained. A St. Louis Fed piece also showed that Japan's gross public debt looks very heavy at 237% of GDP, but its net liabilities are only 43% of GDP because the public sector owns lots of financial assets.",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-31"
   },
